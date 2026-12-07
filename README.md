@@ -4,6 +4,8 @@
 
 # HandleVault 33+33 Angle Wallpaper — 33 Texts & 33 Simple Images Studio
 
+**Live App View:** [`https://handlevault-official.github.io/angle-wallpaper/`](https://handlevault-official.github.io/angle-wallpaper/)
+
 </div>
 
 A 100% static, zero-server, single-file web studio (`index.html`) featuring **33 built-in text-angle sets (`#01`–`#33`)** AND **33 simple inline SVG images (`#01`–`#33`)** with zero external image files—lightweight for GitHub Pages and ready for offline-friendly local use.
@@ -12,6 +14,10 @@ A 100% static, zero-server, single-file web studio (`index.html`) featuring **33
 <summary><strong>Core Sections (Click to Expand / Collapse)</strong></summary>
 
 ## Core Sections
+
+### Live App View
+- **Live URL:** [`https://handlevault-official.github.io/angle-wallpaper/`](https://handlevault-official.github.io/angle-wallpaper/)
+- Runs directly in the browser as a static GitHub Pages site with `localStorage` persistence and zero backend dependencies.
 
 ### Honest Scope: Static Web Preview & Screenshot Tool
 HandleVault 33+33 Angle Wallpaper is a **purely client-side static web preview and customization studio**, not physical micro-louver privacy glass and not a native iOS/Android lock-screen installer. On real hardware, physical off-axis blocking requires an optical privacy screen protector; inside this web app, you can preview how **Left Angle**, **Center Angle**, and **Right Angle** shift readable text and visual framing to help protect against side glances, customize your own lines, and switch into **Clean Wallpaper View** to capture clean phone-sized screenshots.
@@ -42,15 +48,15 @@ HandleVault 33+33 Angle Wallpaper is a **purely client-side static web preview a
 - `.gitignore` — Ignores OS, editor, and local artifact files (`.DS_Store`, `Thumbs.db`, `*.log`, `.vscode/`, `.idea/`).
 
 ### Deploying to GitHub Pages (`main` Branch Root)
-Designed to deploy cleanly to **`handlevault-official/guild-tavern-rpg`** (or any GitHub repository) with zero build steps:
+Designed to deploy cleanly to **`handlevault-official/angle-wallpaper`** (or any GitHub repository) with zero build steps:
 
 1. Push the repository files (`index.html`, `assets/angle-wallpaper.svg`, `README.md`, `LICENSE`, `.nojekyll`, `.gitignore`) to `main`:
    ```bash
    git add index.html assets/angle-wallpaper.svg README.md LICENSE .nojekyll .gitignore
    git commit -m "Deploy HandleVault 33+33 Angle Wallpaper Studio"
    git push -u origin main
-   2. Open your repository on GitHub (handlevault-official/guild-tavern-rpg) and go to Settings → Pages.
+2. Open your repository on GitHub (handlevault-official/angle-wallpaper) and go to Settings → Pages.
 3. Under Build and deployment, select Deploy from a branch.
 4. Choose branch main and folder / (root), then click Save.
-5. GitHub Pages will publish the live static site at https://handlevault-official.github.io/guild-tavern-rpg/.
+5. GitHub Pages will publish the live static site at https://handlevault-official.github.io/angle-wallpaper/.
 </details>
