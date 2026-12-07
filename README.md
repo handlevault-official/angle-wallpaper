@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/angle-wallpaper.svg" alt="HandleVault Red & Matcha Angle Wallpaper Banner" width="100%" />
+<img src="./assets/angle-wallpaper.svg" alt="HandleVault Red & Matcha Angle Wallpaper Banner" width="700%" />
 
 # HandleVault 33+33 Angle Wallpaper — 33 Texts & 33 Simple Images Studio
 
