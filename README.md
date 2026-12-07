@@ -8,6 +8,9 @@
 
 A 100% static, zero-server, single-file web studio (`index.html`) featuring **33 built-in text-angle sets (`#01`–`#33`)** AND **33 simple inline SVG images (`#01`–`#33`)** with zero external image files—lightweight for GitHub Pages and ready for offline-friendly local use.
 
+<details>
+<summary><strong>Core Sections (Click to Expand / Collapse)</strong></summary>
+
 ## Core Sections
 
 ### Honest Scope: Static Web Preview & Screenshot Tool
@@ -46,7 +49,9 @@ Designed to deploy cleanly to **`handlevault-official/guild-tavern-rpg`** (or an
    git add index.html assets/angle-wallpaper.svg README.md LICENSE .nojekyll .gitignore
    git commit -m "Deploy HandleVault 33+33 Angle Wallpaper Studio"
    git push -u origin main
-2. Open your repository on GitHub (handlevault-official/guild-tavern-rpg) and go to Settings → Pages.
+   2. Open your repository on GitHub (handlevault-official/guild-tavern-rpg) and go to Settings → Pages.
 3. Under Build and deployment, select Deploy from a branch.
 4. Choose branch main and folder / (root), then click Save.
 5. GitHub Pages will publish the live static site at https://handlevault-official.github.io/guild-tavern-rpg/.
+</details>
+http://googleusercontent.com/lmdx_content/anXYSDVOPWIKuwFstxWIbmNlTlrlLuURFCPSmrBEelzIluqmFrJDtOvvUZhGtXYhIOycMciwVDoIBYHfKcyzEcbMwVyopBnHJCKyekwfzzrnOtgOmusZhqtmMshqYLFtcGNASPCjhtDjcPsBEmDGDbAlxNPRLGXnrwrqwvneIxWLxtSEMIhAKFiNaUeIOQNKjFfyNczmeyViSygXnbriCZKkFVXQqFCZjPRXuQULE2666541
