@@ -1,6 +1,18 @@
 # HandleVault 33+33+33 Custom Phone Wallpaper Studio
 
-A 100% static, zero-server, single-file web studio (`index.html`) featuring **33 built-in text-angle sets (`#01`–`#33`)**, **33 procedural HTML5 Canvas geometric artworks (`#01`–`#33`)**—with zero external images and zero `.svg` file downloads—and **33 custom phone wallpaper screen ideas (`#01`–`#33`)**, plus universal **`1080×2400` PNG export**, **Web Share API** sharing, real-time Left/Center/Right angle switching, safe `-6°` to `+6°` tilt response, and automatic `localStorage` persistence.
+![HandleVault Angle Wallpaper Preview — Left, Center, and Right Angles](./angle-wallpaper.svg)[span_1](start_span)[span_1](end_span)
+
+A 100% static, zero-server, single-file web studio (`index.html`) featuring **33 built-in text-angle sets (`#01`–`#33`)**, **33 procedural HTML5 Canvas geometric artworks (`#01`–`#33`)**—with zero external images and zero `.svg` file downloads—and **33 custom phone wallpaper screen ideas (`#01`–`#33`)**, plus universal **`1080×2400` PNG export**, **Web Share API** sharing, real-time Left/Center/Right angle switching, safe `-6°` to `+6°` tilt response, and automatic `localStorage` persistence[span_2](start_span)[span_2](end_span).
+
+<details>
+<summary><strong>Secret Sauce — Bakit kakaiba at malakas ang hook ng HandleVault Angle Wallpaper?</strong> (I-click para buksan/isara)</summary>
+
+- **3-Angle Text & Framing Logic (Left / Center / Right):** Hindi lang iisang flat na caption ang ginagamit—bawat anggulo (`Left`, `Center`, `Right`) ay may sariling mensahe at side framing (`-6°` to `+6°` safe tilt) para sa side-glance privacy, focus cues, at mabilis na pagbasa[span_3](start_span)[span_3](end_span).
+- **33 + 33 + 33 Modular Pairing:** Pinagsasama ang `33` text sets, `33` procedural geometric designs, at `33` custom phone-screen ideas (synced o independent) kaya hindi nauubos ang kombinasyon.
+- **Universal `1080×2400` PNG + Safe-Zone First:** Gumagamit ng Canvas 2D export para gumana agad sa phone gallery/wallpaper picker nang walang `.svg` compatibility issue, habang may **Top 24% Clock** at **Bottom 15% Dock** safe-zone guide para hindi matakpan ang text.
+- **Red & Matcha Calm Architecture + Zero Paywalls:** Pinaghalo ang warm crimson/red at matcha green accents na may **Calm / Low-Glare** mode, `localStorage` persistence, at opsyonal na `$1` Ko-fi tip jar nang walang fake unlock walls[span_4](start_span)[span_4](end_span).
+
+</details>
 
 ---
 
@@ -39,13 +51,13 @@ HandleVault 33+33+33 Custom Phone Wallpaper Studio is a **100% static client-sid
 ## Planned Next Additions (Open Live View & Inline SVG Layer)
 
 - **Open Live View:** Dedicated real-time interactive angle/tilt preview mode (`-6°` to `+6°` with pointer and motion-sensor support, respecting `prefers-reduced-motion`) for testing angle shifts up close.
-- **Inline SVG Preview Layer:** Optional lightweight inline SVG geometry layer (`#01`–`#33`) in the web studio preview alongside HTML5 Canvas `1080×2400` PNG export (keeping `.svg` file downloads out so mobile wallpaper pickers never hit unsupported vector files).
+- **Inline SVG Preview Layer & Visual Asset (`angle-wallpaper.svg`):** Uses `./angle-wallpaper.svg` as a clean visual showcase/preview asset while keeping `.svg` file downloads out of wallpaper exports so mobile wallpaper pickers never hit unsupported vector files[span_5](start_span)[span_5](end_span).
 
 ---
 
 ## Red & Matcha Default Theme, Calm / Low-Glare & Optional $1 Ko-fi Support
 
-- **Red & Matcha Theme + Light / Dark + Calm / Low-Glare:** Built around warm cream/charcoal surfaces with crimson and matcha accents, **DM Serif Display** + **DM Sans** typography (`tabular-nums` on `#01`–`#33`, counts, tilt degrees, and `$1`), and a **Calm / Low-Glare** toggle to ease glare at night.
+- **Red & Matcha Theme + Light / Dark + Calm / Low-Glare:** Built around warm cream/charcoal surfaces with crimson and matcha accents[span_6](start_span)[span_6](end_span), **DM Serif Display** + **DM Sans** typography (`tabular-nums` on `#01`–`#33`, counts, tilt degrees, and `$1`), and a **Calm / Low-Glare** toggle to ease glare at night.
 - **1-Click Setup Note & Zero Paywalls:** All 33 text sets, 33 Canvas artworks, 33 custom ideas, `1080×2400` PNG exports, and Web Share remain 100% free with zero paywalls or locked tiers. Includes a 1-click **Copy Wallpaper Setup Note** button and an optional **$1 Ko-fi Tip Jar**:
   - Tip Jar: [`https://ko-fi.com/handlevaultofficial`](https://ko-fi.com/handlevaultofficial)
   - Ko-fi Shop: [`https://ko-fi.com/handlevaultofficial/shop`](https://ko-fi.com/handlevaultofficial/shop)
@@ -55,6 +67,7 @@ HandleVault 33+33+33 Custom Phone Wallpaper Studio is a **100% static client-sid
 ## Repository Files
 
 - `index.html` — Complete standalone single-file static web app (HTML + CSS + JS, zero service workers, zero external widgets or image files, zero `.svg` downloads).
+- `angle-wallpaper.svg` — Visual preview/showcase illustration of Left, Center, and Right angle framing in Red & Matcha tones[span_7](start_span)[span_7](end_span).
 - `README.md` — Documentation and GitHub Pages deployment guide.
 - `LICENSE` — MIT License.
 - `.nojekyll` — Empty file ensuring GitHub Pages serves static files cleanly without Jekyll processing.
@@ -66,9 +79,9 @@ HandleVault 33+33+33 Custom Phone Wallpaper Studio is a **100% static client-sid
 
 Designed to deploy cleanly to **`handlevault-official/angle-wallpaper`** (or any GitHub repository) with zero build steps:
 
-1. Push the repository files (`index.html`, `README.md`, `LICENSE`, `.nojekyll`, `.gitignore`) to `main`:
+1. Push the repository files (`index.html`, `angle-wallpaper.svg`, `README.md`, `LICENSE`, `.nojekyll`, `.gitignore`) to `main`[span_8](start_span)[span_8](end_span):
    ```bash
-   git add index.html README.md LICENSE .nojekyll .gitignore
+   git add index.html angle-wallpaper.svg README.md LICENSE .nojekyll .gitignore
    git commit -m "Deploy HandleVault 33+33+33 Custom Phone Wallpaper Studio"
    git push -u origin main
 2. Open your repository on GitHub (handlevault-official/angle-wallpaper) and go to Settings → Pages.
