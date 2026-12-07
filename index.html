@@ -3,18 +3,18 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>HandleVault 33+33 Angle Wallpaper — 33 Texts &amp; 33 Simple Images Studio</title>
+    <title>HandleVault 33+33+33 Custom Phone Wallpaper Studio</title>
     <meta
       name="description"
-      content="100% static single-file web studio featuring 33 text-angle sets (#01-#33) and 33 simple inline SVG images (#01-#33), left/center/right angle switching, eye-comfort low-glare controls, Red & Matcha light/dark modes, and optional $1 Ko-fi tip jar."
+      content="100% static single-file web studio featuring 33 text-angle sets (#01-#33), 33 procedural HTML5 Canvas geometric artworks (#01-#33), and 33 custom phone wallpaper ideas (#01-#33) with 1080x2400 PNG export, Web Share, Red & Matcha theme, and optional $1 Ko-fi tip jar."
     />
     <meta
       property="og:title"
-      content="HandleVault 33+33 Angle Wallpaper — 33 Texts & 33 Simple Images Studio"
+      content="HandleVault 33+33+33 Custom Phone Wallpaper Studio"
     />
     <meta
       property="og:description"
-      content="33 built-in text-angle sets (#01-#33) + 33 simple inline SVG images (#01-#33) with left/center/right viewing angles, eye-comfort controls, and local customization."
+      content="33 text-angle sets + 33 procedural Canvas geometric artworks + 33 custom phone wallpaper ideas (#01-#33) with universal 1080x2400 PNG export and Web Share."
     />
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary" />
@@ -141,6 +141,18 @@
         font-variant-numeric: tabular-nums;
       }
 
+      .sr-only {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0;
+      }
+
       a {
         color: inherit;
         text-decoration: none;
@@ -155,7 +167,7 @@
       }
 
       :focus-visible {
-        outline: 2px solid var(--accent-red);
+        outline: 3px solid var(--accent-red);
         outline-offset: 2px;
       }
 
@@ -245,7 +257,7 @@
         transform: scale(0.98);
       }
 
-      @media (max-width: 820px) {
+      @media (max-width: 860px) {
         .nav-links {
           display: none;
         }
@@ -263,7 +275,7 @@
       .hero-title {
         font-family: var(--font-display);
         font-weight: 400;
-        font-size: clamp(1.95rem, 3.5vw, 2.9rem);
+        font-size: clamp(1.95rem, 3.4vw, 2.85rem);
         line-height: 1.12;
         letter-spacing: -0.015em;
         margin: 0 0 10px 0;
@@ -312,12 +324,12 @@
         display: flex;
         flex-direction: column;
         align-items: center;
-        gap: 16px;
+        gap: 14px;
       }
 
       .phone-perspective {
         width: 100%;
-        max-width: 316px;
+        max-width: 318px;
         perspective: 950px;
         display: flex;
         justify-content: center;
@@ -326,7 +338,7 @@
       .phone-frame {
         position: relative;
         width: 100%;
-        aspect-ratio: 9 / 19.2;
+        aspect-ratio: 9 / 20;
         background-color: var(--phone-bezel);
         border-radius: 42px;
         padding: 11px;
@@ -347,7 +359,7 @@
         height: 20px;
         border-radius: 999px;
         background-color: #0b0e0a;
-        z-index: 6;
+        z-index: 8;
         pointer-events: none;
       }
 
@@ -360,9 +372,40 @@
         display: flex;
         flex-direction: column;
         justify-content: space-between;
-        padding: 50px 22px 24px;
+        padding: 48px 20px 22px;
         filter: var(--screen-filter);
-        transition: background 240ms ease, filter var(--transition-fast);
+        transition: background 240ms ease, filter var(--transition-fast), padding 180ms ease;
+      }
+
+      /* Layout Modes applied by Custom Ideas */
+      .wallpaper-screen[data-layout='clock-clear'] {
+        padding-top: 66px;
+      }
+      .wallpaper-screen[data-layout='clock-clear'] .canvas-stage {
+        height: 108px;
+        margin-top: 10px;
+      }
+
+      .wallpaper-screen[data-layout='dock-clear'] {
+        padding-bottom: 64px;
+      }
+      .wallpaper-screen[data-layout='dock-clear'] .canvas-stage {
+        height: 108px;
+      }
+
+      .wallpaper-screen[data-layout='compact-small'] {
+        padding: 44px 16px 20px;
+      }
+      .wallpaper-screen[data-layout='compact-small'] .canvas-stage {
+        height: 96px;
+      }
+      .wallpaper-screen[data-layout='compact-small'] .canvas-stage canvas {
+        width: 96px;
+        height: 96px;
+      }
+
+      .wallpaper-screen[data-layout='minimal-center'] .canvas-stage {
+        height: 118px;
       }
 
       /* Wallpaper Tone Themes */
@@ -372,9 +415,6 @@
           radial-gradient(circle at 82% 84%, rgba(185, 28, 28, 0.2), transparent 52%),
           linear-gradient(165deg, #1b2418 0%, #243120 55%, #161c14 100%);
         color: #f2f5ee;
-        --svg-ink: #e5ecde;
-        --svg-matcha: #8eb374;
-        --svg-red: #ef4444;
       }
 
       .wallpaper-screen[data-tone='crimson'] {
@@ -383,9 +423,6 @@
           radial-gradient(circle at 18% 82%, rgba(92, 128, 71, 0.25), transparent 54%),
           linear-gradient(168deg, #211516 0%, #2a1919 50%, #161a14 100%);
         color: #f7f2f0;
-        --svg-ink: #f3e9e7;
-        --svg-matcha: #95b87c;
-        --svg-red: #f87171;
       }
 
       .wallpaper-screen[data-tone='paper-matcha'] {
@@ -394,9 +431,6 @@
           radial-gradient(circle at 20% 82%, rgba(70, 99, 52, 0.16), transparent 58%),
           linear-gradient(168deg, #eff3e8 0%, #e4ebdb 55%, #edf0e6 100%);
         color: #192217;
-        --svg-ink: #243020;
-        --svg-matcha: #466334;
-        --svg-red: #b91c1c;
       }
 
       .wallpaper-screen[data-tone='seal-dark'] {
@@ -405,9 +439,15 @@
           radial-gradient(circle at 50% 88%, rgba(74, 103, 54, 0.22), transparent 54%),
           linear-gradient(175deg, #121611 0%, #1a2118 60%, #141212 100%);
         color: #eff2eb;
-        --svg-ink: #e2e9dc;
-        --svg-matcha: #86aa6e;
-        --svg-red: #dc2626;
+      }
+
+      html[data-contrast='high'] .wallpaper-screen[data-tone='paper-matcha'] {
+        background: #ffffff;
+        color: #000000;
+      }
+      html[data-contrast='high'] .wallpaper-screen:not([data-tone='paper-matcha']) {
+        background: #0a0d0a;
+        color: #ffffff;
       }
 
       /* Optical micro-louver slat overlay */
@@ -438,6 +478,74 @@
         );
       }
 
+      /* Phone Safe-Zone / Clock-Area Guide Overlay */
+      .safezone-overlay {
+        position: absolute;
+        inset: 0;
+        z-index: 7;
+        pointer-events: none;
+        opacity: 0;
+        transition: opacity 160ms ease;
+      }
+
+      .wallpaper-screen[data-safezone='true'] .safezone-overlay {
+        opacity: 1;
+      }
+
+      body.clean-mode .safezone-overlay {
+        display: none;
+      }
+
+      .sz-top {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 24%;
+        border-bottom: 1.5px dashed rgba(220, 38, 38, 0.78);
+        background: rgba(185, 28, 28, 0.08);
+        display: flex;
+        align-items: flex-end;
+        justify-content: center;
+        padding-bottom: 4px;
+      }
+
+      .sz-bottom {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        height: 15%;
+        border-top: 1.5px dashed rgba(134, 170, 110, 0.84);
+        background: rgba(70, 99, 52, 0.1);
+        display: flex;
+        align-items: flex-start;
+        justify-content: center;
+        padding-top: 4px;
+      }
+
+      .sz-sides {
+        position: absolute;
+        top: 24%;
+        bottom: 15%;
+        left: 14px;
+        right: 14px;
+        border-left: 1px dashed rgba(255, 255, 255, 0.35);
+        border-right: 1px dashed rgba(255, 255, 255, 0.35);
+      }
+
+      .wallpaper-screen[data-tone='paper-matcha'] .sz-sides {
+        border-left-color: rgba(24, 32, 22, 0.3);
+        border-right-color: rgba(24, 32, 22, 0.3);
+      }
+
+      .sz-label {
+        font-size: 0.62rem;
+        font-weight: 700;
+        letter-spacing: 0.03em;
+        opacity: 0.94;
+      }
+
       /* Lock clock overlay */
       .screen-clock {
         position: relative;
@@ -461,28 +569,28 @@
 
       .clock-time {
         font-family: var(--font-sans);
-        font-size: 2.45rem;
+        font-size: 2.35rem;
         font-weight: 700;
         line-height: 1;
         letter-spacing: -0.03em;
       }
 
-      /* Inline SVG Emblem Framing Stage */
-      .svg-stage {
+      /* Procedural HTML5 Canvas Geometric Artwork Stage */
+      .canvas-stage {
         position: relative;
         z-index: 3;
         display: flex;
         align-items: center;
         justify-content: center;
-        height: 132px;
-        margin-top: 8px;
+        height: 124px;
+        margin-top: 6px;
         pointer-events: none;
-        transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1), opacity 200ms ease;
+        transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1), opacity 200ms ease, height 180ms ease;
       }
 
-      .svg-stage svg {
-        width: 126px;
-        height: 126px;
+      .canvas-stage canvas {
+        width: 118px;
+        height: 118px;
         display: block;
       }
 
@@ -511,7 +619,7 @@
         font-size: 0.68rem;
         font-weight: 600;
         letter-spacing: 0.04em;
-        opacity: 0.74;
+        opacity: 0.78;
         margin-bottom: 8px;
       }
 
@@ -521,7 +629,7 @@
 
       .angle-layer--center .angle-text {
         font-family: var(--font-display);
-        font-size: 1.55rem;
+        font-size: 1.46rem;
         line-height: 1.2;
         letter-spacing: -0.01em;
         text-wrap: balance;
@@ -533,7 +641,7 @@
 
       .angle-layer--left .angle-text {
         font-family: var(--font-sans);
-        font-size: 1.16rem;
+        font-size: 1.12rem;
         font-weight: 600;
         line-height: 1.35;
         text-wrap: balance;
@@ -545,7 +653,7 @@
 
       .angle-layer--right .angle-text {
         font-family: var(--font-sans);
-        font-size: 1.16rem;
+        font-size: 1.12rem;
         font-weight: 600;
         line-height: 1.35;
         text-wrap: balance;
@@ -556,8 +664,8 @@
         width: 32px;
         height: 2px;
         margin-top: 12px;
-        background-color: var(--svg-red, #dc2626);
-        opacity: 0.9;
+        background-color: #dc2626;
+        opacity: 0.92;
       }
 
       .screen-footer {
@@ -567,20 +675,20 @@
         align-items: center;
         justify-content: space-between;
         gap: 8px;
-        font-size: 0.7rem;
-        opacity: 0.75;
+        font-size: 0.68rem;
+        opacity: 0.78;
         padding-top: 8px;
-        border-top: 1px solid rgba(255, 255, 255, 0.14);
+        border-top: 1px solid rgba(255, 255, 255, 0.16);
       }
 
       .wallpaper-screen[data-tone='paper-matcha'] .screen-footer {
-        border-top-color: rgba(24, 32, 22, 0.14);
+        border-top-color: rgba(24, 32, 22, 0.16);
       }
 
       .preview-readout {
         width: 100%;
         text-align: center;
-        font-size: 0.82rem;
+        font-size: 0.81rem;
         color: var(--text-muted);
       }
 
@@ -619,6 +727,17 @@
         color: var(--accent-on-red);
       }
 
+      .preview-quick-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        width: 100%;
+      }
+
+      .preview-quick-row .btn {
+        flex: 1;
+      }
+
       /* Right Column Controls */
       .controls-stack {
         display: flex;
@@ -654,7 +773,7 @@
         color: var(--text-muted);
       }
 
-      /* Dual 33+33 Selector Rows */
+      /* 33+33+33 Selector Rows */
       .pair-stack {
         display: flex;
         flex-direction: column;
@@ -726,7 +845,7 @@
         align-items: center;
       }
 
-      .mini-svg-thumb {
+      .mini-canvas-thumb {
         width: 46px;
         height: 46px;
         border-radius: 10px;
@@ -735,16 +854,42 @@
         display: flex;
         align-items: center;
         justify-content: center;
-        padding: 5px;
-        --svg-ink: var(--text-primary);
-        --svg-matcha: var(--accent-matcha);
-        --svg-red: var(--accent-red);
+        padding: 4px;
       }
 
-      .mini-svg-thumb svg {
-        width: 100%;
-        height: 100%;
+      .mini-canvas-thumb canvas {
+        width: 36px;
+        height: 36px;
         display: block;
+      }
+
+      .idea-callout {
+        padding: 12px 14px;
+        border-radius: 12px;
+        border: 1px solid var(--border-hairline);
+        background-color: var(--bg-surface-alt);
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+      }
+
+      .idea-callout-meta {
+        font-size: 0.78rem;
+        font-weight: 600;
+        color: var(--accent-matcha);
+      }
+
+      .idea-callout-desc {
+        font-size: 0.85rem;
+        color: var(--text-secondary);
+        margin: 0;
+      }
+
+      .idea-feedback {
+        font-size: 0.82rem;
+        font-weight: 600;
+        color: var(--accent-matcha);
+        min-height: 1.1em;
       }
 
       @media (max-width: 600px) {
@@ -943,7 +1088,7 @@
         font-weight: 500;
       }
 
-      /* Eye Comfort & Display Controls Grid */
+      /* Eye Comfort & Tilt Controls Grid */
       .comfort-grid {
         display: grid;
         grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1009,6 +1154,99 @@
         color: var(--accent-matcha);
       }
 
+      /* Phone Setup & Export Assistant */
+      .export-stack {
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+      }
+
+      .subcontrol-block {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+      }
+
+      .subcontrol-label {
+        font-size: 0.8rem;
+        font-weight: 600;
+        color: var(--text-muted);
+      }
+
+      .target-segmented {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 6px;
+        padding: 4px;
+        background-color: var(--bg-surface-alt);
+        border: 1px solid var(--border-hairline);
+        border-radius: 12px;
+      }
+
+      .target-btn {
+        min-height: 44px;
+        padding: 6px 8px;
+        border: none;
+        border-radius: 8px;
+        background: transparent;
+        color: var(--text-muted);
+        font-size: 0.82rem;
+        font-weight: 600;
+        white-space: nowrap;
+        cursor: pointer;
+        transition: background-color var(--transition-fast), color var(--transition-fast);
+      }
+
+      .target-btn:hover {
+        color: var(--text-primary);
+      }
+
+      .target-btn[aria-pressed='true'] {
+        background-color: var(--accent-matcha);
+        color: var(--accent-on-matcha);
+      }
+
+      .export-options-row {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+      }
+
+      .export-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+
+      .export-feedback {
+        font-size: 0.84rem;
+        font-weight: 600;
+        color: var(--accent-matcha);
+        min-height: 1.2em;
+      }
+
+      .setup-steps {
+        margin: 0;
+        padding-left: 18px;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        font-size: 0.88rem;
+        color: var(--text-secondary);
+      }
+
+      .setup-steps strong {
+        color: var(--text-primary);
+      }
+
+      .setup-honest {
+        margin: 4px 0 0 0;
+        font-size: 0.81rem;
+        color: var(--text-muted);
+      }
+
       /* Note Copy + Optional $1 Ko-fi Tip Jar */
       .support-actions {
         display: flex;
@@ -1063,7 +1301,7 @@
         gap: 10px;
       }
 
-      /* 33+33 Library Directory */
+      /* 33+33+33 Library Directory */
       .directory-section {
         padding-top: 28px;
         padding-bottom: 56px;
@@ -1094,6 +1332,7 @@
 
       .library-mode-tabs {
         display: inline-flex;
+        flex-wrap: wrap;
         gap: 6px;
         padding: 4px;
         background-color: var(--bg-surface-alt);
@@ -1142,9 +1381,15 @@
         gap: 14px;
       }
 
-      .svg-grid {
+      .art-grid {
         display: grid;
         grid-template-columns: repeat(auto-fill, minmax(168px, 1fr));
+        gap: 14px;
+      }
+
+      .idea-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
         gap: 14px;
       }
 
@@ -1175,8 +1420,9 @@
 
       .preset-card-meta {
         display: flex;
+        flex-wrap: wrap;
         align-items: center;
-        gap: 8px;
+        gap: 6px 8px;
         font-size: 0.78rem;
         font-weight: 600;
         color: var(--text-muted);
@@ -1201,7 +1447,44 @@
         line-height: 1.45;
       }
 
-      .svg-card {
+      .idea-card {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 12px;
+        padding: 18px;
+        border-radius: 14px;
+        border: 1px solid var(--border-hairline);
+        background-color: var(--bg-surface);
+        transition: border-color var(--transition-fast);
+      }
+
+      .idea-card.is-applied {
+        border-color: var(--accent-red);
+        background-color: var(--bg-surface-alt);
+      }
+
+      .idea-card-body {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+      }
+
+      .idea-card-footer {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        padding-top: 8px;
+        border-top: 1px solid var(--border-hairline);
+      }
+
+      .idea-pair-tag {
+        font-size: 0.76rem;
+        color: var(--text-muted);
+      }
+
+      .art-card {
         display: flex;
         flex-direction: column;
         align-items: center;
@@ -1215,34 +1498,23 @@
         transition: border-color var(--transition-fast), transform var(--transition-fast);
       }
 
-      .svg-card:hover {
+      .art-card:hover {
         border-color: var(--accent-matcha);
         transform: translateY(-1px);
       }
 
-      .svg-card[aria-current='true'] {
+      .art-card[aria-current='true'] {
         border-color: var(--accent-red);
         background-color: var(--bg-surface-alt);
       }
 
-      .svg-card-art {
+      .art-card-canvas {
         width: 82px;
         height: 82px;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        --svg-ink: var(--text-primary);
-        --svg-matcha: var(--accent-matcha);
-        --svg-red: var(--accent-red);
-      }
-
-      .svg-card-art svg {
-        width: 100%;
-        height: 100%;
         display: block;
       }
 
-      .svg-card-title {
+      .art-card-title {
         font-size: 0.86rem;
         font-weight: 600;
         color: var(--text-primary);
@@ -1255,7 +1527,8 @@
       body.clean-mode .directory-section,
       body.clean-mode .site-footer,
       body.clean-mode .preview-readout,
-      body.clean-mode .studio-angle-bar {
+      body.clean-mode .studio-angle-bar,
+      body.clean-mode .preview-quick-row {
         display: none;
       }
 
@@ -1346,8 +1619,8 @@
         <a href="#top" class="brand">HandleVault</a>
         <nav class="nav-links" aria-label="Primary navigation">
           <a href="#studio" class="nav-link">Studio</a>
-          <a href="#library" class="nav-link">33+33 Library</a>
-          <a href="#comfort" class="nav-link">Eye Comfort</a>
+          <a href="#library" class="nav-link">33+33+33 Library</a>
+          <a href="#setup-assistant" class="nav-link">Phone Setup</a>
           <a href="#support" class="nav-link">Tip Jar</a>
         </nav>
         <button
@@ -1364,34 +1637,53 @@
     <main class="container">
       <section class="hero" aria-labelledby="hero-heading">
         <h1 id="hero-heading" class="hero-title">
-          HandleVault 33+33 Angle Wallpaper — 33 Texts &amp; 33 Simple Images Studio
+          HandleVault 33+33+33 Custom Phone Wallpaper Studio
         </h1>
         <p class="hero-meta">
           <span class="tabular-nums">33 Text Sets (#01–#33)</span>
           <span class="sep" aria-hidden="true">·</span>
-          <span class="tabular-nums">33 Inline SVG Images (#01–#33)</span>
+          <span class="tabular-nums">33 Canvas Artworks (#01–#33)</span>
           <span class="sep" aria-hidden="true">·</span>
-          <span>Left, Center &amp; Right Angles</span>
+          <span class="tabular-nums">33 Custom Ideas (#01–#33)</span>
           <span class="sep" aria-hidden="true">·</span>
-          <span>Zero External Assets · Static Preview Tool</span>
+          <span class="tabular-nums">Universal 1080×2400 PNG Export &amp; Web Share</span>
         </p>
       </section>
 
-      <section id="studio" class="studio-grid" aria-label="33 plus 33 wallpaper studio">
+      <section id="studio" class="studio-grid" aria-label="33 plus 33 plus 33 wallpaper studio">
         <!-- Left Focal Anchor: Phone Wallpaper Preview -->
         <div class="preview-stage">
           <div class="phone-perspective" id="phone-perspective">
-            <div class="phone-frame" id="phone-frame" aria-live="polite">
+            <div class="phone-frame" id="phone-frame" role="region" aria-label="Interactive phone wallpaper preview">
               <div class="phone-speaker" aria-hidden="true"></div>
-              <div class="wallpaper-screen" id="wallpaper-screen" data-tone="matcha">
+              <div
+                class="wallpaper-screen"
+                id="wallpaper-screen"
+                data-tone="matcha"
+                data-layout="standard"
+                data-safezone="false"
+              >
                 <div class="louver-overlay" id="louver-overlay" aria-hidden="true"></div>
 
-                <div class="screen-clock" id="screen-clock">
-                  <div class="clock-date" id="clock-date">Sun, Dec 6</div>
-                  <div class="clock-time tabular-nums" id="clock-time">21:12</div>
+                <!-- Phone Safe-Zone / Clock-Area Guide -->
+                <div class="safezone-overlay" aria-hidden="true">
+                  <div class="sz-top">
+                    <span class="sz-label">Top 24% · Lock Clock &amp; Notch Safe Zone</span>
+                  </div>
+                  <div class="sz-sides"></div>
+                  <div class="sz-bottom">
+                    <span class="sz-label">Bottom 15% · Home Dock &amp; Lock Shortcuts</span>
+                  </div>
                 </div>
 
-                <div class="svg-stage" id="svg-stage" aria-hidden="true"></div>
+                <div class="screen-clock" id="screen-clock">
+                  <div class="clock-date" id="clock-date">Mon, Dec 7</div>
+                  <div class="clock-time tabular-nums" id="clock-time">14:14</div>
+                </div>
+
+                <div class="canvas-stage" id="canvas-stage" aria-hidden="true">
+                  <canvas id="preview-art-canvas" width="236" height="236"></canvas>
+                </div>
 
                 <div class="angle-stage">
                   <div class="angle-layer angle-layer--left" id="layer-left">
@@ -1402,7 +1694,7 @@
 
                   <div class="angle-layer angle-layer--center" id="layer-center">
                     <div class="angle-layer-kicker tabular-nums" id="preview-center-kicker">
-                      Text #01 · Image #01
+                      Text #01 · Art #01 · Idea #01
                     </div>
                     <div class="angle-text" id="preview-center-text"></div>
                     <span class="angle-accent-rule" aria-hidden="true"></span>
@@ -1416,15 +1708,15 @@
                 </div>
 
                 <div class="screen-footer">
-                  <span class="tabular-nums" id="screen-preset-code">Text #01 · Image #01</span>
+                  <span class="tabular-nums" id="screen-preset-code">T#01 · A#01 · D#01</span>
                   <span id="screen-angle-tag">Center View</span>
                 </div>
               </div>
             </div>
           </div>
 
-          <div class="preview-readout tabular-nums" id="preview-readout">
-            Text #01 · Image #01 · Center Angle (0.0°) · Tilt −6° to +6°
+          <div class="preview-readout tabular-nums" id="preview-readout" aria-live="polite">
+            Text #01 · Art #01 · Idea #01 · Center Angle (0.0°)
           </div>
 
           <div class="angle-segmented studio-angle-bar" role="group" aria-label="Select viewing angle">
@@ -1438,25 +1730,43 @@
               Right Angle
             </button>
           </div>
+
+          <div class="preview-quick-row">
+            <button
+              type="button"
+              id="safezone-quick-btn"
+              class="btn"
+              aria-pressed="false"
+            >
+              Safe-Zone Guide: Off
+            </button>
+            <button
+              type="button"
+              id="export-png-quick-btn"
+              class="btn btn-primary tabular-nums"
+            >
+              Download PNG (1080×2400)
+            </button>
+          </div>
         </div>
 
         <!-- Right Controls Stack -->
         <div class="controls-stack">
-          <!-- 33 Texts + 33 Simple SVG Images Pair Selector -->
+          <!-- 33+33+33 Selectors & Idea Applier -->
           <div class="panel">
             <div class="panel-header">
               <h2 class="panel-title tabular-nums" id="active-pair-heading">
-                Text #01 + Image #01
+                Text #01 + Art #01 + Idea #01
               </h2>
               <span class="panel-meta tabular-nums" id="active-pair-meta">
-                Commute · Matcha Leaf
+                Standard Framing
               </span>
             </div>
 
             <div class="pair-stack">
               <div class="sync-row">
                 <div class="sync-copy">
-                  <span class="sync-title">Link Text # &amp; Simple Image #</span>
+                  <span class="sync-title">Link Text # &amp; Canvas Artwork #</span>
                   <span class="sync-desc">Keep matching numbers synced or mix any 33×33 pair independently</span>
                 </div>
                 <button
@@ -1491,26 +1801,58 @@
                 </div>
               </div>
 
-              <!-- 33 Simple SVG Images Selector -->
+              <!-- 33 Procedural Canvas Geometric Artworks Selector -->
               <div class="selector-group">
                 <div class="selector-label-row">
-                  <label for="image-select" class="selector-label tabular-nums">
-                    Simple Inline SVG Image (#01–#33)
+                  <label for="art-select" class="selector-label tabular-nums">
+                    Canvas Geometric Artwork (#01–#33)
                   </label>
-                  <span class="selector-sub tabular-nums" id="image-meta-label">01 of 33</span>
+                  <span class="selector-sub tabular-nums" id="art-meta-label">01 of 33</span>
                 </div>
                 <div class="image-nav-row">
-                  <div class="mini-svg-thumb" id="mini-svg-thumb" aria-hidden="true"></div>
+                  <div class="mini-canvas-thumb" aria-hidden="true">
+                    <canvas id="mini-art-canvas" width="72" height="72"></canvas>
+                  </div>
                   <select
-                    id="image-select"
+                    id="art-select"
                     class="select-input tabular-nums"
-                    aria-label="Choose simple SVG image #01 through #33"
+                    aria-label="Choose Canvas geometric artwork #01 through #33"
                   ></select>
                   <div class="btn-group">
-                    <button type="button" id="img-prev-btn" class="btn">Prev</button>
-                    <button type="button" id="img-next-btn" class="btn">Next</button>
-                    <button type="button" id="img-random-btn" class="btn">Random</button>
+                    <button type="button" id="art-prev-btn" class="btn">Prev</button>
+                    <button type="button" id="art-next-btn" class="btn">Next</button>
+                    <button type="button" id="art-random-btn" class="btn">Random</button>
                   </div>
+                </div>
+              </div>
+
+              <!-- 33 Custom Phone Wallpaper Ideas Selector -->
+              <div class="selector-group">
+                <div class="selector-label-row">
+                  <label for="idea-select" class="selector-label tabular-nums">
+                    Custom Phone Wallpaper Idea (#01–#33)
+                  </label>
+                  <span class="selector-sub tabular-nums" id="idea-meta-label">01 of 33</span>
+                </div>
+                <div class="preset-nav-row">
+                  <select
+                    id="idea-select"
+                    class="select-input tabular-nums"
+                    aria-label="Choose custom wallpaper idea #01 through #33"
+                  ></select>
+                  <div class="btn-group">
+                    <button type="button" id="apply-idea-btn" class="btn btn-primary">
+                      Apply Idea
+                    </button>
+                    <button type="button" id="random-idea-btn" class="btn">
+                      Random Idea
+                    </button>
+                  </div>
+                </div>
+                <div class="idea-callout" id="idea-callout">
+                  <div class="idea-callout-meta tabular-nums" id="idea-callout-feature"></div>
+                  <p class="idea-callout-desc" id="idea-callout-desc"></p>
+                  <div class="idea-feedback" id="idea-feedback" aria-live="polite"></div>
                 </div>
               </div>
 
@@ -1598,10 +1940,10 @@
             </div>
           </div>
 
-          <!-- Eye-Comfort & Display Settings -->
+          <!-- Eye-Comfort & Tilt Controls -->
           <div class="panel" id="comfort">
             <div class="panel-header">
-              <h2 class="panel-title">Eye-Comfort &amp; Display</h2>
+              <h2 class="panel-title">Eye-Comfort &amp; Tilt Controls</h2>
               <span class="panel-meta">Red &amp; Matcha theme</span>
             </div>
 
@@ -1634,12 +1976,25 @@
 
               <button
                 type="button"
+                id="safezone-toggle"
+                class="toggle-card"
+                aria-pressed="false"
+              >
+                <span class="toggle-text">
+                  <span class="toggle-name">Phone Safe-Zone Guide</span>
+                  <span class="toggle-desc">Show lock clock &amp; dock margins</span>
+                </span>
+                <span class="toggle-state" id="safezone-state">Off</span>
+              </button>
+
+              <button
+                type="button"
                 id="clock-toggle"
                 class="toggle-card"
                 aria-pressed="true"
               >
                 <span class="toggle-text">
-                  <span class="toggle-name">Lock Clock Overlay</span>
+                  <span class="toggle-name">Lock Clock Preview</span>
                   <span class="toggle-desc">Preview lock-screen time &amp; date</span>
                 </span>
                 <span class="toggle-state" id="clock-state">Shown</span>
@@ -1657,20 +2012,89 @@
                 </span>
                 <span class="toggle-state" id="pointer-state">On</span>
               </button>
+
+              <button
+                type="button"
+                id="motion-toggle"
+                class="toggle-card"
+                aria-pressed="false"
+              >
+                <span class="toggle-text">
+                  <span class="toggle-name">Motion Sensor Tilt (±6°)</span>
+                  <span class="toggle-desc">Use phone gyroscope tilt when supported</span>
+                </span>
+                <span class="toggle-state" id="motion-state">Off</span>
+              </button>
             </div>
           </div>
 
-          <!-- 1-Click Wallpaper Note Copy & Optional $1 Ko-fi Tip Jar -->
+          <!-- Phone Wallpaper Export & Setup Assistant -->
+          <div class="panel" id="setup-assistant">
+            <div class="panel-header">
+              <h2 class="panel-title">Export &amp; Apply to Phone</h2>
+              <span class="panel-meta tabular-nums">1080×2400 universal PNG</span>
+            </div>
+
+            <div class="export-stack">
+              <div class="subcontrol-block">
+                <span class="subcontrol-label" id="target-label">Target Screen</span>
+                <div class="target-segmented" role="group" aria-labelledby="target-label">
+                  <button type="button" class="target-btn" data-target="lock" aria-pressed="true">
+                    Lock Screen
+                  </button>
+                  <button type="button" class="target-btn" data-target="home" aria-pressed="false">
+                    Home Screen
+                  </button>
+                  <button type="button" class="target-btn" data-target="both" aria-pressed="false">
+                    Both
+                  </button>
+                </div>
+              </div>
+
+              <div class="export-options-row">
+                <button
+                  type="button"
+                  id="export-clock-toggle"
+                  class="btn btn-subtle"
+                  aria-pressed="false"
+                >
+                  Export Clock Stamp: Off (Clean)
+                </button>
+              </div>
+
+              <div class="export-actions">
+                <button type="button" id="export-png-btn" class="btn btn-primary tabular-nums">
+                  Download High-Res PNG (1080×2400)
+                </button>
+                <button type="button" id="share-png-btn" class="btn btn-matcha">
+                  Share PNG Image
+                </button>
+              </div>
+
+              <div class="export-feedback" id="export-feedback" aria-live="polite"></div>
+
+              <ol class="setup-steps" id="target-steps"></ol>
+
+              <p class="setup-honest">
+                Honest note: static web pages in a browser cannot bypass native OS permissions to automatically overwrite
+                your system lock screen without your confirmation in your phone’s wallpaper picker. Downloading or
+                sharing a universal 1080×2400 PNG gives every iOS and Android gallery a ready-to-apply image with zero
+                SVG compatibility issues.
+              </p>
+            </div>
+          </div>
+
+          <!-- 1-Click Setup Note Copy & Optional $1 Ko-fi Tip Jar -->
           <div class="panel" id="support">
             <div class="panel-header">
-              <h2 class="panel-title">Wallpaper Note &amp; Tip Jar</h2>
+              <h2 class="panel-title">Setup Note &amp; Tip Jar</h2>
               <span class="panel-meta">100% free · No paywalls</span>
             </div>
 
             <div class="support-actions">
               <div class="copy-row">
                 <button type="button" id="copy-note-btn" class="btn btn-primary tabular-nums">
-                  Copy Wallpaper Note (Text #01 · Image #01)
+                  Copy Wallpaper Setup Note
                 </button>
                 <span class="copy-feedback" id="copy-feedback" aria-live="polite"></span>
               </div>
@@ -1679,8 +2103,8 @@
                 <div class="kofi-copy">
                   <h3 class="kofi-title tabular-nums">Optional $1 Ko-fi Tip Jar</h3>
                   <p class="kofi-desc">
-                    All 33 texts, 33 simple inline SVG images, and angle editing are 100% free forever
-                    with zero locked tiers. Optional $1 tips help keep HandleVault running.
+                    All 33 texts, 33 Canvas artworks, 33 custom ideas, and 1080×2400 PNG exports stay 100% free
+                    forever with zero paywalls. Optional $1 tips help support HandleVault.
                   </p>
                 </div>
                 <div class="kofi-links">
@@ -1707,15 +2131,15 @@
         </div>
       </section>
 
-      <!-- 33 Texts + 33 Simple SVG Images Library -->
+      <!-- 33+33+33 Library Directory -->
       <section id="library" class="directory-section" aria-labelledby="directory-heading">
         <div class="directory-header">
           <div>
             <h2 id="directory-heading" class="directory-title tabular-nums">
-              33 Texts &amp; 33 Simple SVG Images Library
+              33+33+33 Library: Texts, Canvas Artworks &amp; Custom Ideas
             </h2>
             <p class="directory-sub" id="directory-sub">
-              Browse all 33 text-angle sets (#01–#33) or switch to inspect all 33 inline vector images (#01–#33).
+              Switch between all 33 text sets, all 33 procedural HTML5 Canvas geometric artworks, and all 33 custom phone wallpaper ideas.
             </p>
           </div>
           <div class="library-mode-tabs" role="tablist" aria-label="Library view">
@@ -1731,20 +2155,31 @@
             </button>
             <button
               type="button"
-              id="tab-images"
+              id="tab-arts"
               class="filter-tab tabular-nums"
               role="tab"
               aria-selected="false"
               aria-pressed="false"
             >
-              33 Simple SVG Images (#01–#33)
+              33 Canvas Artworks (#01–#33)
+            </button>
+            <button
+              type="button"
+              id="tab-ideas"
+              class="filter-tab tabular-nums"
+              role="tab"
+              aria-selected="false"
+              aria-pressed="false"
+            >
+              33 Custom Ideas (#01–#33)
             </button>
           </div>
         </div>
 
         <div class="filter-bar" id="filter-bar" role="group" aria-label="Filter text presets by context"></div>
         <div class="preset-grid" id="preset-grid"></div>
-        <div class="svg-grid" id="svg-grid" hidden></div>
+        <div class="art-grid" id="art-grid" hidden></div>
+        <div class="idea-grid" id="idea-grid" hidden></div>
       </section>
     </main>
 
@@ -1759,6 +2194,9 @@
       <button type="button" class="angle-btn" data-clean-angle="right" aria-pressed="false">
         Right
       </button>
+      <button type="button" id="clean-export-png-btn" class="btn btn-matcha">
+        Export PNG
+      </button>
       <button type="button" id="exit-clean-btn" class="btn btn-primary">
         Exit Clean View
       </button>
@@ -1767,7 +2205,7 @@
     <footer class="site-footer">
       <div class="container footer-inner">
         <div>
-          HandleVault 33+33 Angle Wallpaper · Static web preview &amp; screenshot tool (not physical privacy glass or native OS lock-screen control).
+          HandleVault 33+33+33 Custom Phone Wallpaper Studio · Static browser customizer &amp; universal 1080×2400 PNG exporter (cannot bypass native OS lock-screen permissions).
         </div>
         <div class="footer-links">
           <a href="https://ko-fi.com/handlevaultofficial" target="_blank" rel="noopener">
@@ -1784,7 +2222,7 @@
       (function () {
         'use strict';
 
-        var STORAGE_KEY = 'handlevault_33plus33_v1';
+        var STORAGE_KEY = 'handlevault_33x3_canvas_v1';
 
         var DEFAULT_TEXTS = [
           { id: 1, title: 'Train Seat Shield', category: 'Commute', tone: 'matcha', center: 'One chapter at a time.', left: 'Shoulder surfing? Enjoy the scenery instead.', right: 'Next stop: calm focus.' },
@@ -1822,195 +2260,840 @@
           { id: 33, title: 'HandleVault Signature', category: 'Focus', tone: 'crimson', center: 'Three angles. One quiet screen.', left: 'Left glance: guarded & calm.', right: 'Right glance: clear & intentional.' }
         ];
 
-        /* 33 Simple Inline SVG Images (#01-#33) */
-        var SIMPLE_SVGS = [
-          {
-            id: 1,
-            name: 'Matcha Leaf',
-            body: '<path d="M60 190 C60 110 110 45 185 45 C185 120 135 175 60 190 Z" fill="none" stroke="var(--svg-matcha)" stroke-width="6" stroke-linejoin="round"/><path d="M52 198 L158 72" stroke="var(--svg-ink)" stroke-width="4" stroke-linecap="round"/><circle cx="152" cy="84" r="10" fill="var(--svg-red)"/>'
-          },
-          {
-            id: 2,
-            name: 'Crimson Seal',
-            body: '<rect x="52" y="52" width="136" height="136" rx="18" fill="none" stroke="var(--svg-red)" stroke-width="7"/><line x1="120" y1="74" x2="120" y2="166" stroke="var(--svg-ink)" stroke-width="5" stroke-linecap="round"/><line x1="74" y1="120" x2="166" y2="120" stroke="var(--svg-matcha)" stroke-width="5" stroke-linecap="round"/><circle cx="152" cy="88" r="8" fill="var(--svg-red)"/>'
-          },
-          {
-            id: 3,
-            name: 'Rising Sun',
-            body: '<circle cx="120" cy="108" r="44" fill="var(--svg-red)" opacity="0.88"/><line x1="36" y1="154" x2="204" y2="154" stroke="var(--svg-ink)" stroke-width="5" stroke-linecap="round"/><line x1="58" y1="174" x2="182" y2="174" stroke="var(--svg-matcha)" stroke-width="5" stroke-linecap="round"/>'
-          },
-          {
-            id: 4,
-            name: 'Crescent Moon',
-            body: '<path d="M148 56 A64 64 0 1 0 184 158 A50 50 0 1 1 148 56 Z" fill="none" stroke="var(--svg-ink)" stroke-width="6" stroke-linejoin="round"/><circle cx="164" cy="78" r="8" fill="var(--svg-red)"/><line x1="56" y1="186" x2="172" y2="186" stroke="var(--svg-matcha)" stroke-width="4" stroke-linecap="round"/>'
-          },
-          {
-            id: 5,
-            name: 'Bamboo Stalks',
-            body: '<line x1="84" y1="42" x2="84" y2="196" stroke="var(--svg-matcha)" stroke-width="6" stroke-linecap="round"/><line x1="120" y1="54" x2="120" y2="196" stroke="var(--svg-ink)" stroke-width="6" stroke-linecap="round"/><line x1="156" y1="72" x2="156" y2="196" stroke="var(--svg-matcha)" stroke-width="6" stroke-linecap="round"/><line x1="74" y1="96" x2="94" y2="96" stroke="var(--svg-red)" stroke-width="4" stroke-linecap="round"/><line x1="110" y1="136" x2="130" y2="136" stroke="var(--svg-red)" stroke-width="4" stroke-linecap="round"/><path d="M156 106 C178 96 190 84 196 72 C176 76 164 88 156 106 Z" fill="var(--svg-matcha)"/>'
-          },
-          {
-            id: 6,
-            name: 'Mountain Ridge',
-            body: '<polyline points="32,174 96,78 144,142 174,104 210,174" fill="none" stroke="var(--svg-ink)" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><polyline points="64,174 114,116 156,174" fill="none" stroke="var(--svg-matcha)" stroke-width="4" stroke-linejoin="round"/><circle cx="168" cy="64" r="14" fill="var(--svg-red)"/>'
-          },
-          {
-            id: 7,
-            name: 'Concentric Ripples',
-            body: '<circle cx="120" cy="120" r="76" fill="none" stroke="var(--svg-matcha)" stroke-width="3" opacity="0.65"/><circle cx="120" cy="120" r="52" fill="none" stroke="var(--svg-ink)" stroke-width="4"/><circle cx="120" cy="120" r="28" fill="none" stroke="var(--svg-matcha)" stroke-width="5"/><circle cx="120" cy="120" r="9" fill="var(--svg-red)"/>'
-          },
-          {
-            id: 8,
-            name: 'Paper Lantern',
-            body: '<rect x="94" y="42" width="52" height="14" rx="4" fill="var(--svg-ink)"/><ellipse cx="120" cy="120" rx="50" ry="62" fill="none" stroke="var(--svg-red)" stroke-width="6"/><line x1="76" y1="100" x2="164" y2="100" stroke="var(--svg-matcha)" stroke-width="3"/><line x1="72" y1="120" x2="168" y2="120" stroke="var(--svg-matcha)" stroke-width="3"/><line x1="76" y1="140" x2="164" y2="140" stroke="var(--svg-matcha)" stroke-width="3"/><rect x="96" y="182" width="48" height="12" rx="4" fill="var(--svg-ink)"/>'
-          },
-          {
-            id: 9,
-            name: 'Torii Arch',
-            body: '<path d="M40 68 Q120 84 200 68" fill="none" stroke="var(--svg-red)" stroke-width="8" stroke-linecap="round"/><line x1="56" y1="96" x2="184" y2="96" stroke="var(--svg-ink)" stroke-width="6" stroke-linecap="round"/><line x1="78" y1="74" x2="72" y2="194" stroke="var(--svg-ink)" stroke-width="7" stroke-linecap="round"/><line x1="162" y1="74" x2="168" y2="194" stroke="var(--svg-ink)" stroke-width="7" stroke-linecap="round"/><line x1="120" y1="76" x2="120" y2="96" stroke="var(--svg-matcha)" stroke-width="6"/>'
-          },
-          {
-            id: 10,
-            name: 'Tea Bowl',
-            body: '<path d="M52 110 H188 C188 158 158 182 120 182 C82 182 52 158 52 110 Z" fill="none" stroke="var(--svg-ink)" stroke-width="6" stroke-linejoin="round"/><line x1="88" y1="192" x2="152" y2="192" stroke="var(--svg-matcha)" stroke-width="5" stroke-linecap="round"/><path d="M98 88 C92 74 106 66 100 52" fill="none" stroke="var(--svg-matcha)" stroke-width="4" stroke-linecap="round"/><path d="M126 84 C120 70 134 60 128 46" fill="none" stroke="var(--svg-red)" stroke-width="4" stroke-linecap="round"/><path d="M150 90 C144 76 156 68 152 56" fill="none" stroke="var(--svg-matcha)" stroke-width="4" stroke-linecap="round"/>'
-          },
-          {
-            id: 11,
-            name: 'Compass Star',
-            body: '<circle cx="120" cy="120" r="70" fill="none" stroke="var(--svg-matcha)" stroke-width="4"/><polygon points="120,46 134,106 194,120 134,134 120,194 106,134 46,120 106,106" fill="none" stroke="var(--svg-ink)" stroke-width="5" stroke-linejoin="round"/><polygon points="120,56 128,112 112,112" fill="var(--svg-red)"/>'
-          },
-          {
-            id: 12,
-            name: 'Privacy Shield',
-            body: '<path d="M120 44 L182 68 V122 C182 162 154 186 120 198 C86 186 58 162 58 122 V68 Z" fill="none" stroke="var(--svg-ink)" stroke-width="6" stroke-linejoin="round"/><line x1="84" y1="154" x2="156" y2="82" stroke="var(--svg-red)" stroke-width="6" stroke-linecap="round"/><circle cx="120" cy="118" r="14" fill="none" stroke="var(--svg-matcha)" stroke-width="4"/>'
-          },
-          {
-            id: 13,
-            name: 'Horizon Wave',
-            body: '<path d="M36 128 Q78 98 120 128 T204 128" fill="none" stroke="var(--svg-ink)" stroke-width="6" stroke-linecap="round"/><path d="M36 154 Q78 126 120 154 T204 154" fill="none" stroke="var(--svg-matcha)" stroke-width="5" stroke-linecap="round"/><path d="M54 180 Q88 162 120 180 T186 180" fill="none" stroke="var(--svg-matcha)" stroke-width="4" stroke-linecap="round" opacity="0.7"/><circle cx="120" cy="76" r="14" fill="var(--svg-red)"/>'
-          },
-          {
-            id: 14,
-            name: 'Hourglass',
-            body: '<line x1="68" y1="52" x2="172" y2="52" stroke="var(--svg-ink)" stroke-width="6" stroke-linecap="round"/><line x1="68" y1="188" x2="172" y2="188" stroke="var(--svg-ink)" stroke-width="6" stroke-linecap="round"/><path d="M78 56 L120 120 L162 56 M78 184 L120 120 L162 184" fill="none" stroke="var(--svg-matcha)" stroke-width="5" stroke-linejoin="round"/><polygon points="94,178 146,178 120,148" fill="var(--svg-red)"/>'
-          },
-          {
-            id: 15,
-            name: 'Origami Crane',
-            body: '<polygon points="44,126 120,96 196,126 120,152" fill="none" stroke="var(--svg-ink)" stroke-width="5" stroke-linejoin="round"/><polyline points="120,96 102,48 148,108" fill="none" stroke="var(--svg-matcha)" stroke-width="5" stroke-linejoin="round"/><polyline points="196,126 212,102 182,116" fill="none" stroke="var(--svg-red)" stroke-width="5" stroke-linejoin="round"/>'
-          },
-          {
-            id: 16,
-            name: 'Minimal Grid',
-            body: '<rect x="54" y="54" width="36" height="36" rx="6" fill="none" stroke="var(--svg-ink)" stroke-width="4"/><rect x="102" y="54" width="36" height="36" rx="6" fill="none" stroke="var(--svg-matcha)" stroke-width="4"/><rect x="150" y="54" width="36" height="36" rx="6" fill="none" stroke="var(--svg-ink)" stroke-width="4"/><rect x="54" y="102" width="36" height="36" rx="6" fill="none" stroke="var(--svg-matcha)" stroke-width="4"/><rect x="102" y="102" width="36" height="36" rx="6" fill="var(--svg-red)"/><rect x="150" y="102" width="36" height="36" rx="6" fill="none" stroke="var(--svg-matcha)" stroke-width="4"/><rect x="54" y="150" width="36" height="36" rx="6" fill="none" stroke="var(--svg-ink)" stroke-width="4"/><rect x="102" y="150" width="36" height="36" rx="6" fill="none" stroke="var(--svg-matcha)" stroke-width="4"/><rect x="150" y="150" width="36" height="36" rx="6" fill="none" stroke="var(--svg-ink)" stroke-width="4"/>'
-          },
-          {
-            id: 17,
-            name: 'Rain Drops',
-            body: '<path d="M80 68 C80 68 62 96 62 110 A18 18 0 0 0 98 110 C98 96 80 68 80 68 Z" fill="none" stroke="var(--svg-matcha)" stroke-width="5"/><path d="M124 48 C124 48 104 82 104 98 A20 20 0 0 0 144 98 C144 82 124 48 124 48 Z" fill="var(--svg-red)"/><path d="M162 102 C162 102 144 130 144 144 A18 18 0 0 0 180 144 C180 130 162 102 162 102 Z" fill="none" stroke="var(--svg-ink)" stroke-width="5"/><line x1="56" y1="184" x2="184" y2="184" stroke="var(--svg-matcha)" stroke-width="4" stroke-linecap="round"/>'
-          },
-          {
-            id: 18,
-            name: 'Ginkgo Fan',
-            body: '<path d="M120 156 L60 96 C66 64 98 54 116 74 L120 90 L124 74 C142 54 174 64 180 96 Z" fill="none" stroke="var(--svg-matcha)" stroke-width="6" stroke-linejoin="round"/><line x1="120" y1="156" x2="120" y2="196" stroke="var(--svg-ink)" stroke-width="5" stroke-linecap="round"/><circle cx="120" cy="116" r="7" fill="var(--svg-red)"/>'
-          },
-          {
-            id: 19,
-            name: 'Window Frame',
-            body: '<path d="M64 190 V106 A56 56 0 0 1 176 106 V190 Z" fill="none" stroke="var(--svg-ink)" stroke-width="6" stroke-linejoin="round"/><line x1="120" y1="50" x2="120" y2="190" stroke="var(--svg-matcha)" stroke-width="4"/><line x1="64" y1="126" x2="176" y2="126" stroke="var(--svg-matcha)" stroke-width="4"/><circle cx="148" cy="92" r="10" fill="var(--svg-red)"/>'
-          },
-          {
-            id: 20,
-            name: 'Stepping Stones',
-            body: '<ellipse cx="120" cy="172" rx="56" ry="16" fill="none" stroke="var(--svg-ink)" stroke-width="5"/><ellipse cx="120" cy="138" rx="42" ry="14" fill="none" stroke="var(--svg-matcha)" stroke-width="5"/><ellipse cx="120" cy="106" rx="28" ry="12" fill="none" stroke="var(--svg-ink)" stroke-width="5"/><circle cx="120" cy="76" r="11" fill="var(--svg-red)"/>'
-          },
-          {
-            id: 21,
-            name: 'Prism Beam',
-            body: '<polygon points="120,56 62,168 178,168" fill="none" stroke="var(--svg-ink)" stroke-width="6" stroke-linejoin="round"/><line x1="34" y1="126" x2="88" y2="118" stroke="var(--svg-matcha)" stroke-width="5" stroke-linecap="round"/><line x1="152" y1="118" x2="206" y2="98" stroke="var(--svg-red)" stroke-width="5" stroke-linecap="round"/><line x1="156" y1="128" x2="208" y2="146" stroke="var(--svg-matcha)" stroke-width="4" stroke-linecap="round"/>'
-          },
-          {
-            id: 22,
-            name: 'Bonsai Canopy',
-            body: '<path d="M112 186 C112 152 134 142 126 112 C122 96 102 92 94 78" fill="none" stroke="var(--svg-ink)" stroke-width="6" stroke-linecap="round"/><rect x="74" y="184" width="92" height="14" rx="5" fill="none" stroke="var(--svg-red)" stroke-width="4"/><ellipse cx="86" cy="74" rx="34" ry="15" fill="none" stroke="var(--svg-matcha)" stroke-width="5"/><ellipse cx="152" cy="96" rx="32" ry="14" fill="none" stroke="var(--svg-matcha)" stroke-width="5"/>'
-          },
-          {
-            id: 23,
-            name: 'Temple Bell',
-            body: '<path d="M74 156 C74 96 86 64 120 64 C154 64 166 96 166 156 Z" fill="none" stroke="var(--svg-ink)" stroke-width="6" stroke-linejoin="round"/><circle cx="120" cy="52" r="9" fill="none" stroke="var(--svg-matcha)" stroke-width="4"/><line x1="60" y1="156" x2="180" y2="156" stroke="var(--svg-ink)" stroke-width="6" stroke-linecap="round"/><circle cx="120" cy="172" r="10" fill="var(--svg-red)"/>'
-          },
-          {
-            id: 24,
-            name: 'Open Book',
-            body: '<path d="M44 74 C76 74 104 82 120 96 C136 82 164 74 196 74 V168 C164 168 136 176 120 188 C104 176 76 168 44 168 Z" fill="none" stroke="var(--svg-ink)" stroke-width="6" stroke-linejoin="round"/><line x1="120" y1="96" x2="120" y2="188" stroke="var(--svg-matcha)" stroke-width="4"/><path d="M148 78 V136 L158 126 L168 136 V78 Z" fill="var(--svg-red)"/>'
-          },
-          {
-            id: 25,
-            name: 'Keyhole Guard',
-            body: '<circle cx="120" cy="120" r="68" fill="none" stroke="var(--svg-matcha)" stroke-width="5"/><circle cx="120" cy="104" r="18" fill="none" stroke="var(--svg-ink)" stroke-width="6"/><path d="M110 120 L104 160 H136 L130 120" fill="none" stroke="var(--svg-ink)" stroke-width="6" stroke-linejoin="round"/><circle cx="120" cy="104" r="6" fill="var(--svg-red)"/>'
-          },
-          {
-            id: 26,
-            name: 'Spiral Shell',
-            body: '<path d="M120 120 C120 106 136 106 136 120 C136 142 104 142 104 116 C104 84 152 84 152 122 C152 166 86 166 86 114 C86 62 174 62 174 126 C174 184 68 184 68 110" fill="none" stroke="var(--svg-ink)" stroke-width="5" stroke-linecap="round"/><circle cx="120" cy="120" r="7" fill="var(--svg-red)"/>'
-          },
-          {
-            id: 27,
-            name: 'Lotus Petal',
-            body: '<path d="M120 50 C142 84 142 132 120 162 C98 132 98 84 120 50 Z" fill="none" stroke="var(--svg-ink)" stroke-width="5"/><path d="M120 162 C82 146 66 112 72 80 C98 96 112 128 120 162 Z" fill="none" stroke="var(--svg-matcha)" stroke-width="5"/><path d="M120 162 C158 146 174 112 168 80 C142 96 128 128 120 162 Z" fill="none" stroke="var(--svg-matcha)" stroke-width="5"/><line x1="66" y1="180" x2="174" y2="180" stroke="var(--svg-red)" stroke-width="5" stroke-linecap="round"/>'
-          },
-          {
-            id: 28,
-            name: 'Bridge Arc',
-            body: '<path d="M40 142 Q120 74 200 142" fill="none" stroke="var(--svg-red)" stroke-width="6" stroke-linecap="round"/><path d="M52 154 Q120 96 188 154" fill="none" stroke="var(--svg-ink)" stroke-width="5" stroke-linecap="round"/><line x1="36" y1="172" x2="204" y2="172" stroke="var(--svg-matcha)" stroke-width="4" stroke-linecap="round"/>'
-          },
-          {
-            id: 29,
-            name: 'Candle Flame',
-            body: '<path d="M120 46 C138 72 140 94 120 108 C100 94 102 72 120 46 Z" fill="var(--svg-red)"/><rect x="96" y="118" width="48" height="72" rx="8" fill="none" stroke="var(--svg-ink)" stroke-width="6"/><line x1="120" y1="108" x2="120" y2="118" stroke="var(--svg-matcha)" stroke-width="4"/>'
-          },
-          {
-            id: 30,
-            name: 'Cloud Drift',
-            body: '<path d="M64 152 H174 A22 22 0 0 0 170 108 A32 32 0 0 0 108 98 A24 24 0 0 0 64 152 Z" fill="none" stroke="var(--svg-ink)" stroke-width="6" stroke-linejoin="round"/><line x1="50" y1="174" x2="152" y2="174" stroke="var(--svg-matcha)" stroke-width="4" stroke-linecap="round"/><circle cx="164" cy="76" r="12" fill="var(--svg-red)"/>'
-          },
-          {
-            id: 31,
-            name: 'Pine Branch',
-            body: '<line x1="48" y1="170" x2="188" y2="76" stroke="var(--svg-ink)" stroke-width="6" stroke-linecap="round"/><polyline points="86,102 108,130 132,96" fill="none" stroke="var(--svg-matcha)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><polyline points="128,74 148,104 176,70" fill="none" stroke="var(--svg-matcha)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="168" cy="148" r="11" fill="var(--svg-red)"/>'
-          },
-          {
-            id: 32,
-            name: 'Eclipse Ring',
-            body: '<circle cx="114" cy="120" r="54" fill="none" stroke="var(--svg-red)" stroke-width="7"/><circle cx="132" cy="120" r="46" fill="none" stroke="var(--svg-ink)" stroke-width="5"/><circle cx="120" cy="120" r="76" fill="none" stroke="var(--svg-matcha)" stroke-width="3" stroke-dasharray="10 10"/>'
-          },
-          {
-            id: 33,
-            name: 'Tri-Angle Emblem',
-            body: '<polygon points="120,46 56,166 184,166" fill="none" stroke="var(--svg-ink)" stroke-width="6" stroke-linejoin="round"/><line x1="120" y1="46" x2="120" y2="166" stroke="var(--svg-matcha)" stroke-width="4"/><circle cx="120" cy="124" r="14" fill="var(--svg-red)"/><line x1="48" y1="186" x2="192" y2="186" stroke="var(--svg-matcha)" stroke-width="4" stroke-linecap="round"/>'
-          }
+        /* 33 Procedural HTML5 Canvas Geometric Artworks (#01-#33) */
+        var CANVAS_ARTS = [
+          { id: 1, name: 'Matcha Leaf Arc' },
+          { id: 2, name: 'Crimson Seal Frame' },
+          { id: 3, name: 'Horizon Solar Disc' },
+          { id: 4, name: 'Crescent & North Point' },
+          { id: 5, name: 'Triple Bamboo Nodes' },
+          { id: 6, name: 'Twin Mountain Peaks' },
+          { id: 7, name: 'Concentric Echo Rings' },
+          { id: 8, name: 'Geometric Lantern' },
+          { id: 9, name: 'Torii Gate Silhouette' },
+          { id: 10, name: 'Matcha Chawan & Steam' },
+          { id: 11, name: 'Compass Starburst' },
+          { id: 12, name: 'Side-Privacy Shield' },
+          { id: 13, name: 'Triple Sine Horizon' },
+          { id: 14, name: 'Precision Hourglass' },
+          { id: 15, name: 'Origami Polygon' },
+          { id: 16, name: 'Lattice 3×3 Matrix' },
+          { id: 17, name: 'Three Raindrops' },
+          { id: 18, name: 'Ginkgo Biloba Fan' },
+          { id: 19, name: 'Shoji Arch Window' },
+          { id: 20, name: 'Balanced Cairn Stones' },
+          { id: 21, name: 'Optical Prism Ray' },
+          { id: 22, name: 'Geometric Bonsai' },
+          { id: 23, name: 'Temple Bell Dome' },
+          { id: 24, name: 'Open Folio Pages' },
+          { id: 25, name: 'Vault Keyhole' },
+          { id: 26, name: 'Fibonacci Spiral' },
+          { id: 27, name: 'Blooming Lotus' },
+          { id: 28, name: 'Arched Footbridge' },
+          { id: 29, name: 'Taper Candle Flame' },
+          { id: 30, name: 'Layered Horizon Clouds' },
+          { id: 31, name: 'Pine Bough Angles' },
+          { id: 32, name: 'Solar Eclipse Corona' },
+          { id: 33, name: 'Tri-Angle Facet Emblem' }
         ];
 
-        function buildSvgMarkup(imgObj) {
-          return (
-            '<svg viewBox="0 0 240 240" role="img" aria-label="' +
-            imgObj.name +
-            '">' +
-            imgObj.body +
-            '</svg>'
-          );
+        /* 33 Custom Phone Wallpaper Ideas (#01-#33) */
+        var CUSTOM_IDEAS = [
+          { id: 1, title: 'Lock Clock Clearance', feature: 'Top 24% Clock Safe-Zone', desc: 'Adds top safe-zone padding and lowers artwork so OS lock-screen clocks never overlap text.', textId: 1, artId: 1, angle: 'center', layout: 'clock-clear', safeZone: true, showClock: true, calm: false, theme: 'light' },
+          { id: 2, title: 'Bottom Dock Breathing Room', feature: 'Bottom 15% Dock Clearance', desc: 'Lifts focal typography above bottom home-screen app docks and lock-screen camera shortcuts.', textId: 2, artId: 10, angle: 'center', layout: 'dock-clear', safeZone: true, showClock: false, calm: false, theme: 'light' },
+          { id: 3, title: 'Left Shoulder-Surf Guard', feature: 'Left-Angle Privacy Text Swap', desc: 'Switches immediately to Left Angle privacy text with side-louver framing for crowded commutes.', textId: 3, artId: 12, angle: 'left', layout: 'standard', safeZone: false, showClock: true, calm: false, theme: 'dark' },
+          { id: 4, title: 'Midnight Low-Glare Reading', feature: 'Night Eye-Strain Tint', desc: 'Engages Calm / Low-Glare mode in Dark theme to cut harsh white emission before sleep.', textId: 4, artId: 4, angle: 'center', layout: 'minimal-center', safeZone: false, showClock: true, calm: true, theme: 'dark' },
+          { id: 5, title: 'Compact Small-Screen Read', feature: 'Compact 4.7" Fit + Safe Margins', desc: 'Applies compact artwork framing and safe-zone alignment for effortless single-screen legibility.', textId: 5, artId: 7, angle: 'center', layout: 'compact-small', safeZone: true, showClock: true, calm: false, theme: 'light' },
+          { id: 6, title: 'Right-Side Habit Cue', feature: 'Right-Angle Alternate Prompt', desc: 'Frames the Right-Side angle reminder with crisp right-aligned balance for daily habits.', textId: 6, artId: 2, angle: 'right', layout: 'standard', safeZone: false, showClock: true, calm: false, theme: 'dark' },
+          { id: 7, title: 'Home Screen Widget Gap', feature: 'Clock-Off Home Grid Layout', desc: 'Hides lock-screen clock overlay and raises dock clearance for clean home-screen icon legibility.', textId: 7, artId: 16, angle: 'center', layout: 'dock-clear', safeZone: true, showClock: false, calm: false, theme: 'dark' },
+          { id: 8, title: 'Crisp Daylight Matcha Paper', feature: 'Daylight Matcha Paper Frame', desc: 'Switches to crisp paper-matcha surface with clock clearance for bright outdoor legibility.', textId: 8, artId: 24, angle: 'center', layout: 'clock-clear', safeZone: false, showClock: true, calm: false, theme: 'light' },
+          { id: 9, title: 'Notch & Island Buffer', feature: 'Top Bezel Sensor Margin', desc: 'Drops artwork and text below Dynamic Island / camera cutouts with safe-zone lines visible.', textId: 9, artId: 9, angle: 'center', layout: 'clock-clear', safeZone: true, showClock: true, calm: false, theme: 'light' },
+          { id: 10, title: 'Soft Dawn Low-Glare', feature: 'Morning Calm Filter', desc: 'Pairs Calm / Low-Glare with Light Matcha tones for gentle first-pickups in the morning.', textId: 10, artId: 3, angle: 'center', layout: 'minimal-center', safeZone: false, showClock: true, calm: true, theme: 'light' },
+          { id: 11, title: 'Gym Arm-Length Glance', feature: 'Crimson Compact Lock Display', desc: 'Frames dark crimson contrast in compact layout so fitness cues read clearly at a glance.', textId: 11, artId: 20, angle: 'center', layout: 'compact-small', safeZone: false, showClock: true, calm: false, theme: 'dark' },
+          { id: 12, title: 'Desk Meeting Shield', feature: 'Left-Angle Confidential Mode', desc: 'Stages confidential side-guard text on Left Angle while keeping Center view calm.', textId: 12, artId: 25, angle: 'left', layout: 'clock-clear', safeZone: false, showClock: true, calm: false, theme: 'dark' },
+          { id: 13, title: 'Minimal Center Anchor', feature: 'Distraction-Free Center Focus', desc: 'Balances minimal typography and clean margins for single-line daily mantras.', textId: 13, artId: 32, angle: 'center', layout: 'minimal-center', safeZone: false, showClock: false, calm: false, theme: 'light' },
+          { id: 14, title: 'Code Review Dark Slate', feature: 'Low-Glare Dev Contrast', desc: 'Sets dark matcha slate with subtle louver lines for late-evening engineering sprints.', textId: 14, artId: 21, angle: 'center', layout: 'standard', safeZone: false, showClock: true, calm: true, theme: 'dark' },
+          { id: 15, title: 'Pocket-Pull Quick Read', feature: 'Compact Center Framing', desc: 'Combines compact artwork framing with safe-zone guides for quick walking glances.', textId: 15, artId: 18, angle: 'center', layout: 'compact-small', safeZone: true, showClock: true, calm: false, theme: 'light' },
+          { id: 16, title: 'Lecture Hall Low-Profile', feature: 'Dimmed Classroom View', desc: 'Reduces screen glare in dim rooms while keeping study prompts legible straight-on.', textId: 16, artId: 19, angle: 'center', layout: 'clock-clear', safeZone: false, showClock: true, calm: true, theme: 'dark' },
+          { id: 17, title: 'Queue Privacy Tilt', feature: 'Left-Angle Casual Guard', desc: 'Stages a polite side-glance reminder on Left Angle with paper-matcha daylight tones.', textId: 17, artId: 10, angle: 'left', layout: 'standard', safeZone: false, showClock: true, calm: false, theme: 'light' },
+          { id: 18, title: 'Tea Break Calm Screen', feature: 'Calm Light Matcha Balance', desc: 'Combines botanical Canvas geometry with warm low-glare filtering for restful breaks.', textId: 18, artId: 22, angle: 'center', layout: 'minimal-center', safeZone: false, showClock: false, calm: true, theme: 'light' },
+          { id: 19, title: 'Client Call Side Note', feature: 'Right-Angle Action Cue', desc: 'Highlights Right-Side action reminders while keeping front display composed.', textId: 19, artId: 11, angle: 'right', layout: 'dock-clear', safeZone: false, showClock: true, calm: false, theme: 'light' },
+          { id: 20, title: 'Sunday App-Free Lock', feature: 'Lock-Only Clean Layout', desc: 'Clears top and bottom safe zones so a quiet weekly reset wallpaper sits centered.', textId: 20, artId: 13, angle: 'center', layout: 'clock-clear', safeZone: true, showClock: true, calm: true, theme: 'light' },
+          { id: 21, title: 'Studio Sketch Margin', feature: 'Side-Border Safe Alignment', desc: 'Verifies left/right bezel margins with Safe-Zone Guide ON for curved OLED edges.', textId: 21, artId: 15, angle: 'center', layout: 'compact-small', safeZone: true, showClock: false, calm: false, theme: 'light' },
+          { id: 22, title: 'Crowded Transit Shield', feature: 'Left-Angle Transit Privacy', desc: 'Maximizes off-axis louver density on Left Angle for standing subway commutes.', textId: 22, artId: 12, angle: 'left', layout: 'dock-clear', safeZone: false, showClock: true, calm: false, theme: 'dark' },
+          { id: 23, title: 'Finance Screen Discreet', feature: 'Left Privacy + Clock Clear', desc: 'Frames personal ledger reminders cleanly below the lock clock with side-glance shield.', textId: 23, artId: 2, angle: 'left', layout: 'clock-clear', safeZone: true, showClock: true, calm: false, theme: 'dark' },
+          { id: 24, title: 'Botanical Calm Home', feature: 'Icon-Clear Home Canvas', desc: 'Removes lock clock and raises visual weight so app icons along the bottom dock stay readable.', textId: 24, artId: 27, angle: 'center', layout: 'dock-clear', safeZone: true, showClock: false, calm: true, theme: 'light' },
+          { id: 25, title: 'Private Journal Lock', feature: 'Warm Dark Sanctuary', desc: 'Sets dark seal tones with Calm low-glare for evening reflection without harsh backlight.', textId: 25, artId: 24, angle: 'center', layout: 'minimal-center', safeZone: false, showClock: true, calm: true, theme: 'dark' },
+          { id: 26, title: 'Crisp Clean PNG Export', feature: 'Clock-Off Clean Export', desc: 'Hides the preview clock overlay in compact framing for a crisp 1080×2400 PNG export.', textId: 26, artId: 16, angle: 'center', layout: 'compact-small', safeZone: false, showClock: false, calm: false, theme: 'light' },
+          { id: 27, title: 'Bedside Nightstand Mode', feature: 'Ultra-Low-Glare Dark', desc: 'Dark theme + Calm filter + soft lantern geometry for late-night time checks.', textId: 27, artId: 8, angle: 'center', layout: 'clock-clear', safeZone: false, showClock: true, calm: true, theme: 'dark' },
+          { id: 28, title: 'Exam Focus Lockscreen', feature: 'Right-Angle Study Prompt', desc: 'Pairs Center lock focus with Right-Angle study encouragement and clock clearance.', textId: 28, artId: 14, angle: 'right', layout: 'clock-clear', safeZone: true, showClock: true, calm: false, theme: 'dark' },
+          { id: 29, title: 'Founder Roadmap Guard', feature: 'Left Confidential + Dock Safe', desc: 'Protects roadmap notes on Left Angle while keeping bottom shortcut area clear.', textId: 29, artId: 28, angle: 'left', layout: 'dock-clear', safeZone: true, showClock: true, calm: false, theme: 'dark' },
+          { id: 30, title: 'Rainy Afternoon Mute', feature: 'Soft Calm Matcha', desc: 'Reduces glare on overcast days with balanced matcha droplets and calm centered text.', textId: 30, artId: 17, angle: 'center', layout: 'minimal-center', safeZone: false, showClock: true, calm: true, theme: 'light' },
+          { id: 31, title: 'Vault Security Check', feature: 'Keyhole Side-Angle Guard', desc: 'Highlights side-angle security reminder with dark seal framing and clock clearance.', textId: 31, artId: 25, angle: 'left', layout: 'clock-clear', safeZone: false, showClock: true, calm: false, theme: 'dark' },
+          { id: 32, title: 'Mindful Reply Pause', feature: 'Right-Angle Grounding Cue', desc: 'Offers a calm Right-Angle reminder with compact framing for quick daily check-ins.', textId: 32, artId: 30, angle: 'right', layout: 'compact-small', safeZone: false, showClock: true, calm: true, theme: 'light' },
+          { id: 33, title: 'Tri-Angle Signature Setup', feature: 'Complete 33+33+33 Balanced Frame', desc: 'Activates Safe-Zone Guide with Tri-Angle Emblem so Left, Center, and Right views all align cleanly.', textId: 33, artId: 33, angle: 'center', layout: 'clock-clear', safeZone: true, showClock: true, calm: false, theme: 'light' }
+        ];
+
+        var LAYOUT_LABELS = {
+          'standard': 'Standard Framing',
+          'clock-clear': 'Clock Safe-Zone Clearance',
+          'dock-clear': 'Bottom Dock Clearance',
+          'compact-small': 'Compact Small-Screen Fit',
+          'minimal-center': 'Minimal Center Focus'
+        };
+
+        var TONE_PALETTES = {
+          'matcha': {
+            bgTop: '#1b2418',
+            bgMid: '#243120',
+            bgBot: '#161c14',
+            glow1: 'rgba(135, 171, 110, 0.28)',
+            glow2: 'rgba(185, 28, 28, 0.2)',
+            text: '#f2f5ee',
+            muted: '#bcc8b4',
+            ink: '#e5ecde',
+            matcha: '#8eb374',
+            red: '#ef4444',
+            louver: 'rgba(0, 0, 0, 0.16)'
+          },
+          'crimson': {
+            bgTop: '#211516',
+            bgMid: '#2a1919',
+            bgBot: '#161a14',
+            glow1: 'rgba(185, 28, 28, 0.36)',
+            glow2: 'rgba(92, 128, 71, 0.25)',
+            text: '#f7f2f0',
+            muted: '#cbbab7',
+            ink: '#f3e9e7',
+            matcha: '#95b87c',
+            red: '#f87171',
+            louver: 'rgba(0, 0, 0, 0.16)'
+          },
+          'paper-matcha': {
+            bgTop: '#eff3e8',
+            bgMid: '#e4ebdb',
+            bgBot: '#edf0e6',
+            glow1: 'rgba(185, 28, 28, 0.12)',
+            glow2: 'rgba(70, 99, 52, 0.16)',
+            text: '#192217',
+            muted: '#505e4b',
+            ink: '#243020',
+            matcha: '#466334',
+            red: '#b91c1c',
+            louver: 'rgba(24, 32, 22, 0.08)'
+          },
+          'seal-dark': {
+            bgTop: '#121611',
+            bgMid: '#1a2118',
+            bgBot: '#141212',
+            glow1: 'rgba(185, 28, 28, 0.24)',
+            glow2: 'rgba(74, 103, 54, 0.22)',
+            text: '#eff2eb',
+            muted: '#a4b29c',
+            ink: '#e2e9dc',
+            matcha: '#86aa6e',
+            red: '#dc2626',
+            louver: 'rgba(0, 0, 0, 0.16)'
+          }
+        };
+
+        var TARGET_GUIDES = {
+          lock: [
+            '<strong>Download or Share High-Res PNG:</strong> Tap <strong>Download High-Res PNG (1080×2400)</strong> or <strong>Share PNG Image</strong> (with Export Clock Stamp kept Off so your phone’s native lock clock stays unobstructed).',
+            '<strong>Open System Wallpaper Picker:</strong> On iOS open <strong>Photos / Files → Share → Use as Wallpaper</strong>; on Android open <strong>Gallery → Set as wallpaper</strong>, then choose <strong>Lock Screen</strong>.',
+            '<strong>Verify Clock Clearance:</strong> Toggle <strong>Phone Safe-Zone Guide</strong> or apply Idea <strong>#01 Lock Clock Clearance</strong> before exporting.'
+          ],
+          home: [
+            '<strong>Download or Share High-Res PNG:</strong> Tap <strong>Download High-Res PNG (1080×2400)</strong> (try Idea <strong>#02 Bottom Dock Breathing Room</strong> or <strong>#07 Home Screen Widget Gap</strong> for clean icon margins).',
+            '<strong>Set Home Screen:</strong> Open the saved PNG in <strong>Photos / Gallery → Use as Wallpaper</strong> and confirm <strong>Home Screen</strong>.',
+            '<strong>Framing Tip:</strong> Toggle <strong>Phone Safe-Zone Guide</strong> to verify top icon spacing and bottom dock clearance before exporting.'
+          ],
+          both: [
+            '<strong>Download or Share High-Res PNG:</strong> Tap <strong>Download High-Res PNG (1080×2400)</strong> (try Idea <strong>#33 Tri-Angle Signature Setup</strong> for balanced top clock and bottom dock clearance).',
+            '<strong>Apply to Both Screens:</strong> Open the PNG in <strong>Photos / Gallery → Set as Wallpaper → Set Pair / Both</strong>.',
+            '<strong>Multi-Angle Setup:</strong> Export one PNG in <strong>Left Angle</strong> for your Lock Screen privacy guard and one in <strong>Center Angle</strong> for your Home Screen.'
+          ]
+        };
+
+        /* Procedural HTML5 Canvas 2D renderer for all 33 geometric artworks (#01-#33) */
+        function drawGeometricArtwork(ctx, id, size, pal, tiltOffset) {
+          var s = size / 240;
+          ctx.save();
+          ctx.scale(s, s);
+          if (tiltOffset) {
+            ctx.translate(tiltOffset * 1.4, 0);
+          }
+          ctx.lineCap = 'round';
+          ctx.lineJoin = 'round';
+
+          var ink = pal.ink;
+          var matcha = pal.matcha;
+          var red = pal.red;
+
+          switch (id) {
+            case 1: // Matcha Leaf Arc
+              ctx.strokeStyle = matcha;
+              ctx.lineWidth = 6;
+              ctx.beginPath();
+              ctx.moveTo(60, 190);
+              ctx.bezierCurveTo(60, 110, 110, 45, 185, 45);
+              ctx.bezierCurveTo(185, 120, 135, 175, 60, 190);
+              ctx.stroke();
+              ctx.strokeStyle = ink;
+              ctx.lineWidth = 4;
+              ctx.beginPath();
+              ctx.moveTo(52, 198);
+              ctx.lineTo(158, 72);
+              ctx.stroke();
+              ctx.fillStyle = red;
+              ctx.beginPath();
+              ctx.arc(152, 84, 10, 0, Math.PI * 2);
+              ctx.fill();
+              break;
+
+            case 2: // Crimson Seal Frame
+              ctx.strokeStyle = red;
+              ctx.lineWidth = 7;
+              ctx.beginPath();
+              ctx.roundRect(52, 52, 136, 136, 18);
+              ctx.stroke();
+              ctx.strokeStyle = ink;
+              ctx.lineWidth = 5;
+              ctx.beginPath();
+              ctx.moveTo(120, 74);
+              ctx.lineTo(120, 166);
+              ctx.stroke();
+              ctx.strokeStyle = matcha;
+              ctx.beginPath();
+              ctx.moveTo(74, 120);
+              ctx.lineTo(166, 120);
+              ctx.stroke();
+              ctx.fillStyle = red;
+              ctx.beginPath();
+              ctx.arc(152, 88, 8, 0, Math.PI * 2);
+              ctx.fill();
+              break;
+
+            case 3: // Horizon Solar Disc
+              ctx.fillStyle = red;
+              ctx.globalAlpha *= 0.9;
+              ctx.beginPath();
+              ctx.arc(120, 108, 44, 0, Math.PI * 2);
+              ctx.fill();
+              ctx.globalAlpha = 1;
+              ctx.strokeStyle = ink;
+              ctx.lineWidth = 5;
+              ctx.beginPath();
+              ctx.moveTo(36, 154);
+              ctx.lineTo(204, 154);
+              ctx.stroke();
+              ctx.strokeStyle = matcha;
+              ctx.beginPath();
+              ctx.moveTo(58, 174);
+              ctx.lineTo(182, 174);
+              ctx.stroke();
+              break;
+
+            case 4: // Crescent & North Point
+              ctx.strokeStyle = ink;
+              ctx.lineWidth = 6;
+              ctx.beginPath();
+              ctx.arc(122, 114, 58, 0.45, Math.PI * 1.65);
+              ctx.stroke();
+              ctx.beginPath();
+              ctx.arc(140, 102, 46, Math.PI * 1.68, 0.42, true);
+              ctx.stroke();
+              ctx.fillStyle = red;
+              ctx.beginPath();
+              ctx.arc(166, 76, 9, 0, Math.PI * 2);
+              ctx.fill();
+              ctx.strokeStyle = matcha;
+              ctx.lineWidth = 4;
+              ctx.beginPath();
+              ctx.moveTo(56, 186);
+              ctx.lineTo(172, 186);
+              ctx.stroke();
+              break;
+
+            case 5: // Triple Bamboo Nodes
+              ctx.lineWidth = 6;
+              ctx.strokeStyle = matcha;
+              ctx.beginPath();
+              ctx.moveTo(84, 42); ctx.lineTo(84, 196);
+              ctx.moveTo(156, 72); ctx.lineTo(156, 196);
+              ctx.stroke();
+              ctx.strokeStyle = ink;
+              ctx.beginPath();
+              ctx.moveTo(120, 54); ctx.lineTo(120, 196);
+              ctx.stroke();
+              ctx.strokeStyle = red;
+              ctx.lineWidth = 4;
+              ctx.beginPath();
+              ctx.moveTo(74, 96); ctx.lineTo(94, 96);
+              ctx.moveTo(110, 136); ctx.lineTo(130, 136);
+              ctx.stroke();
+              ctx.fillStyle = matcha;
+              ctx.beginPath();
+              ctx.moveTo(156, 106);
+              ctx.quadraticCurveTo(182, 92, 196, 72);
+              ctx.quadraticCurveTo(170, 78, 156, 106);
+              ctx.fill();
+              break;
+
+            case 6: // Twin Mountain Peaks
+              ctx.strokeStyle = ink;
+              ctx.lineWidth = 6;
+              ctx.beginPath();
+              ctx.moveTo(32, 174);
+              ctx.lineTo(96, 78);
+              ctx.lineTo(144, 142);
+              ctx.lineTo(174, 104);
+              ctx.lineTo(210, 174);
+              ctx.stroke();
+              ctx.strokeStyle = matcha;
+              ctx.lineWidth = 4;
+              ctx.beginPath();
+              ctx.moveTo(64, 174);
+              ctx.lineTo(114, 116);
+              ctx.lineTo(156, 174);
+              ctx.stroke();
+              ctx.fillStyle = red;
+              ctx.beginPath();
+              ctx.arc(168, 64, 14, 0, Math.PI * 2);
+              ctx.fill();
+              break;
+
+            case 7: // Concentric Echo Rings
+              ctx.strokeStyle = matcha;
+              ctx.lineWidth = 3;
+              ctx.beginPath();
+              ctx.arc(120, 120, 76, 0, Math.PI * 2);
+              ctx.stroke();
+              ctx.strokeStyle = ink;
+              ctx.lineWidth = 4;
+              ctx.beginPath();
+              ctx.arc(120, 120, 52, 0, Math.PI * 2);
+              ctx.stroke();
+              ctx.strokeStyle = matcha;
+              ctx.lineWidth = 5;
+              ctx.beginPath();
+              ctx.arc(120, 120, 28, 0, Math.PI * 2);
+              ctx.stroke();
+              ctx.fillStyle = red;
+              ctx.beginPath();
+              ctx.arc(120, 120, 9, 0, Math.PI * 2);
+              ctx.fill();
+              break;
+
+            case 8: // Geometric Lantern
+              ctx.fillStyle = ink;
+              ctx.beginPath();
+              ctx.roundRect(94, 42, 52, 14, 4);
+              ctx.roundRect(96, 182, 48, 12, 4);
+              ctx.fill();
+              ctx.strokeStyle = red;
+              ctx.lineWidth = 6;
+              ctx.beginPath();
+              ctx.ellipse(120, 120, 50, 62, 0, 0, Math.PI * 2);
+              ctx.stroke();
+              ctx.strokeStyle = matcha;
+              ctx.lineWidth = 3;
+              ctx.beginPath();
+              ctx.moveTo(76, 100); ctx.lineTo(164, 100);
+              ctx.moveTo(72, 120); ctx.lineTo(168, 120);
+              ctx.moveTo(76, 140); ctx.lineTo(164, 140);
+              ctx.stroke();
+              break;
+
+            case 9: // Torii Gate Silhouette
+              ctx.strokeStyle = red;
+              ctx.lineWidth = 8;
+              ctx.beginPath();
+              ctx.moveTo(40, 68);
+              ctx.quadraticCurveTo(120, 84, 200, 68);
+              ctx.stroke();
+              ctx.strokeStyle = ink;
+              ctx.lineWidth = 6;
+              ctx.beginPath();
+              ctx.moveTo(56, 96); ctx.lineTo(184, 96);
+              ctx.moveTo(78, 74); ctx.lineTo(72, 194);
+              ctx.moveTo(162, 74); ctx.lineTo(168, 194);
+              ctx.stroke();
+              ctx.strokeStyle = matcha;
+              ctx.beginPath();
+              ctx.moveTo(120, 76); ctx.lineTo(120, 96);
+              ctx.stroke();
+              break;
+
+            case 10: // Matcha Chawan & Steam
+              ctx.strokeStyle = ink;
+              ctx.lineWidth = 6;
+              ctx.beginPath();
+              ctx.moveTo(52, 110);
+              ctx.lineTo(188, 110);
+              ctx.bezierCurveTo(188, 158, 158, 182, 120, 182);
+              ctx.bezierCurveTo(82, 182, 52, 158, 52, 110);
+              ctx.stroke();
+              ctx.strokeStyle = matcha;
+              ctx.lineWidth = 5;
+              ctx.beginPath();
+              ctx.moveTo(88, 192); ctx.lineTo(152, 192);
+              ctx.stroke();
+              ctx.lineWidth = 4;
+              ctx.beginPath();
+              ctx.moveTo(98, 88); ctx.bezierCurveTo(92, 74, 106, 66, 100, 52);
+              ctx.moveTo(150, 90); ctx.bezierCurveTo(144, 76, 156, 68, 152, 56);
+              ctx.stroke();
+              ctx.strokeStyle = red;
+              ctx.beginPath();
+              ctx.moveTo(126, 84); ctx.bezierCurveTo(120, 70, 134, 60, 128, 46);
+              ctx.stroke();
+              break;
+
+            case 11: // Compass Starburst
+              ctx.strokeStyle = matcha;
+              ctx.lineWidth = 4;
+              ctx.beginPath();
+              ctx.arc(120, 120, 70, 0, Math.PI * 2);
+              ctx.stroke();
+              ctx.strokeStyle = ink;
+              ctx.lineWidth = 5;
+              ctx.beginPath();
+              ctx.moveTo(120, 46); ctx.lineTo(134, 106); ctx.lineTo(194, 120);
+              ctx.lineTo(134, 134); ctx.lineTo(120, 194); ctx.lineTo(106, 134);
+              ctx.lineTo(46, 120); ctx.lineTo(106, 106); ctx.closePath();
+              ctx.stroke();
+              ctx.fillStyle = red;
+              ctx.beginPath();
+              ctx.moveTo(120, 56); ctx.lineTo(128, 112); ctx.lineTo(112, 112); ctx.closePath();
+              ctx.fill();
+              break;
+
+            case 12: // Side-Privacy Shield
+              ctx.strokeStyle = ink;
+              ctx.lineWidth = 6;
+              ctx.beginPath();
+              ctx.moveTo(120, 44); ctx.lineTo(182, 68); ctx.lineTo(182, 122);
+              ctx.bezierCurveTo(182, 162, 154, 186, 120, 198);
+              ctx.bezierCurveTo(86, 186, 58, 162, 58, 122);
+              ctx.lineTo(58, 68); ctx.closePath();
+              ctx.stroke();
+              ctx.strokeStyle = red;
+              ctx.beginPath();
+              ctx.moveTo(84, 154); ctx.lineTo(156, 82);
+              ctx.stroke();
+              ctx.strokeStyle = matcha;
+              ctx.lineWidth = 4;
+              ctx.beginPath();
+              ctx.arc(120, 118, 14, 0, Math.PI * 2);
+              ctx.stroke();
+              break;
+
+            case 13: // Triple Sine Horizon
+              ctx.strokeStyle = ink;
+              ctx.lineWidth = 6;
+              ctx.beginPath();
+              ctx.moveTo(36, 128);
+              ctx.quadraticCurveTo(78, 98, 120, 128);
+              ctx.quadraticCurveTo(162, 158, 204, 128);
+              ctx.stroke();
+              ctx.strokeStyle = matcha;
+              ctx.lineWidth = 5;
+              ctx.beginPath();
+              ctx.moveTo(36, 154);
+              ctx.quadraticCurveTo(78, 126, 120, 154);
+              ctx.quadraticCurveTo(162, 182, 204, 154);
+              ctx.stroke();
+              ctx.lineWidth = 4;
+              ctx.beginPath();
+              ctx.moveTo(54, 180);
+              ctx.quadraticCurveTo(88, 162, 120, 180);
+              ctx.quadraticCurveTo(152, 198, 186, 180);
+              ctx.stroke();
+              ctx.fillStyle = red;
+              ctx.beginPath();
+              ctx.arc(120, 76, 14, 0, Math.PI * 2);
+              ctx.fill();
+              break;
+
+            case 14: // Precision Hourglass
+              ctx.strokeStyle = ink;
+              ctx.lineWidth = 6;
+              ctx.beginPath();
+              ctx.moveTo(68, 52); ctx.lineTo(172, 52);
+              ctx.moveTo(68, 188); ctx.lineTo(172, 188);
+              ctx.stroke();
+              ctx.strokeStyle = matcha;
+              ctx.lineWidth = 5;
+              ctx.beginPath();
+              ctx.moveTo(78, 56); ctx.lineTo(120, 120); ctx.lineTo(162, 56);
+              ctx.moveTo(78, 184); ctx.lineTo(120, 120); ctx.lineTo(162, 184);
+              ctx.stroke();
+              ctx.fillStyle = red;
+              ctx.beginPath();
+              ctx.moveTo(94, 178); ctx.lineTo(146, 178); ctx.lineTo(120, 148); ctx.closePath();
+              ctx.fill();
+              break;
+
+            case 15: // Origami Polygon
+              ctx.strokeStyle = ink;
+              ctx.lineWidth = 5;
+              ctx.beginPath();
+              ctx.moveTo(44, 126); ctx.lineTo(120, 96); ctx.lineTo(196, 126); ctx.lineTo(120, 152); ctx.closePath();
+              ctx.stroke();
+              ctx.strokeStyle = matcha;
+              ctx.beginPath();
+              ctx.moveTo(120, 96); ctx.lineTo(102, 48); ctx.lineTo(148, 108);
+              ctx.stroke();
+              ctx.strokeStyle = red;
+              ctx.beginPath();
+              ctx.moveTo(196, 126); ctx.lineTo(212, 102); ctx.lineTo(182, 116);
+              ctx.stroke();
+              break;
+
+            case 16: // Lattice 3x3 Matrix
+              for (var r = 0; r < 3; r++) {
+                for (var c = 0; c < 3; c++) {
+                  var x = 54 + c * 48;
+                  var y = 54 + r * 48;
+                  if (r === 1 && c === 1) {
+                    ctx.fillStyle = red;
+                    ctx.beginPath();
+                    ctx.roundRect(x, y, 36, 36, 6);
+                    ctx.fill();
+                  } else {
+                    ctx.strokeStyle = (r + c) % 2 === 0 ? ink : matcha;
+                    ctx.lineWidth = 4;
+                    ctx.beginPath();
+                    ctx.roundRect(x, y, 36, 36, 6);
+                    ctx.stroke();
+                  }
+                }
+              }
+              break;
+
+            case 17: // Three Raindrops
+              ctx.strokeStyle = matcha;
+              ctx.lineWidth = 5;
+              ctx.beginPath();
+              ctx.moveTo(80, 68);
+              ctx.bezierCurveTo(80, 68, 62, 96, 62, 110);
+              ctx.arc(80, 110, 18, Math.PI, 0, true);
+              ctx.bezierCurveTo(98, 96, 80, 68, 80, 68);
+              ctx.stroke();
+              ctx.fillStyle = red;
+              ctx.beginPath();
+              ctx.moveTo(124, 48);
+              ctx.bezierCurveTo(124, 48, 104, 82, 104, 98);
+              ctx.arc(124, 98, 20, Math.PI, 0, true);
+              ctx.bezierCurveTo(144, 82, 124, 48, 124, 48);
+              ctx.fill();
+              ctx.strokeStyle = ink;
+              ctx.beginPath();
+              ctx.moveTo(162, 102);
+              ctx.bezierCurveTo(162, 102, 144, 130, 144, 144);
+              ctx.arc(162, 144, 18, Math.PI, 0, true);
+              ctx.bezierCurveTo(180, 130, 162, 102, 162, 102);
+              ctx.stroke();
+              ctx.strokeStyle = matcha;
+              ctx.lineWidth = 4;
+              ctx.beginPath();
+              ctx.moveTo(56, 184); ctx.lineTo(184, 184);
+              ctx.stroke();
+              break;
+
+            case 18: // Ginkgo Biloba Fan
+              ctx.strokeStyle = matcha;
+              ctx.lineWidth = 6;
+              ctx.beginPath();
+              ctx.moveTo(120, 156);
+              ctx.lineTo(60, 96);
+              ctx.bezierCurveTo(66, 64, 98, 54, 116, 74);
+              ctx.lineTo(120, 90);
+              ctx.lineTo(124, 74);
+              ctx.bezierCurveTo(142, 54, 174, 64, 180, 96);
+              ctx.closePath();
+              ctx.stroke();
+              ctx.strokeStyle = ink;
+              ctx.lineWidth = 5;
+              ctx.beginPath();
+              ctx.moveTo(120, 156); ctx.lineTo(120, 196);
+              ctx.stroke();
+              ctx.fillStyle = red;
+              ctx.beginPath();
+              ctx.arc(120, 116, 7, 0, Math.PI * 2);
+              ctx.fill();
+              break;
+
+            case 19: // Shoji Arch Window
+              ctx.strokeStyle = ink;
+              ctx.lineWidth = 6;
+              ctx.beginPath();
+              ctx.moveTo(64, 190);
+              ctx.lineTo(64, 106);
+              ctx.arc(120, 106, 56, Math.PI, 0);
+              ctx.lineTo(176, 190);
+              ctx.closePath();
+              ctx.stroke();
+              ctx.strokeStyle = matcha;
+              ctx.lineWidth = 4;
+              ctx.beginPath();
+              ctx.moveTo(120, 50); ctx.lineTo(120, 190);
+              ctx.moveTo(64, 126); ctx.lineTo(176, 126);
+              ctx.stroke();
+              ctx.fillStyle = red;
+              ctx.beginPath();
+              ctx.arc(148, 92, 10, 0, Math.PI * 2);
+              ctx.fill();
+              break;
+
+            case 20: // Balanced Cairn Stones
+              ctx.lineWidth = 5;
+              ctx.strokeStyle = ink;
+              ctx.beginPath(); ctx.ellipse(120, 172, 56, 16, 0, 0, Math.PI * 2); ctx.stroke();
+              ctx.strokeStyle = matcha;
+              ctx.beginPath(); ctx.ellipse(120, 138, 42, 14, 0, 0, Math.PI * 2); ctx.stroke();
+              ctx.strokeStyle = ink;
+              ctx.beginPath(); ctx.ellipse(120, 106, 28, 12, 0, 0, Math.PI * 2); ctx.stroke();
+              ctx.fillStyle = red;
+              ctx.beginPath(); ctx.arc(120, 76, 11, 0, Math.PI * 2); ctx.fill();
+              break;
+
+            case 21: // Optical Prism Ray
+              ctx.strokeStyle = ink;
+              ctx.lineWidth = 6;
+              ctx.beginPath();
+              ctx.moveTo(120, 56); ctx.lineTo(62, 168); ctx.lineTo(178, 168); ctx.closePath();
+              ctx.stroke();
+              ctx.strokeStyle = matcha;
+              ctx.lineWidth = 5;
+              ctx.beginPath(); ctx.moveTo(34, 126); ctx.lineTo(88, 118); ctx.stroke();
+              ctx.strokeStyle = red;
+              ctx.beginPath(); ctx.moveTo(152, 118); ctx.lineTo(206, 98); ctx.stroke();
+              ctx.strokeStyle = matcha;
+              ctx.lineWidth = 4;
+              ctx.beginPath(); ctx.moveTo(156, 128); ctx.lineTo(208, 146); ctx.stroke();
+              break;
+
+            case 22: // Geometric Bonsai
+              ctx.strokeStyle = ink;
+              ctx.lineWidth = 6;
+              ctx.beginPath();
+              ctx.moveTo(112, 184);
+              ctx.bezierCurveTo(112, 152, 134, 142, 126, 112);
+              ctx.bezierCurveTo(122, 96, 102, 92, 94, 78);
+              ctx.stroke();
+              ctx.strokeStyle = red;
+              ctx.lineWidth = 4;
+              ctx.beginPath(); ctx.roundRect(74, 184, 92, 14, 5); ctx.stroke();
+              ctx.strokeStyle = matcha;
+              ctx.lineWidth = 5;
+              ctx.beginPath(); ctx.ellipse(86, 74, 34, 15, 0, 0, Math.PI * 2); ctx.stroke();
+              ctx.beginPath(); ctx.ellipse(152, 96, 32, 14, 0, 0, Math.PI * 2); ctx.stroke();
+              break;
+
+            case 23: // Temple Bell Dome
+              ctx.strokeStyle = ink;
+              ctx.lineWidth = 6;
+              ctx.beginPath();
+              ctx.moveTo(74, 156);
+              ctx.bezierCurveTo(74, 96, 86, 64, 120, 64);
+              ctx.bezierCurveTo(154, 64, 166, 96, 166, 156);
+              ctx.closePath();
+              ctx.stroke();
+              ctx.beginPath(); ctx.moveTo(60, 156); ctx.lineTo(180, 156); ctx.stroke();
+              ctx.strokeStyle = matcha;
+              ctx.lineWidth = 4;
+              ctx.beginPath(); ctx.arc(120, 52, 9, 0, Math.PI * 2); ctx.stroke();
+              ctx.fillStyle = red;
+              ctx.beginPath(); ctx.arc(120, 172, 10, 0, Math.PI * 2); ctx.fill();
+              break;
+
+            case 24: // Open Folio Pages
+              ctx.strokeStyle = ink;
+              ctx.lineWidth = 6;
+              ctx.beginPath();
+              ctx.moveTo(44, 74);
+              ctx.bezierCurveTo(76, 74, 104, 82, 120, 96);
+              ctx.bezierCurveTo(136, 82, 164, 74, 196, 74);
+              ctx.lineTo(196, 168);
+              ctx.bezierCurveTo(164, 168, 136, 176, 120, 188);
+              ctx.bezierCurveTo(104, 176, 76, 168, 44, 168);
+              ctx.closePath();
+              ctx.stroke();
+              ctx.strokeStyle = matcha;
+              ctx.lineWidth = 4;
+              ctx.beginPath(); ctx.moveTo(120, 96); ctx.lineTo(120, 188); ctx.stroke();
+              ctx.fillStyle = red;
+              ctx.beginPath();
+              ctx.moveTo(148, 78); ctx.lineTo(148, 136); ctx.lineTo(158, 126); ctx.lineTo(168, 136); ctx.lineTo(168, 78); ctx.closePath();
+              ctx.fill();
+              break;
+
+            case 25: // Vault Keyhole
+              ctx.strokeStyle = matcha;
+              ctx.lineWidth = 5;
+              ctx.beginPath(); ctx.arc(120, 120, 68, 0, Math.PI * 2); ctx.stroke();
+              ctx.strokeStyle = ink;
+              ctx.lineWidth = 6;
+              ctx.beginPath(); ctx.arc(120, 104, 18, 0, Math.PI * 2); ctx.stroke();
+              ctx.beginPath();
+              ctx.moveTo(110, 120); ctx.lineTo(104, 160); ctx.lineTo(136, 160); ctx.lineTo(130, 120);
+              ctx.stroke();
+              ctx.fillStyle = red;
+              ctx.beginPath(); ctx.arc(120, 104, 6, 0, Math.PI * 2); ctx.fill();
+              break;
+
+            case 26: // Fibonacci Spiral
+              ctx.strokeStyle = ink;
+              ctx.lineWidth = 5;
+              ctx.beginPath();
+              for (var a = 0; a < 21; a++) {
+                var ang = a * 0.45;
+                var rad = 6 + a * 3.4;
+                var px = 120 + Math.cos(ang) * rad;
+                var py = 120 + Math.sin(ang) * rad;
+                if (a === 0) ctx.moveTo(px, py);
+                else ctx.lineTo(px, py);
+              }
+              ctx.stroke();
+              ctx.fillStyle = red;
+              ctx.beginPath(); ctx.arc(120, 120, 7, 0, Math.PI * 2); ctx.fill();
+              break;
+
+            case 27: // Blooming Lotus
+              ctx.lineWidth = 5;
+              ctx.strokeStyle = ink;
+              ctx.beginPath();
+              ctx.moveTo(120, 50);
+              ctx.bezierCurveTo(142, 84, 142, 132, 120, 162);
+              ctx.bezierCurveTo(98, 132, 98, 84, 120, 50);
+              ctx.stroke();
+              ctx.strokeStyle = matcha;
+              ctx.beginPath();
+              ctx.moveTo(120, 162);
+              ctx.bezierCurveTo(82, 146, 66, 112, 72, 80);
+              ctx.bezierCurveTo(98, 96, 112, 128, 120, 162);
+              ctx.stroke();
+              ctx.beginPath();
+              ctx.moveTo(120, 162);
+              ctx.bezierCurveTo(158, 146, 174, 112, 168, 80);
+              ctx.bezierCurveTo(142, 96, 128, 128, 120, 162);
+              ctx.stroke();
+              ctx.strokeStyle = red;
+              ctx.beginPath(); ctx.moveTo(66, 180); ctx.lineTo(174, 180); ctx.stroke();
+              break;
+
+            case 28: // Arched Footbridge
+              ctx.strokeStyle = red;
+              ctx.lineWidth = 6;
+              ctx.beginPath(); ctx.moveTo(40, 142); ctx.quadraticCurveTo(120, 74, 200, 142); ctx.stroke();
+              ctx.strokeStyle = ink;
+              ctx.lineWidth = 5;
+              ctx.beginPath(); ctx.moveTo(52, 154); ctx.quadraticCurveTo(120, 96, 188, 154); ctx.stroke();
+              ctx.strokeStyle = matcha;
+              ctx.lineWidth = 4;
+              ctx.beginPath(); ctx.moveTo(36, 172); ctx.lineTo(204, 172); ctx.stroke();
+              break;
+
+            case 29: // Taper Candle Flame
+              ctx.fillStyle = red;
+              ctx.beginPath();
+              ctx.moveTo(120, 46);
+              ctx.bezierCurveTo(138, 72, 140, 94, 120, 108);
+              ctx.bezierCurveTo(100, 94, 102, 72, 120, 46);
+              ctx.fill();
+              ctx.strokeStyle = ink;
+              ctx.lineWidth = 6;
+              ctx.beginPath(); ctx.roundRect(96, 118, 48, 72, 8); ctx.stroke();
+              ctx.strokeStyle = matcha;
+              ctx.lineWidth = 4;
+              ctx.beginPath(); ctx.moveTo(120, 108); ctx.lineTo(120, 118); ctx.stroke();
+              break;
+
+            case 30: // Layered Horizon Clouds
+              ctx.strokeStyle = ink;
+              ctx.lineWidth = 6;
+              ctx.beginPath();
+              ctx.moveTo(68, 152);
+              ctx.lineTo(174, 152);
+              ctx.arc(174, 130, 22, Math.PI / 2, -Math.PI / 2, true);
+              ctx.arc(136, 106, 30, 0, Math.PI, true);
+              ctx.arc(84, 126, 26, -Math.PI / 2, Math.PI / 2, true);
+              ctx.closePath();
+              ctx.stroke();
+              ctx.strokeStyle = matcha;
+              ctx.lineWidth = 4;
+              ctx.beginPath(); ctx.moveTo(50, 174); ctx.lineTo(152, 174); ctx.stroke();
+              ctx.fillStyle = red;
+              ctx.beginPath(); ctx.arc(166, 74, 12, 0, Math.PI * 2); ctx.fill();
+              break;
+
+            case 31: // Pine Bough Angles
+              ctx.strokeStyle = ink;
+              ctx.lineWidth = 6;
+              ctx.beginPath(); ctx.moveTo(48, 170); ctx.lineTo(188, 76); ctx.stroke();
+              ctx.strokeStyle = matcha;
+              ctx.lineWidth = 5;
+              ctx.beginPath();
+              ctx.moveTo(86, 102); ctx.lineTo(108, 130); ctx.lineTo(132, 96);
+              ctx.moveTo(128, 74); ctx.lineTo(148, 104); ctx.lineTo(176, 70);
+              ctx.stroke();
+              ctx.fillStyle = red;
+              ctx.beginPath(); ctx.arc(168, 148, 11, 0, Math.PI * 2); ctx.fill();
+              break;
+
+            case 32: // Solar Eclipse Corona
+              ctx.strokeStyle = red;
+              ctx.lineWidth = 7;
+              ctx.beginPath(); ctx.arc(114, 120, 54, 0, Math.PI * 2); ctx.stroke();
+              ctx.strokeStyle = ink;
+              ctx.lineWidth = 5;
+              ctx.beginPath(); ctx.arc(132, 120, 46, 0, Math.PI * 2); ctx.stroke();
+              ctx.strokeStyle = matcha;
+              ctx.lineWidth = 3;
+              ctx.setLineDash([10, 10]);
+              ctx.beginPath(); ctx.arc(120, 120, 76, 0, Math.PI * 2); ctx.stroke();
+              ctx.setLineDash([]);
+              break;
+
+            case 33: // Tri-Angle Facet Emblem
+            default:
+              ctx.strokeStyle = ink;
+              ctx.lineWidth = 6;
+              ctx.beginPath();
+              ctx.moveTo(120, 46); ctx.lineTo(56, 166); ctx.lineTo(184, 166); ctx.closePath();
+              ctx.stroke();
+              ctx.strokeStyle = matcha;
+              ctx.lineWidth = 4;
+              ctx.beginPath();
+              ctx.moveTo(120, 46); ctx.lineTo(120, 166);
+              ctx.moveTo(48, 186); ctx.lineTo(192, 186);
+              ctx.stroke();
+              ctx.fillStyle = red;
+              ctx.beginPath(); ctx.arc(120, 124, 14, 0, Math.PI * 2); ctx.fill();
+              break;
+          }
+
+          ctx.restore();
         }
 
         var state = {
           textId: 1,
-          imageId: 1,
-          syncTextImage: true,
+          artId: 1,
+          ideaId: 1,
+          syncTextArt: true,
           angle: 'center',
           tilt: 0,
           theme: 'light',
           calm: false,
+          safeZone: false,
           showClock: true,
           pointerTilt: true,
+          motionTilt: false,
+          exportClock: false,
+          targetScreen: 'lock',
+          layout: 'standard',
           cleanView: false,
           libraryTab: 'texts',
           categoryFilter: 'All',
@@ -2020,6 +3103,8 @@
         var pointerHovering = false;
         var reducedMotionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
         var copyTimer = null;
+        var ideaTimer = null;
+        var exportTimer = null;
 
         /* DOM refs */
         var htmlEl = document.documentElement;
@@ -2031,7 +3116,9 @@
         var screenClock = document.getElementById('screen-clock');
         var clockDate = document.getElementById('clock-date');
         var clockTime = document.getElementById('clock-time');
-        var svgStage = document.getElementById('svg-stage');
+        var canvasStage = document.getElementById('canvas-stage');
+        var previewArtCanvas = document.getElementById('preview-art-canvas');
+        var miniArtCanvas = document.getElementById('mini-art-canvas');
 
         var layerLeft = document.getElementById('layer-left');
         var layerCenter = document.getElementById('layer-center');
@@ -2054,12 +3141,19 @@
         var textNextBtn = document.getElementById('text-next-btn');
         var textRandomBtn = document.getElementById('text-random-btn');
 
-        var imageSelect = document.getElementById('image-select');
-        var imageMetaLabel = document.getElementById('image-meta-label');
-        var miniSvgThumb = document.getElementById('mini-svg-thumb');
-        var imgPrevBtn = document.getElementById('img-prev-btn');
-        var imgNextBtn = document.getElementById('img-next-btn');
-        var imgRandomBtn = document.getElementById('img-random-btn');
+        var artSelect = document.getElementById('art-select');
+        var artMetaLabel = document.getElementById('art-meta-label');
+        var artPrevBtn = document.getElementById('art-prev-btn');
+        var artNextBtn = document.getElementById('art-next-btn');
+        var artRandomBtn = document.getElementById('art-random-btn');
+
+        var ideaSelect = document.getElementById('idea-select');
+        var ideaMetaLabel = document.getElementById('idea-meta-label');
+        var applyIdeaBtn = document.getElementById('apply-idea-btn');
+        var randomIdeaBtn = document.getElementById('random-idea-btn');
+        var ideaCalloutFeature = document.getElementById('idea-callout-feature');
+        var ideaCalloutDesc = document.getElementById('idea-callout-desc');
+        var ideaFeedback = document.getElementById('idea-feedback');
 
         var tiltSlider = document.getElementById('tilt-slider');
         var tiltValue = document.getElementById('tilt-value');
@@ -2083,21 +3177,37 @@
         var calmState = document.getElementById('calm-state');
         var themeToggle = document.getElementById('theme-toggle');
         var themeState = document.getElementById('theme-state');
+        var safezoneToggle = document.getElementById('safezone-toggle');
+        var safezoneState = document.getElementById('safezone-state');
+        var safezoneQuickBtn = document.getElementById('safezone-quick-btn');
         var clockToggle = document.getElementById('clock-toggle');
         var clockState = document.getElementById('clock-state');
         var pointerToggle = document.getElementById('pointer-toggle');
         var pointerState = document.getElementById('pointer-state');
+        var motionToggle = document.getElementById('motion-toggle');
+        var motionState = document.getElementById('motion-state');
+
+        var exportPngQuickBtn = document.getElementById('export-png-quick-btn');
+        var exportPngBtn = document.getElementById('export-png-btn');
+        var sharePngBtn = document.getElementById('share-png-btn');
+        var exportClockToggle = document.getElementById('export-clock-toggle');
+        var exportFeedback = document.getElementById('export-feedback');
+        var targetSteps = document.getElementById('target-steps');
+        var targetButtons = document.querySelectorAll('[data-target]');
 
         var cleanViewBtn = document.getElementById('clean-view-btn');
+        var cleanExportPngBtn = document.getElementById('clean-export-png-btn');
         var exitCleanBtn = document.getElementById('exit-clean-btn');
         var copyNoteBtn = document.getElementById('copy-note-btn');
         var copyFeedback = document.getElementById('copy-feedback');
 
         var tabTexts = document.getElementById('tab-texts');
-        var tabImages = document.getElementById('tab-images');
+        var tabArts = document.getElementById('tab-arts');
+        var tabIdeas = document.getElementById('tab-ideas');
         var filterBar = document.getElementById('filter-bar');
         var presetGrid = document.getElementById('preset-grid');
-        var svgGrid = document.getElementById('svg-grid');
+        var artGrid = document.getElementById('art-grid');
+        var ideaGrid = document.getElementById('idea-grid');
 
         var angleButtons = document.querySelectorAll('[data-angle]');
         var cleanAngleButtons = document.querySelectorAll('[data-clean-angle]');
@@ -2112,18 +3222,21 @@
 
         function loadState() {
           try {
-            var raw = localStorage.getItem(STORAGE_KEY);
+            var raw = localStorage.getItem(STORAGE_KEY) || localStorage.getItem('handlevault_33x3_v2');
             if (!raw) return;
             var parsed = JSON.parse(raw);
             if (!parsed || typeof parsed !== 'object') return;
             if (typeof parsed.textId === 'number' && parsed.textId >= 1 && parsed.textId <= 33) {
               state.textId = parsed.textId;
             }
-            if (typeof parsed.imageId === 'number' && parsed.imageId >= 1 && parsed.imageId <= 33) {
-              state.imageId = parsed.imageId;
+            if (typeof parsed.artId === 'number' && parsed.artId >= 1 && parsed.artId <= 33) {
+              state.artId = parsed.artId;
             }
-            if (typeof parsed.syncTextImage === 'boolean') {
-              state.syncTextImage = parsed.syncTextImage;
+            if (typeof parsed.ideaId === 'number' && parsed.ideaId >= 1 && parsed.ideaId <= 33) {
+              state.ideaId = parsed.ideaId;
+            }
+            if (typeof parsed.syncTextArt === 'boolean') {
+              state.syncTextArt = parsed.syncTextArt;
             }
             if (parsed.angle === 'left' || parsed.angle === 'center' || parsed.angle === 'right') {
               state.angle = parsed.angle;
@@ -2137,11 +3250,23 @@
             if (typeof parsed.calm === 'boolean') {
               state.calm = parsed.calm;
             }
+            if (typeof parsed.safeZone === 'boolean') {
+              state.safeZone = parsed.safeZone;
+            }
             if (typeof parsed.showClock === 'boolean') {
               state.showClock = parsed.showClock;
             }
             if (typeof parsed.pointerTilt === 'boolean') {
               state.pointerTilt = parsed.pointerTilt;
+            }
+            if (typeof parsed.exportClock === 'boolean') {
+              state.exportClock = parsed.exportClock;
+            }
+            if (parsed.targetScreen === 'lock' || parsed.targetScreen === 'home' || parsed.targetScreen === 'both') {
+              state.targetScreen = parsed.targetScreen;
+            }
+            if (typeof parsed.layout === 'string' && LAYOUT_LABELS[parsed.layout]) {
+              state.layout = parsed.layout;
             }
             if (parsed.customText && typeof parsed.customText === 'object') {
               state.customText = parsed.customText;
@@ -2157,14 +3282,19 @@
               STORAGE_KEY,
               JSON.stringify({
                 textId: state.textId,
-                imageId: state.imageId,
-                syncTextImage: state.syncTextImage,
+                artId: state.artId,
+                ideaId: state.ideaId,
+                syncTextArt: state.syncTextArt,
                 angle: state.angle,
                 tilt: state.tilt,
                 theme: state.theme,
                 calm: state.calm,
+                safeZone: state.safeZone,
                 showClock: state.showClock,
                 pointerTilt: state.pointerTilt,
+                exportClock: state.exportClock,
+                targetScreen: state.targetScreen,
+                layout: state.layout,
                 customText: state.customText
               })
             );
@@ -2177,8 +3307,12 @@
           return DEFAULT_TEXTS[id - 1] || DEFAULT_TEXTS[0];
         }
 
-        function getSvgItem(id) {
-          return SIMPLE_SVGS[id - 1] || SIMPLE_SVGS[0];
+        function getArtItem(id) {
+          return CANVAS_ARTS[id - 1] || CANVAS_ARTS[0];
+        }
+
+        function getIdeaItem(id) {
+          return CUSTOM_IDEAS[id - 1] || CUSTOM_IDEAS[0];
         }
 
         function getPresetTexts(id) {
@@ -2201,22 +3335,71 @@
           );
         }
 
+        function getActiveWallpaperPalette() {
+          var textBase = getTextBase(state.textId);
+          return TONE_PALETTES[textBase.tone] || TONE_PALETTES['matcha'];
+        }
+
+        function getUiThumbPalette() {
+          var cs = getComputedStyle(document.documentElement);
+          return {
+            ink: cs.getPropertyValue('--text-primary').trim() || '#182016',
+            matcha: cs.getPropertyValue('--accent-matcha').trim() || '#466334',
+            red: cs.getPropertyValue('--accent-red').trim() || '#b91c1c'
+          };
+        }
+
+        function renderPreviewCanvases() {
+          var pal = getActiveWallpaperPalette();
+          var ctx = previewArtCanvas.getContext('2d');
+          ctx.clearRect(0, 0, previewArtCanvas.width, previewArtCanvas.height);
+          drawGeometricArtwork(ctx, state.artId, previewArtCanvas.width, pal, state.tilt);
+
+          var thumbPal = getUiThumbPalette();
+          var mctx = miniArtCanvas.getContext('2d');
+          mctx.clearRect(0, 0, miniArtCanvas.width, miniArtCanvas.height);
+          drawGeometricArtwork(mctx, state.artId, miniArtCanvas.width, thumbPal, 0);
+        }
+
         function selectTextId(id) {
           state.textId = id;
-          if (state.syncTextImage) {
-            state.imageId = id;
+          if (state.syncTextArt) {
+            state.artId = id;
           }
           saveState();
           renderUI();
         }
 
-        function selectImageId(id) {
-          state.imageId = id;
-          if (state.syncTextImage) {
+        function selectArtId(id) {
+          state.artId = id;
+          if (state.syncTextArt) {
             state.textId = id;
           }
           saveState();
           renderUI();
+        }
+
+        function applyIdea(id) {
+          var idea = getIdeaItem(id);
+          state.ideaId = idea.id;
+          state.textId = idea.textId;
+          state.artId = idea.artId;
+          state.angle = idea.angle;
+          state.tilt = idea.angle === 'left' ? -6 : idea.angle === 'right' ? 6 : 0;
+          state.layout = idea.layout;
+          state.safeZone = idea.safeZone;
+          state.showClock = idea.showClock;
+          state.calm = idea.calm;
+          state.theme = idea.theme;
+          saveState();
+          renderUI();
+
+          ideaFeedback.textContent =
+            'Applied Idea #' + pad2(idea.id) + ': ' + idea.feature + ' (' + (LAYOUT_LABELS[idea.layout] || idea.layout) + ')';
+          if (ideaTimer) clearTimeout(ideaTimer);
+          ideaTimer = setTimeout(function () {
+            ideaFeedback.textContent = '';
+          }, 4000);
         }
 
         function updateLiveClock() {
@@ -2268,17 +3451,16 @@
             'translateX(' + ((1 - rightStrength) * 18).toFixed(1) + 'px) scaleX(' + (0.86 + rightStrength * 0.14).toFixed(3) + ')';
           layerRight.style.filter = 'blur(' + blurRight + 'px)';
 
-          /* Shift simple SVG framing subtly across left / center / right angles */
           if (reducedMotionQuery.matches) {
-            svgStage.style.transform = 'none';
-            svgStage.style.opacity = t <= -2.2 || t >= 2.2 ? '0.68' : '0.96';
+            canvasStage.style.transform = 'none';
+            canvasStage.style.opacity = t <= -2.2 || t >= 2.2 ? '0.72' : '0.96';
             phoneFrame.style.transform = 'none';
           } else {
-            var svgShiftX = (-t * 2.8).toFixed(1);
-            var svgScale = (1 - Math.abs(t) * 0.015).toFixed(3);
-            var svgOpacity = (0.96 - Math.abs(t) * 0.045).toFixed(2);
-            svgStage.style.transform = 'translateX(' + svgShiftX + 'px) scale(' + svgScale + ')';
-            svgStage.style.opacity = svgOpacity;
+            var artShiftX = (-t * 2.8).toFixed(1);
+            var artScale = (1 - Math.abs(t) * 0.015).toFixed(3);
+            var artOpacity = (0.96 - Math.abs(t) * 0.045).toFixed(2);
+            canvasStage.style.transform = 'translateX(' + artShiftX + 'px) scale(' + artScale + ')';
+            canvasStage.style.opacity = artOpacity;
 
             var rx = clamp(tiltYOffset || 0, -2.5, 2.5);
             phoneFrame.style.transform = 'rotateY(' + t.toFixed(2) + 'deg) rotateX(' + rx.toFixed(2) + 'deg)';
@@ -2293,7 +3475,7 @@
           screenAngleTag.textContent = angleLabel;
           var formattedTilt = (t > 0 ? '+' : '') + t.toFixed(1) + '°';
           previewReadout.textContent =
-            'Text #' + pad2(state.textId) + ' · Image #' + pad2(state.imageId) + ' · ' + angleLabel + ' (' + formattedTilt + ')';
+            'Text #' + pad2(state.textId) + ' · Art #' + pad2(state.artId) + ' · Idea #' + pad2(state.ideaId) + ' · ' + angleLabel + ' (' + formattedTilt + ')';
         }
 
         function setAngle(angle) {
@@ -2301,6 +3483,305 @@
           state.tilt = angle === 'left' ? -6 : angle === 'right' ? 6 : 0;
           saveState();
           renderUI();
+        }
+
+        /* Word-wrap text into crisp lines for 1080x2400 Canvas PNG export */
+        function wrapLines(text, maxChars) {
+          var words = String(text || '').trim().split(/\s+/);
+          if (!words.length || !words[0]) return ['—'];
+          var lines = [];
+          var current = '';
+          words.forEach(function (word) {
+            if (!current) {
+              current = word;
+            } else if ((current + ' ' + word).length <= maxChars) {
+              current += ' ' + word;
+            } else {
+              lines.push(current);
+              current = word;
+            }
+          });
+          if (current) lines.push(current);
+          return lines;
+        }
+
+        /* Pure HTML5 Canvas 1080x2400 High-Res Phone Wallpaper Generator (Zero SVG dependencies) */
+        function renderExportCanvas() {
+          var W = 1080;
+          var H = 2400;
+          var canvas = document.createElement('canvas');
+          canvas.width = W;
+          canvas.height = H;
+          var ctx = canvas.getContext('2d');
+
+          var pal = getActiveWallpaperPalette();
+          var texts = getPresetTexts(state.textId);
+          var angle = state.angle;
+
+          /* Background linear gradient */
+          var bgGrad = ctx.createLinearGradient(0, 0, W * 0.25, H);
+          bgGrad.addColorStop(0, pal.bgTop);
+          bgGrad.addColorStop(0.55, pal.bgMid);
+          bgGrad.addColorStop(1, pal.bgBot);
+          ctx.fillStyle = bgGrad;
+          ctx.fillRect(0, 0, W, H);
+
+          var g1 = ctx.createRadialGradient(W * 0.24, H * 0.18, 20, W * 0.24, H * 0.18, W * 0.65);
+          g1.addColorStop(0, pal.glow1);
+          g1.addColorStop(1, 'transparent');
+          ctx.fillStyle = g1;
+          ctx.fillRect(0, 0, W, H);
+
+          var g2 = ctx.createRadialGradient(W * 0.8, H * 0.84, 20, W * 0.8, H * 0.84, W * 0.65);
+          g2.addColorStop(0, pal.glow2);
+          g2.addColorStop(1, 'transparent');
+          ctx.fillStyle = g2;
+          ctx.fillRect(0, 0, W, H);
+
+          /* Optical micro-louver slats */
+          ctx.save();
+          ctx.fillStyle = pal.louver;
+          ctx.globalAlpha = angle === 'center' ? 0.18 : 0.36;
+          for (var lx = 0; lx < W; lx += 14) {
+            ctx.fillRect(lx, 0, 3, H);
+          }
+          ctx.restore();
+
+          /* Optional Clock Stamp */
+          if (state.exportClock) {
+            ctx.save();
+            ctx.fillStyle = pal.text;
+            ctx.globalAlpha = 0.86;
+            ctx.textAlign = 'center';
+            ctx.font = '500 34px "DM Sans", system-ui, sans-serif';
+            ctx.fillText(clockDate.textContent, W / 2, 260);
+            ctx.font = '700 128px "DM Sans", system-ui, sans-serif';
+            ctx.fillText(clockTime.textContent, W / 2, 380);
+            ctx.restore();
+          }
+
+          /* Layout-aware coordinates */
+          var artY = 610;
+          var artSize = 440;
+          var textBaseY = 1340;
+          if (state.layout === 'clock-clear') {
+            artY = 730;
+            artSize = 390;
+            textBaseY = 1400;
+          } else if (state.layout === 'dock-clear') {
+            artY = 480;
+            artSize = 390;
+            textBaseY = 1150;
+          } else if (state.layout === 'compact-small') {
+            artY = 630;
+            artSize = 340;
+            textBaseY = 1240;
+          }
+
+          var artShiftX = angle === 'left' ? 46 : angle === 'right' ? -46 : 0;
+          var artX = Math.round((W - artSize) / 2 + artShiftX);
+
+          ctx.save();
+          ctx.translate(artX, artY);
+          ctx.globalAlpha = angle === 'center' ? 0.96 : 0.82;
+          drawGeometricArtwork(ctx, state.artId, artSize, pal, 0);
+          ctx.restore();
+
+          /* Typography */
+          var fontSize = state.layout === 'compact-small' ? (angle === 'center' ? 74 : 58) : (angle === 'center' ? 86 : 66);
+          var maxChars = angle === 'center' ? 18 : 22;
+
+          var activeText =
+            angle === 'left' ? texts.left : angle === 'right' ? texts.right : texts.center;
+          var kicker =
+            angle === 'left'
+              ? 'LEFT ANGLE · SIDE GUARD'
+              : angle === 'right'
+                ? 'RIGHT ANGLE · ALTERNATE'
+                : 'TEXT #' + pad2(state.textId) + ' · ART #' + pad2(state.artId) + ' · IDEA #' + pad2(state.ideaId);
+
+          var textAlign = angle === 'left' ? 'left' : angle === 'right' ? 'right' : 'center';
+          var textX = angle === 'left' ? 116 : angle === 'right' ? W - 116 : W / 2;
+
+          ctx.save();
+          ctx.textAlign = textAlign;
+          ctx.fillStyle = pal.muted;
+          ctx.font = '600 28px "DM Sans", system-ui, sans-serif';
+          ctx.fillText(kicker, textX, textBaseY - 94);
+
+          ctx.fillStyle = pal.text;
+          ctx.font =
+            angle === 'center'
+              ? '400 ' + fontSize + 'px "DM Serif Display", Georgia, serif'
+              : '600 ' + fontSize + 'px "DM Sans", system-ui, sans-serif';
+
+          var lines = wrapLines(activeText, maxChars);
+          var lineHeight = Math.round(fontSize * 1.24);
+          lines.forEach(function (ln, idx) {
+            ctx.fillText(ln, textX, textBaseY + idx * lineHeight);
+          });
+
+          var ruleY = textBaseY + lines.length * lineHeight + 28;
+          var ruleX = angle === 'left' ? 116 : angle === 'right' ? W - 116 - 110 : W / 2 - 55;
+          ctx.fillStyle = pal.red;
+          ctx.fillRect(ruleX, ruleY, 110, 6);
+          ctx.restore();
+
+          /* Footer Marker */
+          ctx.save();
+          ctx.strokeStyle = pal.muted;
+          ctx.globalAlpha = 0.25;
+          ctx.lineWidth = 2;
+          ctx.beginPath();
+          ctx.moveTo(96, H - 240);
+          ctx.lineTo(W - 96, H - 240);
+          ctx.stroke();
+
+          ctx.globalAlpha = 0.85;
+          ctx.fillStyle = pal.muted;
+          ctx.font = '600 26px "DM Sans", system-ui, sans-serif';
+          ctx.textAlign = 'left';
+          ctx.fillText('T#' + pad2(state.textId) + ' · A#' + pad2(state.artId) + ' · D#' + pad2(state.ideaId), 96, H - 186);
+
+          var angleLabel =
+            angle === 'left' ? 'Left View' : angle === 'right' ? 'Right View' : 'Center View';
+          ctx.textAlign = 'right';
+          ctx.fillText(angleLabel, W - 96, H - 186);
+          ctx.restore();
+
+          /* Calm / Low-Glare Warm Softening Pass */
+          if (state.calm) {
+            ctx.save();
+            ctx.fillStyle = '#1e1b14';
+            ctx.globalAlpha = 0.14;
+            ctx.fillRect(0, 0, W, H);
+            ctx.restore();
+          }
+
+          return canvas;
+        }
+
+        function getExportFilename() {
+          return (
+            'handlevault-t' +
+            pad2(state.textId) +
+            '-a' +
+            pad2(state.artId) +
+            '-d' +
+            pad2(state.ideaId) +
+            '-' +
+            state.angle +
+            '.png'
+          );
+        }
+
+        function showExportStatus(msg) {
+          exportFeedback.textContent = msg;
+          if (exportTimer) clearTimeout(exportTimer);
+          exportTimer = setTimeout(function () {
+            exportFeedback.textContent = '';
+          }, 4200);
+        }
+
+        function downloadPngWallpaper() {
+          var canvas = renderExportCanvas();
+          canvas.toBlob(function (blob) {
+            if (!blob) {
+              showExportStatus('Could not generate PNG in this browser.');
+              return;
+            }
+            var filename = getExportFilename();
+            var url = URL.createObjectURL(blob);
+            var link = document.createElement('a');
+            link.href = url;
+            link.download = filename;
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+            setTimeout(function () {
+              URL.revokeObjectURL(url);
+            }, 1500);
+            showExportStatus('Downloaded ' + filename + ' (1080×2400 universal PNG)');
+          }, 'image/png');
+        }
+
+        function sharePngWallpaper() {
+          var canvas = renderExportCanvas();
+          canvas.toBlob(function (blob) {
+            if (!blob) {
+              showExportStatus('Could not prepare PNG for sharing.');
+              return;
+            }
+            var filename = getExportFilename();
+            var file = new File([blob], filename, { type: 'image/png' });
+            if (navigator.share && navigator.canShare && navigator.canShare({ files: [file] })) {
+              navigator
+                .share({
+                  files: [file],
+                  title: 'HandleVault Custom Phone Wallpaper',
+                  text: 'Text #' + pad2(state.textId) + ' · Art #' + pad2(state.artId) + ' (' + state.angle + ' angle)'
+                })
+                .then(function () {
+                  showExportStatus('Shared ' + filename + ' to device sheet.');
+                })
+                .catch(function (err) {
+                  if (err && err.name === 'AbortError') {
+                    showExportStatus('Share cancelled.');
+                  } else {
+                    downloadPngWallpaper();
+                  }
+                });
+            } else {
+              downloadPngWallpaper();
+              showExportStatus(
+                'Web Share for files is not supported on this browser—downloaded ' + filename + ' directly instead.'
+              );
+            }
+          }, 'image/png');
+        }
+
+        /* Device Orientation Listener (-6deg to +6deg) */
+        function handleDeviceOrientation(e) {
+          if (!state.motionTilt || reducedMotionQuery.matches) return;
+          if (typeof e.gamma !== 'number') return;
+          var mapped = clamp((e.gamma / 30) * 6, -6, 6);
+          var rx = typeof e.beta === 'number' ? clamp(((e.beta - 45) / 30) * 2.5, -2.5, 2.5) : 0;
+          applyAngleVisuals(mapped, rx);
+        }
+
+        function toggleDeviceMotion() {
+          if (state.motionTilt) {
+            state.motionTilt = false;
+            window.removeEventListener('deviceorientation', handleDeviceOrientation);
+            renderUI();
+            applyAngleVisuals(state.tilt, 0);
+            return;
+          }
+
+          if (
+            typeof DeviceOrientationEvent !== 'undefined' &&
+            typeof DeviceOrientationEvent.requestPermission === 'function'
+          ) {
+            DeviceOrientationEvent.requestPermission()
+              .then(function (perm) {
+                state.motionTilt = perm === 'granted';
+                if (state.motionTilt) {
+                  window.addEventListener('deviceorientation', handleDeviceOrientation);
+                }
+                renderUI();
+              })
+              .catch(function () {
+                state.motionTilt = false;
+                renderUI();
+              });
+          } else if (typeof window.DeviceOrientationEvent !== 'undefined') {
+            state.motionTilt = true;
+            window.addEventListener('deviceorientation', handleDeviceOrientation);
+            renderUI();
+          } else {
+            state.motionTilt = false;
+            renderUI();
+          }
         }
 
         function populateSelects() {
@@ -2312,12 +3793,20 @@
             textSelect.appendChild(opt);
           });
 
-          imageSelect.innerHTML = '';
-          SIMPLE_SVGS.forEach(function (img) {
+          artSelect.innerHTML = '';
+          CANVAS_ARTS.forEach(function (art) {
             var opt = document.createElement('option');
-            opt.value = String(img.id);
-            opt.textContent = 'Image #' + pad2(img.id) + ' — ' + img.name;
-            imageSelect.appendChild(opt);
+            opt.value = String(art.id);
+            opt.textContent = 'Art #' + pad2(art.id) + ' — ' + art.name;
+            artSelect.appendChild(opt);
+          });
+
+          ideaSelect.innerHTML = '';
+          CUSTOM_IDEAS.forEach(function (idea) {
+            var opt = document.createElement('option');
+            opt.value = String(idea.id);
+            opt.textContent = 'Idea #' + pad2(idea.id) + ' — ' + idea.title + ' (' + idea.feature + ')';
+            ideaSelect.appendChild(opt);
           });
         }
 
@@ -2351,17 +3840,20 @@
         }
 
         function renderLibrary() {
-          var isTexts = state.libraryTab === 'texts';
-          tabTexts.setAttribute('aria-pressed', String(isTexts));
-          tabTexts.setAttribute('aria-selected', String(isTexts));
-          tabImages.setAttribute('aria-pressed', String(!isTexts));
-          tabImages.setAttribute('aria-selected', String(!isTexts));
+          var tab = state.libraryTab;
+          tabTexts.setAttribute('aria-pressed', String(tab === 'texts'));
+          tabTexts.setAttribute('aria-selected', String(tab === 'texts'));
+          tabArts.setAttribute('aria-pressed', String(tab === 'arts'));
+          tabArts.setAttribute('aria-selected', String(tab === 'arts'));
+          tabIdeas.setAttribute('aria-pressed', String(tab === 'ideas'));
+          tabIdeas.setAttribute('aria-selected', String(tab === 'ideas'));
 
-          filterBar.hidden = !isTexts;
-          presetGrid.hidden = !isTexts;
-          svgGrid.hidden = isTexts;
+          filterBar.hidden = tab !== 'texts';
+          presetGrid.hidden = tab !== 'texts';
+          artGrid.hidden = tab !== 'arts';
+          ideaGrid.hidden = tab !== 'ideas';
 
-          if (isTexts) {
+          if (tab === 'texts') {
             presetGrid.innerHTML = '';
             var filtered = DEFAULT_TEXTS.filter(function (p) {
               return state.categoryFilter === 'All' || p.category === state.categoryFilter;
@@ -2424,49 +3916,111 @@
 
               presetGrid.appendChild(card);
             });
-          } else {
-            svgGrid.innerHTML = '';
-            SIMPLE_SVGS.forEach(function (img) {
+          } else if (tab === 'arts') {
+            artGrid.innerHTML = '';
+            var thumbPal = getUiThumbPalette();
+            CANVAS_ARTS.forEach(function (art) {
               var card = document.createElement('button');
               card.type = 'button';
-              card.className = 'svg-card';
-              card.setAttribute('aria-current', img.id === state.imageId ? 'true' : 'false');
+              card.className = 'art-card';
+              card.setAttribute('aria-current', art.id === state.artId ? 'true' : 'false');
 
-              var art = document.createElement('div');
-              art.className = 'svg-card-art';
-              art.innerHTML = buildSvgMarkup(img);
+              var c = document.createElement('canvas');
+              c.className = 'art-card-canvas';
+              c.width = 164;
+              c.height = 164;
+              var cctx = c.getContext('2d');
+              drawGeometricArtwork(cctx, art.id, 164, thumbPal, 0);
 
               var meta = document.createElement('div');
               meta.className = 'preset-card-meta tabular-nums';
-              meta.innerHTML = '<span class="preset-card-num">#' + pad2(img.id) + '</span>';
+              meta.innerHTML = '<span class="preset-card-num">#' + pad2(art.id) + '</span>';
 
               var title = document.createElement('div');
-              title.className = 'svg-card-title';
-              title.textContent = img.name;
+              title.className = 'art-card-title';
+              title.textContent = art.name;
 
-              card.appendChild(art);
+              card.appendChild(c);
               card.appendChild(meta);
               card.appendChild(title);
 
               card.addEventListener('click', function () {
-                selectImageId(img.id);
+                selectArtId(art.id);
                 document.getElementById('studio').scrollIntoView({
                   behavior: reducedMotionQuery.matches ? 'auto' : 'smooth',
                   block: 'start'
                 });
               });
 
-              svgGrid.appendChild(card);
+              artGrid.appendChild(card);
+            });
+          } else {
+            ideaGrid.innerHTML = '';
+            CUSTOM_IDEAS.forEach(function (idea) {
+              var card = document.createElement('div');
+              card.className = 'idea-card' + (idea.id === state.ideaId ? ' is-applied' : '');
+
+              var body = document.createElement('div');
+              body.className = 'idea-card-body';
+
+              var meta = document.createElement('div');
+              meta.className = 'preset-card-meta tabular-nums';
+              meta.innerHTML =
+                '<span class="preset-card-num">#' + pad2(idea.id) + '</span>' +
+                '<span aria-hidden="true">·</span>' +
+                '<span>' + idea.feature + '</span>';
+
+              var name = document.createElement('h3');
+              name.className = 'preset-card-name';
+              name.textContent = idea.title;
+
+              var desc = document.createElement('p');
+              desc.className = 'preset-card-quote';
+              desc.textContent = idea.desc;
+
+              body.appendChild(meta);
+              body.appendChild(name);
+              body.appendChild(desc);
+
+              var footer = document.createElement('div');
+              footer.className = 'idea-card-footer';
+
+              var pairTag = document.createElement('span');
+              pairTag.className = 'idea-pair-tag tabular-nums';
+              pairTag.textContent =
+                'Text #' + pad2(idea.textId) + ' · Art #' + pad2(idea.artId) + ' · ' +
+                (idea.angle === 'left' ? 'Left' : idea.angle === 'right' ? 'Right' : 'Center');
+
+              var applyBtn = document.createElement('button');
+              applyBtn.type = 'button';
+              applyBtn.className = 'btn ' + (idea.id === state.ideaId ? 'btn-matcha' : 'btn-primary');
+              applyBtn.textContent = idea.id === state.ideaId ? 'Active · Re-Apply' : 'Apply Idea';
+              applyBtn.addEventListener('click', function () {
+                applyIdea(idea.id);
+                document.getElementById('studio').scrollIntoView({
+                  behavior: reducedMotionQuery.matches ? 'auto' : 'smooth',
+                  block: 'start'
+                });
+              });
+
+              footer.appendChild(pairTag);
+              footer.appendChild(applyBtn);
+
+              card.appendChild(body);
+              card.appendChild(footer);
+              ideaGrid.appendChild(card);
             });
           }
         }
 
         function renderUI() {
           var textBase = getTextBase(state.textId);
-          var imgItem = getSvgItem(state.imageId);
+          var artItem = getArtItem(state.artId);
+          var ideaItem = getIdeaItem(state.ideaId);
           var texts = getPresetTexts(state.textId);
           var textCode = '#' + pad2(textBase.id);
-          var imgCode = '#' + pad2(imgItem.id);
+          var artCode = '#' + pad2(artItem.id);
+          var ideaCode = '#' + pad2(ideaItem.id);
 
           htmlEl.setAttribute('data-theme', state.theme);
           htmlEl.setAttribute('data-calm', String(state.calm));
@@ -2474,29 +4028,35 @@
 
           /* Phone screen preview */
           wallpaperScreen.setAttribute('data-tone', textBase.tone);
+          wallpaperScreen.setAttribute('data-layout', state.layout);
+          wallpaperScreen.setAttribute('data-safezone', String(state.safeZone));
           screenClock.classList.toggle('is-hidden', !state.showClock);
-          svgStage.innerHTML = buildSvgMarkup(imgItem);
-          miniSvgThumb.innerHTML = buildSvgMarkup(imgItem);
 
-          previewCenterKicker.textContent = 'Text ' + textCode + ' · Image ' + imgCode;
+          previewCenterKicker.textContent = 'Text ' + textCode + ' · Art ' + artCode + ' · Idea ' + ideaCode;
           previewCenterText.textContent = texts.center || '—';
           previewLeftText.textContent = texts.left || '—';
           previewRightText.textContent = texts.right || '—';
-          screenPresetCode.textContent = 'Text ' + textCode + ' · Img ' + imgCode;
+          screenPresetCode.textContent = 'T' + textCode + ' · A' + artCode + ' · D' + ideaCode;
 
           /* Pair Header & Controls */
-          activePairHeading.textContent = 'Text ' + textCode + ' + Image ' + imgCode;
-          activePairMeta.textContent = textBase.title + ' · ' + imgItem.name;
+          activePairHeading.textContent = 'Text ' + textCode + ' + Art ' + artCode + ' + Idea ' + ideaCode;
+          activePairMeta.textContent = LAYOUT_LABELS[state.layout] || 'Standard Framing';
 
-          syncToggleBtn.setAttribute('aria-pressed', String(state.syncTextImage));
-          syncToggleBtn.textContent = state.syncTextImage ? 'Synced (# = #)' : 'Independent';
-          syncToggleBtn.classList.toggle('btn-matcha', state.syncTextImage);
+          syncToggleBtn.setAttribute('aria-pressed', String(state.syncTextArt));
+          syncToggleBtn.textContent = state.syncTextArt ? 'Synced (# = #)' : 'Independent';
+          syncToggleBtn.classList.toggle('btn-matcha', state.syncTextArt);
 
           textSelect.value = String(textBase.id);
           textMetaLabel.textContent = pad2(textBase.id) + ' of 33 · ' + textBase.category;
 
-          imageSelect.value = String(imgItem.id);
-          imageMetaLabel.textContent = pad2(imgItem.id) + ' of 33 · ' + imgItem.name;
+          artSelect.value = String(artItem.id);
+          artMetaLabel.textContent = pad2(artItem.id) + ' of 33 · ' + artItem.name;
+
+          ideaSelect.value = String(ideaItem.id);
+          ideaMetaLabel.textContent = pad2(ideaItem.id) + ' of 33 · ' + ideaItem.feature;
+          ideaCalloutFeature.textContent =
+            'Idea ' + ideaCode + ' · ' + ideaItem.feature + ' · Suggests Text #' + pad2(ideaItem.textId) + ' & Art #' + pad2(ideaItem.artId);
+          ideaCalloutDesc.textContent = ideaItem.desc;
 
           tiltSlider.value = String(state.tilt);
           tiltValue.textContent = (state.tilt > 0 ? '+' : '') + state.tilt.toFixed(1) + '°';
@@ -2530,17 +4090,43 @@
           themeToggle.setAttribute('aria-pressed', String(state.theme === 'dark'));
           themeState.textContent = state.theme === 'dark' ? 'Dark' : 'Light';
 
+          safezoneToggle.setAttribute('aria-pressed', String(state.safeZone));
+          safezoneState.textContent = state.safeZone ? 'On' : 'Off';
+          safezoneQuickBtn.setAttribute('aria-pressed', String(state.safeZone));
+          safezoneQuickBtn.textContent = 'Safe-Zone Guide: ' + (state.safeZone ? 'On' : 'Off');
+          safezoneQuickBtn.classList.toggle('btn-matcha', state.safeZone);
+
           clockToggle.setAttribute('aria-pressed', String(state.showClock));
           clockState.textContent = state.showClock ? 'Shown' : 'Hidden';
 
           pointerToggle.setAttribute('aria-pressed', String(state.pointerTilt));
           pointerState.textContent = state.pointerTilt ? 'On' : 'Off';
 
+          motionToggle.setAttribute('aria-pressed', String(state.motionTilt));
+          motionState.textContent = state.motionTilt ? 'On' : 'Off';
+
+          /* Setup Assistant controls */
+          targetButtons.forEach(function (btn) {
+            btn.setAttribute('aria-pressed', String(btn.getAttribute('data-target') === state.targetScreen));
+          });
+          exportClockToggle.setAttribute('aria-pressed', String(state.exportClock));
+          exportClockToggle.textContent = state.exportClock
+            ? 'Export Clock Stamp: On'
+            : 'Export Clock Stamp: Off (Clean)';
+
+          targetSteps.innerHTML = (TARGET_GUIDES[state.targetScreen] || TARGET_GUIDES.lock)
+            .map(function (item) {
+              return '<li>' + item + '</li>';
+            })
+            .join('');
+
           cleanViewBtn.setAttribute('aria-pressed', String(state.cleanView));
           cleanViewBtn.textContent = state.cleanView ? 'Exit Clean View' : 'Clean Wallpaper View';
 
-          copyNoteBtn.textContent = 'Copy Wallpaper Note (Text ' + textCode + ' · Image ' + imgCode + ')';
+          copyNoteBtn.textContent =
+            'Copy Wallpaper Setup Note (T' + textCode + ' · A' + artCode + ' · D' + ideaCode + ')';
 
+          renderPreviewCanvases();
           applyAngleVisuals(state.tilt, 0);
           renderLibrary();
         }
@@ -2597,11 +4183,27 @@
           });
         }
 
+        /* Keyboard navigation helper for segmented tablists */
+        function wireArrowNavigation(buttons) {
+          var list = Array.prototype.slice.call(buttons);
+          list.forEach(function (btn, idx) {
+            btn.addEventListener('keydown', function (e) {
+              if (e.key === 'ArrowRight' || e.key === 'ArrowDown') {
+                e.preventDefault();
+                list[(idx + 1) % list.length].focus();
+              } else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') {
+                e.preventDefault();
+                list[(idx - 1 + list.length) % list.length].focus();
+              }
+            });
+          });
+        }
+
         /* Event Listeners */
         syncToggleBtn.addEventListener('click', function () {
-          state.syncTextImage = !state.syncTextImage;
-          if (state.syncTextImage) {
-            state.imageId = state.textId;
+          state.syncTextArt = !state.syncTextArt;
+          if (state.syncTextArt) {
+            state.artId = state.textId;
           }
           saveState();
           renderUI();
@@ -2610,15 +4212,12 @@
         textSelect.addEventListener('change', function () {
           selectTextId(Number(textSelect.value) || 1);
         });
-
         textPrevBtn.addEventListener('click', function () {
           selectTextId(state.textId <= 1 ? 33 : state.textId - 1);
         });
-
         textNextBtn.addEventListener('click', function () {
           selectTextId(state.textId >= 33 ? 1 : state.textId + 1);
         });
-
         textRandomBtn.addEventListener('click', function () {
           var nextId = state.textId;
           while (nextId === state.textId) {
@@ -2627,24 +4226,37 @@
           selectTextId(nextId);
         });
 
-        imageSelect.addEventListener('change', function () {
-          selectImageId(Number(imageSelect.value) || 1);
+        artSelect.addEventListener('change', function () {
+          selectArtId(Number(artSelect.value) || 1);
         });
-
-        imgPrevBtn.addEventListener('click', function () {
-          selectImageId(state.imageId <= 1 ? 33 : state.imageId - 1);
+        artPrevBtn.addEventListener('click', function () {
+          selectArtId(state.artId <= 1 ? 33 : state.artId - 1);
         });
-
-        imgNextBtn.addEventListener('click', function () {
-          selectImageId(state.imageId >= 33 ? 1 : state.imageId + 1);
+        artNextBtn.addEventListener('click', function () {
+          selectArtId(state.artId >= 33 ? 1 : state.artId + 1);
         });
-
-        imgRandomBtn.addEventListener('click', function () {
-          var nextImg = state.imageId;
-          while (nextImg === state.imageId) {
-            nextImg = Math.floor(Math.random() * 33) + 1;
+        artRandomBtn.addEventListener('click', function () {
+          var nextArt = state.artId;
+          while (nextArt === state.artId) {
+            nextArt = Math.floor(Math.random() * 33) + 1;
           }
-          selectImageId(nextImg);
+          selectArtId(nextArt);
+        });
+
+        ideaSelect.addEventListener('change', function () {
+          state.ideaId = Number(ideaSelect.value) || 1;
+          saveState();
+          renderUI();
+        });
+        applyIdeaBtn.addEventListener('click', function () {
+          applyIdea(state.ideaId);
+        });
+        randomIdeaBtn.addEventListener('click', function () {
+          var nextIdea = state.ideaId;
+          while (nextIdea === state.ideaId) {
+            nextIdea = Math.floor(Math.random() * 33) + 1;
+          }
+          applyIdea(nextIdea);
         });
 
         angleButtons.forEach(function (btn) {
@@ -2652,7 +4264,6 @@
             setAngle(btn.getAttribute('data-angle'));
           });
         });
-
         cleanAngleButtons.forEach(function (btn) {
           btn.addEventListener('click', function () {
             setAngle(btn.getAttribute('data-clean-angle'));
@@ -2668,7 +4279,6 @@
           saveState();
           renderUI();
         });
-
         resetTiltBtn.addEventListener('click', function () {
           setAngle('center');
         });
@@ -2685,7 +4295,6 @@
           var tiltY = clamp(-ny * 2.5, -2.5, 2.5);
           applyAngleVisuals(tiltX, tiltY);
         });
-
         phonePerspective.addEventListener('pointerleave', function () {
           pointerHovering = false;
           applyAngleVisuals(state.tilt, 0);
@@ -2723,7 +4332,6 @@
           saveState();
           renderUI();
         });
-
         resetAllBtn.addEventListener('click', function () {
           state.customText = {};
           saveState();
@@ -2735,30 +4343,55 @@
           saveState();
           renderUI();
         });
-
         themeToggle.addEventListener('click', function () {
           state.theme = state.theme === 'light' ? 'dark' : 'light';
           saveState();
           renderUI();
         });
 
+        function toggleSafeZone() {
+          state.safeZone = !state.safeZone;
+          saveState();
+          renderUI();
+        }
+        safezoneToggle.addEventListener('click', toggleSafeZone);
+        safezoneQuickBtn.addEventListener('click', toggleSafeZone);
+
         clockToggle.addEventListener('click', function () {
           state.showClock = !state.showClock;
           saveState();
           renderUI();
         });
-
         pointerToggle.addEventListener('click', function () {
           state.pointerTilt = !state.pointerTilt;
           saveState();
           renderUI();
         });
+        motionToggle.addEventListener('click', toggleDeviceMotion);
+
+        targetButtons.forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            state.targetScreen = btn.getAttribute('data-target');
+            saveState();
+            renderUI();
+          });
+        });
+
+        exportClockToggle.addEventListener('click', function () {
+          state.exportClock = !state.exportClock;
+          saveState();
+          renderUI();
+        });
+
+        exportPngBtn.addEventListener('click', downloadPngWallpaper);
+        exportPngQuickBtn.addEventListener('click', downloadPngWallpaper);
+        cleanExportPngBtn.addEventListener('click', downloadPngWallpaper);
+        sharePngBtn.addEventListener('click', sharePngWallpaper);
 
         cleanViewBtn.addEventListener('click', function () {
           state.cleanView = !state.cleanView;
           renderUI();
         });
-
         exitCleanBtn.addEventListener('click', function () {
           state.cleanView = false;
           renderUI();
@@ -2768,11 +4401,18 @@
           state.libraryTab = 'texts';
           renderLibrary();
         });
-
-        tabImages.addEventListener('click', function () {
-          state.libraryTab = 'images';
+        tabArts.addEventListener('click', function () {
+          state.libraryTab = 'arts';
           renderLibrary();
         });
+        tabIdeas.addEventListener('click', function () {
+          state.libraryTab = 'ideas';
+          renderLibrary();
+        });
+
+        wireArrowNavigation(angleButtons);
+        wireArrowNavigation(targetButtons);
+        wireArrowNavigation([tabTexts, tabArts, tabIdeas]);
 
         document.addEventListener('keydown', function (e) {
           if (e.key === 'Escape' && state.cleanView) {
@@ -2783,32 +4423,45 @@
 
         copyNoteBtn.addEventListener('click', function () {
           var textBase = getTextBase(state.textId);
-          var imgItem = getSvgItem(state.imageId);
+          var artItem = getArtItem(state.artId);
+          var ideaItem = getIdeaItem(state.ideaId);
           var texts = getPresetTexts(state.textId);
           var textCode = '#' + pad2(textBase.id);
-          var imgCode = '#' + pad2(imgItem.id);
+          var artCode = '#' + pad2(artItem.id);
+          var ideaCode = '#' + pad2(ideaItem.id);
           var angleName =
             state.angle === 'left'
               ? 'Left Angle'
               : state.angle === 'right'
                 ? 'Right Angle'
                 : 'Center Angle';
+          var targetName =
+            state.targetScreen === 'home'
+              ? 'Home Screen'
+              : state.targetScreen === 'both'
+                ? 'Both Lock & Home Screens'
+                : 'Lock Screen';
           var note = [
-            'HandleVault 33+33 Angle Wallpaper — Text ' + textCode + ' (' + textBase.title + ') + Simple Image ' + imgCode + ' (' + imgItem.name + ')',
-            'Active Viewing Angle: ' + angleName,
+            'HandleVault 33+33+33 Custom Phone Wallpaper Studio',
+            'Text ' + textCode + ': ' + textBase.title + ' (' + textBase.category + ')',
+            'Canvas Artwork ' + artCode + ': ' + artItem.name,
+            'Custom Idea ' + ideaCode + ': ' + ideaItem.title + ' — ' + ideaItem.feature + ' (' + (LAYOUT_LABELS[state.layout] || state.layout) + ')',
+            'Active Angle: ' + angleName + ' · Target: ' + targetName + ' · Calm/Low-Glare: ' + (state.calm ? 'On' : 'Off'),
             'Center (Front) Text: ' + texts.center,
             'Left-Side Text: ' + texts.left,
             'Right-Side Text: ' + texts.right,
+            'Setup: Export 1080x2400 PNG (or use Share PNG Image) and assign in Phone Photos/Gallery > Set as Wallpaper.',
             '',
             'Free forever — optional $1 Ko-fi Tip Jar: https://ko-fi.com/handlevaultofficial'
           ].join('\n');
 
           copyTextToClipboard(note).then(function () {
-            copyFeedback.textContent = 'Copied Wallpaper Note (Text ' + textCode + ' · Image ' + imgCode + ' · ' + angleName + ')';
+            copyFeedback.textContent =
+              'Copied Wallpaper Setup Note (T' + textCode + ' · A' + artCode + ' · D' + ideaCode + ')';
             if (copyTimer) clearTimeout(copyTimer);
             copyTimer = setTimeout(function () {
               copyFeedback.textContent = '';
-            }, 3200);
+            }, 3400);
           });
         });
 
