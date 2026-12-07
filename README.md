@@ -54,4 +54,3 @@ Designed to deploy cleanly to **`handlevault-official/guild-tavern-rpg`** (or an
 4. Choose branch main and folder / (root), then click Save.
 5. GitHub Pages will publish the live static site at https://handlevault-official.github.io/guild-tavern-rpg/.
 </details>
-http://googleusercontent.com/lmdx_content/anXYSDVOPWIKuwFstxWIbmNlTlrlLuURFCPSmrBEelzIluqmFrJDtOvvUZhGtXYhIOycMciwVDoIBYHfKcyzEcbMwVyopBnHJCKyekwfzzrnOtgOmusZhqtmMshqYLFtcGNASPCjhtDjcPsBEmDGDbAlxNPRLGXnrwrqwvneIxWLxtSEMIhAKFiNaUeIOQNKjFfyNczmeyViSygXnbriCZKkFVXQqFCZjPRXuQULE2666541
