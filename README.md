@@ -36,6 +36,13 @@ HandleVault 33+33+33 Custom Phone Wallpaper Studio is a **100% static client-sid
 
 ---
 
+## Planned Next Additions (Open Live View & Inline SVG Layer)
+
+- **Open Live View:** Dedicated real-time interactive angle/tilt preview mode (`-6°` to `+6°` with pointer and motion-sensor support, respecting `prefers-reduced-motion`) for testing angle shifts up close.
+- **Inline SVG Preview Layer:** Optional lightweight inline SVG geometry layer (`#01`–`#33`) in the web studio preview alongside HTML5 Canvas `1080×2400` PNG export (keeping `.svg` file downloads out so mobile wallpaper pickers never hit unsupported vector files).
+
+---
+
 ## Red & Matcha Default Theme, Calm / Low-Glare & Optional $1 Ko-fi Support
 
 - **Red & Matcha Theme + Light / Dark + Calm / Low-Glare:** Built around warm cream/charcoal surfaces with crimson and matcha accents, **DM Serif Display** + **DM Sans** typography (`tabular-nums` on `#01`–`#33`, counts, tilt degrees, and `$1`), and a **Calm / Low-Glare** toggle to ease glare at night.
@@ -57,15 +64,14 @@ HandleVault 33+33+33 Custom Phone Wallpaper Studio is a **100% static client-sid
 
 ## Deploying to GitHub Pages (`main` Branch Root)
 
-Designed to deploy cleanly to **`handlevault-official/guild-tavern-rpg`** (or any GitHub repository) with zero build steps:
+Designed to deploy cleanly to **`handlevault-official/angle-wallpaper`** (or any GitHub repository) with zero build steps:
 
 1. Push the repository files (`index.html`, `README.md`, `LICENSE`, `.nojekyll`, `.gitignore`) to `main`:
    ```bash
    git add index.html README.md LICENSE .nojekyll .gitignore
    git commit -m "Deploy HandleVault 33+33+33 Custom Phone Wallpaper Studio"
    git push -u origin main
-   ```
-2. Open your repository on GitHub (`handlevault-official/guild-tavern-rpg`) and go to **Settings → Pages**.
-3. Under **Build and deployment**, select **Deploy from a branch**.
-4. Choose branch **`main`** and folder **`/ (root)`**, then click **Save**.
-5. GitHub Pages will publish the live static site at `https://handlevault-official.github.io/guild-tavern-rpg/`.
+2. Open your repository on GitHub (handlevault-official/angle-wallpaper) and go to Settings → Pages.
+3. Under Build and deployment, select Deploy from a branch.
+4. Choose branch main and folder / (root), then click Save.
+5. GitHub Pages will publish the live static site at https://handlevault-official.github.io/angle-wallpaper/.
