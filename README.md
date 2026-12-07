@@ -1,6 +1,6 @@
 # HandleVault 33+33+33 Custom Phone Wallpaper Studio
 
-![HandleVault Angle Wallpaper Preview — Left, Center, and Right Angles](./angle-wallpaper.svg)[span_1](start_span)[span_1](end_span)
+![HandleVault Angle Wallpaper Preview — Left, Center, and Right Angles](./assets/angle-wallpaper.svg)[span_1](start_span)[span_1](end_span)
 
 A 100% static, zero-server, single-file web studio (`index.html`) featuring **33 built-in text-angle sets (`#01`–`#33`)**, **33 procedural HTML5 Canvas geometric artworks (`#01`–`#33`)**—with zero external images and zero `.svg` file downloads—and **33 custom phone wallpaper screen ideas (`#01`–`#33`)**, plus universal **`1080×2400` PNG export**, **Web Share API** sharing, real-time Left/Center/Right angle switching, safe `-6°` to `+6°` tilt response, and automatic `localStorage` persistence[span_2](start_span)[span_2](end_span).
 
