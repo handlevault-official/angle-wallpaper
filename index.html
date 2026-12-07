@@ -1,0 +1,2825 @@
+<!doctype html>
+<html lang="en" data-theme="light" data-calm="false">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HandleVault 33+33 Angle Wallpaper — 33 Texts &amp; 33 Simple Images Studio</title>
+    <meta
+      name="description"
+      content="100% static single-file web studio featuring 33 text-angle sets (#01-#33) and 33 simple inline SVG images (#01-#33), left/center/right angle switching, eye-comfort low-glare controls, Red & Matcha light/dark modes, and optional $1 Ko-fi tip jar."
+    />
+    <meta
+      property="og:title"
+      content="HandleVault 33+33 Angle Wallpaper — 33 Texts & 33 Simple Images Studio"
+    />
+    <meta
+      property="og:description"
+      content="33 built-in text-angle sets (#01-#33) + 33 simple inline SVG images (#01-#33) with left/center/right viewing angles, eye-comfort controls, and local customization."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=DM+Serif+Display:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --font-display: 'DM Serif Display', Georgia, 'Times New Roman', serif;
+        --font-sans: 'DM Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+        /* Red & Matcha — Light Mode (60% canvas, 30% surfaces, 10% accent) */
+        --bg-canvas: #f5f6f1;
+        --bg-surface: #ffffff;
+        --bg-surface-alt: #ecf0e6;
+        --bg-control: #e3e9dc;
+        --border-hairline: #d6dfd0;
+        --border-strong: #b9c7b0;
+
+        --text-primary: #182016;
+        --text-secondary: #374333;
+        --text-muted: #566451;
+
+        --accent-red: #b91c1c;
+        --accent-red-hover: #991b1b;
+        --accent-red-soft: rgba(185, 28, 28, 0.1);
+        --accent-on-red: #ffffff;
+
+        --accent-matcha: #466334;
+        --accent-matcha-hover: #385129;
+        --accent-matcha-soft: rgba(70, 99, 52, 0.12);
+        --accent-on-matcha: #ffffff;
+
+        --phone-bezel: #1b2019;
+        --phone-bezel-edge: #353f31;
+        --shadow-soft: 0 12px 32px -12px rgba(24, 32, 22, 0.12);
+        --screen-filter: none;
+        --radius-card: 18px;
+        --radius-control: 10px;
+        --transition-fast: 170ms cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      html[data-theme='dark'] {
+        --bg-canvas: #111510;
+        --bg-surface: #191f17;
+        --bg-surface-alt: #21291e;
+        --bg-control: #273023;
+        --border-hairline: #2e3929;
+        --border-strong: #41503b;
+
+        --text-primary: #eef2ea;
+        --text-secondary: #cfd7c8;
+        --text-muted: #9aa893;
+
+        --accent-red: #dc2626;
+        --accent-red-hover: #ef4444;
+        --accent-red-soft: rgba(220, 38, 38, 0.16);
+        --accent-on-red: #ffffff;
+
+        --accent-matcha: #86aa6e;
+        --accent-matcha-hover: #97b980;
+        --accent-matcha-soft: rgba(134, 170, 110, 0.15);
+        --accent-on-matcha: #111510;
+
+        --phone-bezel: #0a0d09;
+        --phone-bezel-edge: #2c3528;
+        --shadow-soft: 0 16px 38px -12px rgba(0, 0, 0, 0.45);
+      }
+
+      /* Calm / Low-Glare Eye-Comfort Overrides */
+      html[data-theme='light'][data-calm='true'] {
+        --bg-canvas: #e9ede2;
+        --bg-surface: #eff2ea;
+        --bg-surface-alt: #e3e8db;
+        --bg-control: #d9e0d0;
+        --border-hairline: #cad4c0;
+        --text-primary: #252e22;
+        --text-secondary: #3c4738;
+        --text-muted: #5a6755;
+        --accent-red: #a32626;
+        --accent-red-hover: #8a1f1f;
+        --screen-filter: brightness(0.9) sepia(0.08) saturate(0.86);
+      }
+
+      html[data-theme='dark'][data-calm='true'] {
+        --bg-canvas: #151814;
+        --bg-surface: #1b1f1a;
+        --bg-surface-alt: #21261f;
+        --bg-control: #272d25;
+        --border-hairline: #2e352c;
+        --text-primary: #d8dfd2;
+        --text-secondary: #b7c1b0;
+        --text-muted: #8b9685;
+        --accent-red: #c23636;
+        --accent-red-hover: #d14545;
+        --screen-filter: brightness(0.84) sepia(0.06) saturate(0.84);
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        font-family: var(--font-sans);
+        font-size: 15px;
+        line-height: 1.55;
+        color: var(--text-primary);
+        background-color: var(--bg-canvas);
+        -webkit-font-smoothing: antialiased;
+        transition: background-color var(--transition-fast), color var(--transition-fast);
+      }
+
+      .tabular-nums {
+        font-variant-numeric: tabular-nums;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      button,
+      input,
+      select,
+      textarea {
+        font: inherit;
+        color: inherit;
+      }
+
+      :focus-visible {
+        outline: 2px solid var(--accent-red);
+        outline-offset: 2px;
+      }
+
+      .container {
+        width: 100%;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding-left: 20px;
+        padding-right: 20px;
+      }
+
+      /* Top Bar (3-zone contract) */
+      .topbar {
+        border-bottom: 1px solid var(--border-hairline);
+        background-color: var(--bg-canvas);
+      }
+
+      .topbar-inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 32px;
+        min-height: 64px;
+        padding-top: 8px;
+        padding-bottom: 8px;
+      }
+
+      .brand {
+        font-family: var(--font-display);
+        font-size: 1.375rem;
+        font-weight: 400;
+        letter-spacing: -0.01em;
+        color: var(--text-primary);
+        white-space: nowrap;
+        flex-shrink: 0;
+      }
+
+      .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 24px;
+      }
+
+      .nav-link {
+        font-size: 0.9rem;
+        font-weight: 500;
+        color: var(--text-muted);
+        white-space: nowrap;
+        flex-shrink: 0;
+        padding: 10px 2px;
+        min-height: 44px;
+        display: inline-flex;
+        align-items: center;
+        border-bottom: 2px solid transparent;
+        transition: color var(--transition-fast), border-color var(--transition-fast);
+      }
+
+      .nav-link:hover {
+        color: var(--text-primary);
+        border-bottom-color: var(--accent-matcha);
+      }
+
+      .header-cta {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        min-height: 44px;
+        padding: 10px 18px;
+        border-radius: var(--radius-control);
+        border: 1px solid transparent;
+        background-color: var(--accent-red);
+        color: var(--accent-on-red);
+        font-size: 0.875rem;
+        font-weight: 600;
+        white-space: nowrap;
+        flex-shrink: 0;
+        cursor: pointer;
+        transition: background-color var(--transition-fast), transform var(--transition-fast);
+      }
+
+      .header-cta:hover {
+        background-color: var(--accent-red-hover);
+      }
+
+      .header-cta:active {
+        transform: scale(0.98);
+      }
+
+      @media (max-width: 820px) {
+        .nav-links {
+          display: none;
+        }
+        .topbar-inner {
+          gap: 12px;
+        }
+      }
+
+      /* Hero Intro */
+      .hero {
+        padding-top: 28px;
+        padding-bottom: 22px;
+      }
+
+      .hero-title {
+        font-family: var(--font-display);
+        font-weight: 400;
+        font-size: clamp(1.95rem, 3.5vw, 2.9rem);
+        line-height: 1.12;
+        letter-spacing: -0.015em;
+        margin: 0 0 10px 0;
+        max-width: 28ch;
+        text-wrap: balance;
+      }
+
+      .hero-meta {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px 12px;
+        font-size: 0.875rem;
+        color: var(--text-muted);
+        margin: 0;
+      }
+
+      .hero-meta .sep {
+        color: var(--border-strong);
+        user-select: none;
+      }
+
+      /* Main Two-Column Studio */
+      .studio-grid {
+        display: grid;
+        grid-template-columns: minmax(320px, 430px) minmax(0, 1fr);
+        gap: 32px;
+        align-items: start;
+        padding-bottom: 48px;
+      }
+
+      @media (max-width: 960px) {
+        .studio-grid {
+          grid-template-columns: 1fr;
+          gap: 28px;
+        }
+      }
+
+      /* Phone Preview Stage */
+      .preview-stage {
+        background-color: var(--bg-surface);
+        border: 1px solid var(--border-hairline);
+        border-radius: var(--radius-card);
+        padding: 24px 20px;
+        box-shadow: var(--shadow-soft);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+      }
+
+      .phone-perspective {
+        width: 100%;
+        max-width: 316px;
+        perspective: 950px;
+        display: flex;
+        justify-content: center;
+      }
+
+      .phone-frame {
+        position: relative;
+        width: 100%;
+        aspect-ratio: 9 / 19.2;
+        background-color: var(--phone-bezel);
+        border-radius: 42px;
+        padding: 11px;
+        border: 2px solid var(--phone-bezel-edge);
+        box-shadow: 0 22px 44px -16px rgba(17, 21, 16, 0.38);
+        transform-style: preserve-3d;
+        transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1);
+        user-select: none;
+        touch-action: pan-y;
+      }
+
+      .phone-speaker {
+        position: absolute;
+        top: 19px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 78px;
+        height: 20px;
+        border-radius: 999px;
+        background-color: #0b0e0a;
+        z-index: 6;
+        pointer-events: none;
+      }
+
+      .wallpaper-screen {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        border-radius: 32px;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        padding: 50px 22px 24px;
+        filter: var(--screen-filter);
+        transition: background 240ms ease, filter var(--transition-fast);
+      }
+
+      /* Wallpaper Tone Themes */
+      .wallpaper-screen[data-tone='matcha'] {
+        background:
+          radial-gradient(circle at 22% 18%, rgba(135, 171, 110, 0.28), transparent 56%),
+          radial-gradient(circle at 82% 84%, rgba(185, 28, 28, 0.2), transparent 52%),
+          linear-gradient(165deg, #1b2418 0%, #243120 55%, #161c14 100%);
+        color: #f2f5ee;
+        --svg-ink: #e5ecde;
+        --svg-matcha: #8eb374;
+        --svg-red: #ef4444;
+      }
+
+      .wallpaper-screen[data-tone='crimson'] {
+        background:
+          radial-gradient(circle at 78% 20%, rgba(185, 28, 28, 0.36), transparent 54%),
+          radial-gradient(circle at 18% 82%, rgba(92, 128, 71, 0.25), transparent 54%),
+          linear-gradient(168deg, #211516 0%, #2a1919 50%, #161a14 100%);
+        color: #f7f2f0;
+        --svg-ink: #f3e9e7;
+        --svg-matcha: #95b87c;
+        --svg-red: #f87171;
+      }
+
+      .wallpaper-screen[data-tone='paper-matcha'] {
+        background:
+          radial-gradient(circle at 76% 18%, rgba(185, 28, 28, 0.12), transparent 52%),
+          radial-gradient(circle at 20% 82%, rgba(70, 99, 52, 0.16), transparent 58%),
+          linear-gradient(168deg, #eff3e8 0%, #e4ebdb 55%, #edf0e6 100%);
+        color: #192217;
+        --svg-ink: #243020;
+        --svg-matcha: #466334;
+        --svg-red: #b91c1c;
+      }
+
+      .wallpaper-screen[data-tone='seal-dark'] {
+        background:
+          radial-gradient(circle at 50% 24%, rgba(185, 28, 28, 0.24), transparent 58%),
+          radial-gradient(circle at 50% 88%, rgba(74, 103, 54, 0.22), transparent 54%),
+          linear-gradient(175deg, #121611 0%, #1a2118 60%, #141212 100%);
+        color: #eff2eb;
+        --svg-ink: #e2e9dc;
+        --svg-matcha: #86aa6e;
+        --svg-red: #dc2626;
+      }
+
+      /* Optical micro-louver slat overlay */
+      .louver-overlay {
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        z-index: 2;
+        background-image: repeating-linear-gradient(
+          90deg,
+          rgba(0, 0, 0, 0.16) 0px,
+          rgba(0, 0, 0, 0.16) 1px,
+          transparent 1px,
+          transparent 5px
+        );
+        opacity: var(--louver-opacity, 0.25);
+        transform: translateX(var(--louver-shift, 0px));
+        transition: opacity 180ms ease, transform 180ms ease;
+      }
+
+      .wallpaper-screen[data-tone='paper-matcha'] .louver-overlay {
+        background-image: repeating-linear-gradient(
+          90deg,
+          rgba(24, 32, 22, 0.08) 0px,
+          rgba(24, 32, 22, 0.08) 1px,
+          transparent 1px,
+          transparent 5px
+        );
+      }
+
+      /* Lock clock overlay */
+      .screen-clock {
+        position: relative;
+        z-index: 3;
+        text-align: center;
+        transition: opacity 180ms ease;
+      }
+
+      .screen-clock.is-hidden {
+        opacity: 0;
+        visibility: hidden;
+      }
+
+      .clock-date {
+        font-size: 0.76rem;
+        font-weight: 500;
+        letter-spacing: 0.02em;
+        opacity: 0.78;
+        margin-bottom: 2px;
+      }
+
+      .clock-time {
+        font-family: var(--font-sans);
+        font-size: 2.45rem;
+        font-weight: 700;
+        line-height: 1;
+        letter-spacing: -0.03em;
+      }
+
+      /* Inline SVG Emblem Framing Stage */
+      .svg-stage {
+        position: relative;
+        z-index: 3;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 132px;
+        margin-top: 8px;
+        pointer-events: none;
+        transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1), opacity 200ms ease;
+      }
+
+      .svg-stage svg {
+        width: 126px;
+        height: 126px;
+        display: block;
+      }
+
+      /* 3-Angle Layered Text Stage inside screen */
+      .angle-stage {
+        position: relative;
+        z-index: 4;
+        flex: 1;
+        display: grid;
+        place-items: center;
+        margin: 4px 0 8px;
+      }
+
+      .angle-layer {
+        grid-area: 1 / 1;
+        width: 100%;
+        padding: 4px 2px;
+        transition:
+          opacity 200ms cubic-bezier(0.16, 1, 0.3, 1),
+          transform 200ms cubic-bezier(0.16, 1, 0.3, 1),
+          filter 200ms cubic-bezier(0.16, 1, 0.3, 1);
+        pointer-events: none;
+      }
+
+      .angle-layer-kicker {
+        font-size: 0.68rem;
+        font-weight: 600;
+        letter-spacing: 0.04em;
+        opacity: 0.74;
+        margin-bottom: 8px;
+      }
+
+      .angle-layer--center {
+        text-align: center;
+      }
+
+      .angle-layer--center .angle-text {
+        font-family: var(--font-display);
+        font-size: 1.55rem;
+        line-height: 1.2;
+        letter-spacing: -0.01em;
+        text-wrap: balance;
+      }
+
+      .angle-layer--left {
+        text-align: left;
+      }
+
+      .angle-layer--left .angle-text {
+        font-family: var(--font-sans);
+        font-size: 1.16rem;
+        font-weight: 600;
+        line-height: 1.35;
+        text-wrap: balance;
+      }
+
+      .angle-layer--right {
+        text-align: right;
+      }
+
+      .angle-layer--right .angle-text {
+        font-family: var(--font-sans);
+        font-size: 1.16rem;
+        font-weight: 600;
+        line-height: 1.35;
+        text-wrap: balance;
+      }
+
+      .angle-accent-rule {
+        display: inline-block;
+        width: 32px;
+        height: 2px;
+        margin-top: 12px;
+        background-color: var(--svg-red, #dc2626);
+        opacity: 0.9;
+      }
+
+      .screen-footer {
+        position: relative;
+        z-index: 4;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+        font-size: 0.7rem;
+        opacity: 0.75;
+        padding-top: 8px;
+        border-top: 1px solid rgba(255, 255, 255, 0.14);
+      }
+
+      .wallpaper-screen[data-tone='paper-matcha'] .screen-footer {
+        border-top-color: rgba(24, 32, 22, 0.14);
+      }
+
+      .preview-readout {
+        width: 100%;
+        text-align: center;
+        font-size: 0.82rem;
+        color: var(--text-muted);
+      }
+
+      /* Angle Segmented Switcher */
+      .angle-segmented {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 6px;
+        width: 100%;
+        padding: 5px;
+        background-color: var(--bg-surface-alt);
+        border: 1px solid var(--border-hairline);
+        border-radius: 12px;
+      }
+
+      .angle-btn {
+        min-height: 44px;
+        padding: 8px 10px;
+        border: none;
+        border-radius: 8px;
+        background: transparent;
+        color: var(--text-muted);
+        font-size: 0.84rem;
+        font-weight: 600;
+        white-space: nowrap;
+        cursor: pointer;
+        transition: background-color var(--transition-fast), color var(--transition-fast);
+      }
+
+      .angle-btn:hover {
+        color: var(--text-primary);
+      }
+
+      .angle-btn[aria-pressed='true'] {
+        background-color: var(--accent-red);
+        color: var(--accent-on-red);
+      }
+
+      /* Right Column Controls */
+      .controls-stack {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+      }
+
+      .panel {
+        background-color: var(--bg-surface);
+        border: 1px solid var(--border-hairline);
+        border-radius: var(--radius-card);
+        padding: 22px;
+      }
+
+      .panel-header {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 8px 16px;
+        margin-bottom: 16px;
+      }
+
+      .panel-title {
+        font-family: var(--font-display);
+        font-size: 1.35rem;
+        font-weight: 400;
+        margin: 0;
+      }
+
+      .panel-meta {
+        font-size: 0.82rem;
+        color: var(--text-muted);
+      }
+
+      /* Dual 33+33 Selector Rows */
+      .pair-stack {
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+      }
+
+      .sync-row {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        padding: 10px 14px;
+        border-radius: 12px;
+        border: 1px solid var(--border-hairline);
+        background-color: var(--bg-surface-alt);
+      }
+
+      .sync-copy {
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+      }
+
+      .sync-title {
+        font-size: 0.88rem;
+        font-weight: 600;
+      }
+
+      .sync-desc {
+        font-size: 0.78rem;
+        color: var(--text-muted);
+      }
+
+      .selector-group {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
+
+      .selector-label-row {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 8px;
+      }
+
+      .selector-label {
+        font-size: 0.85rem;
+        font-weight: 600;
+        color: var(--text-primary);
+      }
+
+      .selector-sub {
+        font-size: 0.78rem;
+        color: var(--text-muted);
+      }
+
+      .preset-nav-row {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        gap: 10px;
+      }
+
+      .image-nav-row {
+        display: grid;
+        grid-template-columns: 46px minmax(0, 1fr) auto;
+        gap: 10px;
+        align-items: center;
+      }
+
+      .mini-svg-thumb {
+        width: 46px;
+        height: 46px;
+        border-radius: 10px;
+        border: 1px solid var(--border-strong);
+        background-color: var(--bg-surface-alt);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 5px;
+        --svg-ink: var(--text-primary);
+        --svg-matcha: var(--accent-matcha);
+        --svg-red: var(--accent-red);
+      }
+
+      .mini-svg-thumb svg {
+        width: 100%;
+        height: 100%;
+        display: block;
+      }
+
+      @media (max-width: 600px) {
+        .preset-nav-row {
+          grid-template-columns: 1fr;
+        }
+        .image-nav-row {
+          grid-template-columns: 46px minmax(0, 1fr);
+        }
+        .image-nav-row .btn-group {
+          grid-column: 1 / -1;
+        }
+      }
+
+      .select-input {
+        width: 100%;
+        min-height: 44px;
+        padding: 8px 12px;
+        border-radius: var(--radius-control);
+        border: 1px solid var(--border-strong);
+        background-color: var(--bg-surface-alt);
+        color: var(--text-primary);
+        font-size: 0.9rem;
+        font-weight: 500;
+        cursor: pointer;
+      }
+
+      .btn-group {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        min-height: 44px;
+        padding: 10px 14px;
+        border-radius: var(--radius-control);
+        border: 1px solid var(--border-strong);
+        background-color: var(--bg-surface-alt);
+        color: var(--text-primary);
+        font-size: 0.85rem;
+        font-weight: 600;
+        white-space: nowrap;
+        flex-shrink: 0;
+        cursor: pointer;
+        transition: background-color var(--transition-fast), border-color var(--transition-fast), transform var(--transition-fast);
+      }
+
+      .btn:hover {
+        background-color: var(--bg-control);
+        border-color: var(--accent-matcha);
+      }
+
+      .btn:active {
+        transform: scale(0.98);
+      }
+
+      .btn-primary {
+        background-color: var(--accent-red);
+        border-color: var(--accent-red);
+        color: var(--accent-on-red);
+      }
+
+      .btn-primary:hover {
+        background-color: var(--accent-red-hover);
+        border-color: var(--accent-red-hover);
+      }
+
+      .btn-matcha {
+        background-color: var(--accent-matcha);
+        border-color: var(--accent-matcha);
+        color: var(--accent-on-matcha);
+      }
+
+      .btn-matcha:hover {
+        background-color: var(--accent-matcha-hover);
+        border-color: var(--accent-matcha-hover);
+      }
+
+      .btn-subtle {
+        background-color: transparent;
+        border-color: var(--border-hairline);
+        color: var(--text-muted);
+      }
+
+      .btn-subtle:hover {
+        color: var(--text-primary);
+        background-color: var(--bg-surface-alt);
+      }
+
+      /* Tilt Slider Row */
+      .tilt-row {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        padding-top: 12px;
+        margin-top: 4px;
+        border-top: 1px solid var(--border-hairline);
+      }
+
+      .tilt-label {
+        font-size: 0.85rem;
+        font-weight: 600;
+        white-space: nowrap;
+      }
+
+      .tilt-slider {
+        flex: 1;
+        min-height: 44px;
+        accent-color: var(--accent-red);
+        cursor: pointer;
+      }
+
+      .tilt-value {
+        min-width: 52px;
+        text-align: right;
+        font-size: 0.88rem;
+        font-weight: 600;
+        color: var(--text-secondary);
+      }
+
+      /* Text Editor Fields */
+      .field-list {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      .field-block {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        padding: 12px;
+        border-radius: 12px;
+        border: 1px solid var(--border-hairline);
+        background-color: var(--bg-surface-alt);
+        transition: border-color var(--transition-fast);
+      }
+
+      .field-block.is-active {
+        border-color: var(--accent-red);
+      }
+
+      .field-top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+      }
+
+      .field-label {
+        font-size: 0.84rem;
+        font-weight: 600;
+        color: var(--text-primary);
+      }
+
+      .field-status {
+        font-size: 0.78rem;
+        font-weight: 600;
+        color: var(--text-muted);
+      }
+
+      .field-block.is-active .field-status {
+        color: var(--accent-red);
+      }
+
+      .field-textarea {
+        width: 100%;
+        min-height: 58px;
+        resize: vertical;
+        padding: 10px 12px;
+        border-radius: 8px;
+        border: 1px solid var(--border-hairline);
+        background-color: var(--bg-surface);
+        color: var(--text-primary);
+        font-size: 0.94rem;
+        line-height: 1.45;
+      }
+
+      .field-actions {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        margin-top: 14px;
+      }
+
+      .save-note {
+        font-size: 0.82rem;
+        color: var(--accent-matcha);
+        font-weight: 500;
+      }
+
+      /* Eye Comfort & Display Controls Grid */
+      .comfort-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+      }
+
+      @media (max-width: 560px) {
+        .comfort-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      .toggle-card {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        min-height: 54px;
+        padding: 10px 14px;
+        border-radius: 12px;
+        border: 1px solid var(--border-hairline);
+        background-color: var(--bg-surface-alt);
+        text-align: left;
+        cursor: pointer;
+        transition: border-color var(--transition-fast), background-color var(--transition-fast);
+      }
+
+      .toggle-card:hover {
+        border-color: var(--accent-matcha);
+      }
+
+      .toggle-card[aria-pressed='true'] {
+        border-color: var(--accent-matcha);
+        background-color: var(--accent-matcha-soft);
+      }
+
+      .toggle-text {
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+      }
+
+      .toggle-name {
+        font-size: 0.88rem;
+        font-weight: 600;
+        color: var(--text-primary);
+      }
+
+      .toggle-desc {
+        font-size: 0.78rem;
+        color: var(--text-muted);
+      }
+
+      .toggle-state {
+        font-size: 0.78rem;
+        font-weight: 700;
+        white-space: nowrap;
+        flex-shrink: 0;
+        color: var(--text-muted);
+      }
+
+      .toggle-card[aria-pressed='true'] .toggle-state {
+        color: var(--accent-matcha);
+      }
+
+      /* Note Copy + Optional $1 Ko-fi Tip Jar */
+      .support-actions {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      .copy-row {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .copy-feedback {
+        font-size: 0.84rem;
+        font-weight: 600;
+        color: var(--accent-matcha);
+        min-height: 1.2em;
+      }
+
+      .kofi-box {
+        padding-top: 14px;
+        margin-top: 4px;
+        border-top: 1px solid var(--border-hairline);
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 14px;
+      }
+
+      .kofi-copy {
+        max-width: 44ch;
+      }
+
+      .kofi-title {
+        font-size: 0.95rem;
+        font-weight: 700;
+        margin: 0 0 4px 0;
+      }
+
+      .kofi-desc {
+        font-size: 0.84rem;
+        color: var(--text-muted);
+        margin: 0;
+      }
+
+      .kofi-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+
+      /* 33+33 Library Directory */
+      .directory-section {
+        padding-top: 28px;
+        padding-bottom: 56px;
+        border-top: 1px solid var(--border-hairline);
+      }
+
+      .directory-header {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: flex-end;
+        justify-content: space-between;
+        gap: 16px;
+        margin-bottom: 18px;
+      }
+
+      .directory-title {
+        font-family: var(--font-display);
+        font-size: clamp(1.5rem, 2.5vw, 2rem);
+        font-weight: 400;
+        margin: 0 0 4px 0;
+      }
+
+      .directory-sub {
+        font-size: 0.9rem;
+        color: var(--text-muted);
+        margin: 0;
+      }
+
+      .library-mode-tabs {
+        display: inline-flex;
+        gap: 6px;
+        padding: 4px;
+        background-color: var(--bg-surface-alt);
+        border: 1px solid var(--border-hairline);
+        border-radius: 12px;
+      }
+
+      .filter-bar {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+        padding: 4px;
+        background-color: var(--bg-surface-alt);
+        border: 1px solid var(--border-hairline);
+        border-radius: 12px;
+        margin-bottom: 18px;
+      }
+
+      .filter-tab {
+        min-height: 40px;
+        padding: 6px 12px;
+        border: none;
+        border-radius: 8px;
+        background: transparent;
+        color: var(--text-muted);
+        font-size: 0.82rem;
+        font-weight: 600;
+        white-space: nowrap;
+        cursor: pointer;
+        transition: background-color var(--transition-fast), color var(--transition-fast);
+      }
+
+      .filter-tab:hover {
+        color: var(--text-primary);
+      }
+
+      .filter-tab[aria-pressed='true'] {
+        background-color: var(--bg-surface);
+        color: var(--text-primary);
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+      }
+
+      .preset-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(265px, 1fr));
+        gap: 14px;
+      }
+
+      .svg-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(168px, 1fr));
+        gap: 14px;
+      }
+
+      .preset-card {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+        min-height: 124px;
+        padding: 16px;
+        border-radius: 14px;
+        border: 1px solid var(--border-hairline);
+        background-color: var(--bg-surface);
+        text-align: left;
+        cursor: pointer;
+        transition: border-color var(--transition-fast), transform var(--transition-fast);
+      }
+
+      .preset-card:hover {
+        border-color: var(--accent-matcha);
+        transform: translateY(-1px);
+      }
+
+      .preset-card[aria-current='true'] {
+        border-color: var(--accent-red);
+        background-color: var(--bg-surface-alt);
+      }
+
+      .preset-card-meta {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 0.78rem;
+        font-weight: 600;
+        color: var(--text-muted);
+      }
+
+      .preset-card-num {
+        color: var(--accent-red);
+      }
+
+      .preset-card-name {
+        font-family: var(--font-display);
+        font-size: 1.12rem;
+        font-weight: 400;
+        color: var(--text-primary);
+        margin: 0;
+      }
+
+      .preset-card-quote {
+        font-size: 0.86rem;
+        color: var(--text-secondary);
+        margin: 0;
+        line-height: 1.45;
+      }
+
+      .svg-card {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        padding: 14px;
+        border-radius: 14px;
+        border: 1px solid var(--border-hairline);
+        background-color: var(--bg-surface);
+        text-align: center;
+        cursor: pointer;
+        transition: border-color var(--transition-fast), transform var(--transition-fast);
+      }
+
+      .svg-card:hover {
+        border-color: var(--accent-matcha);
+        transform: translateY(-1px);
+      }
+
+      .svg-card[aria-current='true'] {
+        border-color: var(--accent-red);
+        background-color: var(--bg-surface-alt);
+      }
+
+      .svg-card-art {
+        width: 82px;
+        height: 82px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        --svg-ink: var(--text-primary);
+        --svg-matcha: var(--accent-matcha);
+        --svg-red: var(--accent-red);
+      }
+
+      .svg-card-art svg {
+        width: 100%;
+        height: 100%;
+        display: block;
+      }
+
+      .svg-card-title {
+        font-size: 0.86rem;
+        font-weight: 600;
+        color: var(--text-primary);
+      }
+
+      /* Clean Wallpaper View Mode */
+      body.clean-mode .topbar,
+      body.clean-mode .hero,
+      body.clean-mode .controls-stack,
+      body.clean-mode .directory-section,
+      body.clean-mode .site-footer,
+      body.clean-mode .preview-readout,
+      body.clean-mode .studio-angle-bar {
+        display: none;
+      }
+
+      body.clean-mode .studio-grid {
+        grid-template-columns: 1fr;
+        padding-top: 20px;
+        padding-bottom: 92px;
+      }
+
+      body.clean-mode .preview-stage {
+        border: none;
+        background: transparent;
+        box-shadow: none;
+        padding: 0;
+      }
+
+      body.clean-mode .phone-perspective {
+        max-width: 380px;
+      }
+
+      .clean-dock {
+        display: none;
+        position: fixed;
+        bottom: 18px;
+        left: 50%;
+        transform: translateX(-50%);
+        z-index: 50;
+        align-items: center;
+        gap: 8px;
+        padding: 8px 10px;
+        border-radius: 14px;
+        background-color: var(--bg-surface);
+        border: 1px solid var(--border-strong);
+        box-shadow: 0 14px 30px rgba(0, 0, 0, 0.22);
+      }
+
+      body.clean-mode .clean-dock {
+        display: flex;
+      }
+
+      /* Footer */
+      .site-footer {
+        border-top: 1px solid var(--border-hairline);
+        padding: 24px 0 36px;
+        font-size: 0.84rem;
+        color: var(--text-muted);
+      }
+
+      .footer-inner {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px 24px;
+      }
+
+      .footer-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 16px;
+      }
+
+      .footer-links a:hover {
+        color: var(--text-primary);
+        text-decoration: underline;
+      }
+
+      /* Reduced Motion Compliance */
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+        *,
+        *::before,
+        *::after {
+          transition-duration: 0.01ms !important;
+          animation-duration: 0.01ms !important;
+        }
+        .phone-frame {
+          transform: none !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="topbar" id="top">
+      <div class="container topbar-inner">
+        <a href="#top" class="brand">HandleVault</a>
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="#studio" class="nav-link">Studio</a>
+          <a href="#library" class="nav-link">33+33 Library</a>
+          <a href="#comfort" class="nav-link">Eye Comfort</a>
+          <a href="#support" class="nav-link">Tip Jar</a>
+        </nav>
+        <button
+          type="button"
+          id="clean-view-btn"
+          class="header-cta"
+          aria-pressed="false"
+        >
+          Clean Wallpaper View
+        </button>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero" aria-labelledby="hero-heading">
+        <h1 id="hero-heading" class="hero-title">
+          HandleVault 33+33 Angle Wallpaper — 33 Texts &amp; 33 Simple Images Studio
+        </h1>
+        <p class="hero-meta">
+          <span class="tabular-nums">33 Text Sets (#01–#33)</span>
+          <span class="sep" aria-hidden="true">·</span>
+          <span class="tabular-nums">33 Inline SVG Images (#01–#33)</span>
+          <span class="sep" aria-hidden="true">·</span>
+          <span>Left, Center &amp; Right Angles</span>
+          <span class="sep" aria-hidden="true">·</span>
+          <span>Zero External Assets · Static Preview Tool</span>
+        </p>
+      </section>
+
+      <section id="studio" class="studio-grid" aria-label="33 plus 33 wallpaper studio">
+        <!-- Left Focal Anchor: Phone Wallpaper Preview -->
+        <div class="preview-stage">
+          <div class="phone-perspective" id="phone-perspective">
+            <div class="phone-frame" id="phone-frame" aria-live="polite">
+              <div class="phone-speaker" aria-hidden="true"></div>
+              <div class="wallpaper-screen" id="wallpaper-screen" data-tone="matcha">
+                <div class="louver-overlay" id="louver-overlay" aria-hidden="true"></div>
+
+                <div class="screen-clock" id="screen-clock">
+                  <div class="clock-date" id="clock-date">Sun, Dec 6</div>
+                  <div class="clock-time tabular-nums" id="clock-time">21:12</div>
+                </div>
+
+                <div class="svg-stage" id="svg-stage" aria-hidden="true"></div>
+
+                <div class="angle-stage">
+                  <div class="angle-layer angle-layer--left" id="layer-left">
+                    <div class="angle-layer-kicker">Left Angle · Side Guard</div>
+                    <div class="angle-text" id="preview-left-text"></div>
+                    <span class="angle-accent-rule" aria-hidden="true"></span>
+                  </div>
+
+                  <div class="angle-layer angle-layer--center" id="layer-center">
+                    <div class="angle-layer-kicker tabular-nums" id="preview-center-kicker">
+                      Text #01 · Image #01
+                    </div>
+                    <div class="angle-text" id="preview-center-text"></div>
+                    <span class="angle-accent-rule" aria-hidden="true"></span>
+                  </div>
+
+                  <div class="angle-layer angle-layer--right" id="layer-right">
+                    <div class="angle-layer-kicker">Right Angle · Alternate</div>
+                    <div class="angle-text" id="preview-right-text"></div>
+                    <span class="angle-accent-rule" aria-hidden="true"></span>
+                  </div>
+                </div>
+
+                <div class="screen-footer">
+                  <span class="tabular-nums" id="screen-preset-code">Text #01 · Image #01</span>
+                  <span id="screen-angle-tag">Center View</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="preview-readout tabular-nums" id="preview-readout">
+            Text #01 · Image #01 · Center Angle (0.0°) · Tilt −6° to +6°
+          </div>
+
+          <div class="angle-segmented studio-angle-bar" role="group" aria-label="Select viewing angle">
+            <button type="button" class="angle-btn" data-angle="left" aria-pressed="false">
+              Left Angle
+            </button>
+            <button type="button" class="angle-btn" data-angle="center" aria-pressed="true">
+              Center Angle
+            </button>
+            <button type="button" class="angle-btn" data-angle="right" aria-pressed="false">
+              Right Angle
+            </button>
+          </div>
+        </div>
+
+        <!-- Right Controls Stack -->
+        <div class="controls-stack">
+          <!-- 33 Texts + 33 Simple SVG Images Pair Selector -->
+          <div class="panel">
+            <div class="panel-header">
+              <h2 class="panel-title tabular-nums" id="active-pair-heading">
+                Text #01 + Image #01
+              </h2>
+              <span class="panel-meta tabular-nums" id="active-pair-meta">
+                Commute · Matcha Leaf
+              </span>
+            </div>
+
+            <div class="pair-stack">
+              <div class="sync-row">
+                <div class="sync-copy">
+                  <span class="sync-title">Link Text # &amp; Simple Image #</span>
+                  <span class="sync-desc">Keep matching numbers synced or mix any 33×33 pair independently</span>
+                </div>
+                <button
+                  type="button"
+                  id="sync-toggle-btn"
+                  class="btn btn-matcha"
+                  aria-pressed="true"
+                >
+                  Synced (# = #)
+                </button>
+              </div>
+
+              <!-- 33 Text Sets Selector -->
+              <div class="selector-group">
+                <div class="selector-label-row">
+                  <label for="text-select" class="selector-label tabular-nums">
+                    Text Angle Set (#01–#33)
+                  </label>
+                  <span class="selector-sub tabular-nums" id="text-meta-label">01 of 33</span>
+                </div>
+                <div class="preset-nav-row">
+                  <select
+                    id="text-select"
+                    class="select-input tabular-nums"
+                    aria-label="Choose text preset #01 through #33"
+                  ></select>
+                  <div class="btn-group">
+                    <button type="button" id="text-prev-btn" class="btn">Prev</button>
+                    <button type="button" id="text-next-btn" class="btn">Next</button>
+                    <button type="button" id="text-random-btn" class="btn btn-matcha">Random</button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 33 Simple SVG Images Selector -->
+              <div class="selector-group">
+                <div class="selector-label-row">
+                  <label for="image-select" class="selector-label tabular-nums">
+                    Simple Inline SVG Image (#01–#33)
+                  </label>
+                  <span class="selector-sub tabular-nums" id="image-meta-label">01 of 33</span>
+                </div>
+                <div class="image-nav-row">
+                  <div class="mini-svg-thumb" id="mini-svg-thumb" aria-hidden="true"></div>
+                  <select
+                    id="image-select"
+                    class="select-input tabular-nums"
+                    aria-label="Choose simple SVG image #01 through #33"
+                  ></select>
+                  <div class="btn-group">
+                    <button type="button" id="img-prev-btn" class="btn">Prev</button>
+                    <button type="button" id="img-next-btn" class="btn">Next</button>
+                    <button type="button" id="img-random-btn" class="btn">Random</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="tilt-row">
+                <label for="tilt-slider" class="tilt-label">Angle Tilt</label>
+                <input
+                  id="tilt-slider"
+                  type="range"
+                  min="-6"
+                  max="6"
+                  step="0.5"
+                  value="0"
+                  class="tilt-slider"
+                  aria-label="Tilt phone preview between minus 6 and plus 6 degrees"
+                />
+                <span class="tilt-value tabular-nums" id="tilt-value">0.0°</span>
+                <button type="button" id="reset-tilt-btn" class="btn btn-subtle">Center</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Angle Text Customizer -->
+          <div class="panel">
+            <div class="panel-header">
+              <h2 class="panel-title">Customize Angle Text</h2>
+              <span class="panel-meta">Saved locally in your browser</span>
+            </div>
+
+            <div class="field-list">
+              <div class="field-block" id="block-center">
+                <div class="field-top">
+                  <label for="input-center" class="field-label">Front / Center Text</label>
+                  <span class="field-status" id="status-center">Active Angle</span>
+                </div>
+                <textarea
+                  id="input-center"
+                  class="field-textarea"
+                  maxlength="120"
+                  rows="2"
+                  placeholder="Text visible when looking straight at your screen"
+                ></textarea>
+              </div>
+
+              <div class="field-block" id="block-left">
+                <div class="field-top">
+                  <label for="input-left" class="field-label">Left-Side Text (Side Guard)</label>
+                  <span class="field-status" id="status-left">Left Angle</span>
+                </div>
+                <textarea
+                  id="input-left"
+                  class="field-textarea"
+                  maxlength="120"
+                  rows="2"
+                  placeholder="Text visible from the left side angle"
+                ></textarea>
+              </div>
+
+              <div class="field-block" id="block-right">
+                <div class="field-top">
+                  <label for="input-right" class="field-label">Right-Side Text (Alternate)</label>
+                  <span class="field-status" id="status-right">Right Angle</span>
+                </div>
+                <textarea
+                  id="input-right"
+                  class="field-textarea"
+                  maxlength="120"
+                  rows="2"
+                  placeholder="Text visible from the right side angle"
+                ></textarea>
+              </div>
+            </div>
+
+            <div class="field-actions">
+              <span class="save-note" id="save-note" aria-live="polite">
+                Built-in text preset active
+              </span>
+              <div class="btn-group">
+                <button type="button" id="reset-preset-btn" class="btn btn-subtle">
+                  Reset This Text
+                </button>
+                <button type="button" id="reset-all-btn" class="btn btn-subtle">
+                  Reset All 33
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Eye-Comfort & Display Settings -->
+          <div class="panel" id="comfort">
+            <div class="panel-header">
+              <h2 class="panel-title">Eye-Comfort &amp; Display</h2>
+              <span class="panel-meta">Red &amp; Matcha theme</span>
+            </div>
+
+            <div class="comfort-grid">
+              <button
+                type="button"
+                id="calm-toggle"
+                class="toggle-card"
+                aria-pressed="false"
+              >
+                <span class="toggle-text">
+                  <span class="toggle-name">Calm / Low-Glare</span>
+                  <span class="toggle-desc">Softens brightness &amp; stark white glare</span>
+                </span>
+                <span class="toggle-state" id="calm-state">Off</span>
+              </button>
+
+              <button
+                type="button"
+                id="theme-toggle"
+                class="toggle-card"
+                aria-pressed="false"
+              >
+                <span class="toggle-text">
+                  <span class="toggle-name">Appearance Mode</span>
+                  <span class="toggle-desc">Switch Red &amp; Matcha Light / Dark</span>
+                </span>
+                <span class="toggle-state" id="theme-state">Light</span>
+              </button>
+
+              <button
+                type="button"
+                id="clock-toggle"
+                class="toggle-card"
+                aria-pressed="true"
+              >
+                <span class="toggle-text">
+                  <span class="toggle-name">Lock Clock Overlay</span>
+                  <span class="toggle-desc">Preview lock-screen time &amp; date</span>
+                </span>
+                <span class="toggle-state" id="clock-state">Shown</span>
+              </button>
+
+              <button
+                type="button"
+                id="pointer-toggle"
+                class="toggle-card"
+                aria-pressed="true"
+              >
+                <span class="toggle-text">
+                  <span class="toggle-name">Pointer Tilt (±6°)</span>
+                  <span class="toggle-desc">Follows cursor gently over phone</span>
+                </span>
+                <span class="toggle-state" id="pointer-state">On</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- 1-Click Wallpaper Note Copy & Optional $1 Ko-fi Tip Jar -->
+          <div class="panel" id="support">
+            <div class="panel-header">
+              <h2 class="panel-title">Wallpaper Note &amp; Tip Jar</h2>
+              <span class="panel-meta">100% free · No paywalls</span>
+            </div>
+
+            <div class="support-actions">
+              <div class="copy-row">
+                <button type="button" id="copy-note-btn" class="btn btn-primary tabular-nums">
+                  Copy Wallpaper Note (Text #01 · Image #01)
+                </button>
+                <span class="copy-feedback" id="copy-feedback" aria-live="polite"></span>
+              </div>
+
+              <div class="kofi-box">
+                <div class="kofi-copy">
+                  <h3 class="kofi-title tabular-nums">Optional $1 Ko-fi Tip Jar</h3>
+                  <p class="kofi-desc">
+                    All 33 texts, 33 simple inline SVG images, and angle editing are 100% free forever
+                    with zero locked tiers. Optional $1 tips help keep HandleVault running.
+                  </p>
+                </div>
+                <div class="kofi-links">
+                  <a
+                    href="https://ko-fi.com/handlevaultofficial"
+                    target="_blank"
+                    rel="noopener"
+                    class="btn btn-matcha tabular-nums"
+                  >
+                    Support $1 on Ko-fi
+                  </a>
+                  <a
+                    href="https://ko-fi.com/handlevaultofficial/shop"
+                    target="_blank"
+                    rel="noopener"
+                    class="btn"
+                  >
+                    Ko-fi Shop
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 33 Texts + 33 Simple SVG Images Library -->
+      <section id="library" class="directory-section" aria-labelledby="directory-heading">
+        <div class="directory-header">
+          <div>
+            <h2 id="directory-heading" class="directory-title tabular-nums">
+              33 Texts &amp; 33 Simple SVG Images Library
+            </h2>
+            <p class="directory-sub" id="directory-sub">
+              Browse all 33 text-angle sets (#01–#33) or switch to inspect all 33 inline vector images (#01–#33).
+            </p>
+          </div>
+          <div class="library-mode-tabs" role="tablist" aria-label="Library view">
+            <button
+              type="button"
+              id="tab-texts"
+              class="filter-tab tabular-nums"
+              role="tab"
+              aria-selected="true"
+              aria-pressed="true"
+            >
+              33 Text Sets (#01–#33)
+            </button>
+            <button
+              type="button"
+              id="tab-images"
+              class="filter-tab tabular-nums"
+              role="tab"
+              aria-selected="false"
+              aria-pressed="false"
+            >
+              33 Simple SVG Images (#01–#33)
+            </button>
+          </div>
+        </div>
+
+        <div class="filter-bar" id="filter-bar" role="group" aria-label="Filter text presets by context"></div>
+        <div class="preset-grid" id="preset-grid"></div>
+        <div class="svg-grid" id="svg-grid" hidden></div>
+      </section>
+    </main>
+
+    <!-- Floating Bar for Clean Wallpaper View -->
+    <div class="clean-dock" role="toolbar" aria-label="Clean wallpaper preview controls">
+      <button type="button" class="angle-btn" data-clean-angle="left" aria-pressed="false">
+        Left
+      </button>
+      <button type="button" class="angle-btn" data-clean-angle="center" aria-pressed="true">
+        Center
+      </button>
+      <button type="button" class="angle-btn" data-clean-angle="right" aria-pressed="false">
+        Right
+      </button>
+      <button type="button" id="exit-clean-btn" class="btn btn-primary">
+        Exit Clean View
+      </button>
+    </div>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          HandleVault 33+33 Angle Wallpaper · Static web preview &amp; screenshot tool (not physical privacy glass or native OS lock-screen control).
+        </div>
+        <div class="footer-links">
+          <a href="https://ko-fi.com/handlevaultofficial" target="_blank" rel="noopener">
+            Ko-fi ($1 Tip Jar)
+          </a>
+          <a href="https://ko-fi.com/handlevaultofficial/shop" target="_blank" rel="noopener">
+            Ko-fi Shop
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        'use strict';
+
+        var STORAGE_KEY = 'handlevault_33plus33_v1';
+
+        var DEFAULT_TEXTS = [
+          { id: 1, title: 'Train Seat Shield', category: 'Commute', tone: 'matcha', center: 'One chapter at a time.', left: 'Shoulder surfing? Enjoy the scenery instead.', right: 'Next stop: calm focus.' },
+          { id: 2, title: 'Matcha Deep Work', category: 'Focus', tone: 'paper-matcha', center: 'Quiet mind, steady hands.', left: 'Do not disturb — building.', right: 'Sip tea. Finish the task.' },
+          { id: 3, title: 'Cafe Table Guard', category: 'Privacy', tone: 'crimson', center: 'Drafting today’s best work.', left: 'Private notes — eyes forward.', right: 'Refill water. Stretch shoulders.' },
+          { id: 4, title: 'Midnight Low-Glare', category: 'Night', tone: 'seal-dark', center: 'Rest is part of the rhythm.', left: 'Screen dimmed for quiet eyes.', right: 'Tomorrow can wait until morning.' },
+          { id: 5, title: 'Elevator Small-Talk', category: 'Commute', tone: 'matcha', center: 'Breathe in. Step out ready.', left: 'Nothing urgent happening here.', right: 'Check posture, relax jaw.' },
+          { id: 6, title: 'Crimson Boundary', category: 'Privacy', tone: 'crimson', center: 'Your attention is yours.', left: 'Side angle restricted — look away.', right: 'Keep only what matters.' },
+          { id: 7, title: 'Studio Sprint', category: 'Work', tone: 'seal-dark', center: 'Ship the smallest real thing.', left: 'In flow — ask later.', right: 'Save progress before standing.' },
+          { id: 8, title: 'Library Silence', category: 'Study', tone: 'paper-matcha', center: 'Read slow, remember long.', left: 'Study mode — quiet zone.', right: 'One page beats ten tabs.' },
+          { id: 9, title: 'Flight Mode Peace', category: 'Commute', tone: 'matcha', center: 'Above the clouds, offline.', left: 'Window seat privacy active.', right: 'Hydrate every hour.' },
+          { id: 10, title: 'Morning Ritual', category: 'Wellness', tone: 'paper-matcha', center: 'Begin gently before the noise.', left: 'No notifications until 9:00.', right: 'Sunlight first, scrolling second.' },
+          { id: 11, title: 'Gym Rest Timer', category: 'Wellness', tone: 'crimson', center: 'One more clean set.', left: 'Counting reps, not likes.', right: 'Steady breath between sets.' },
+          { id: 12, title: 'Inbox Zero Guard', category: 'Work', tone: 'seal-dark', center: 'Reply clearly, close the tab.', left: 'Confidential drafts in view.', right: 'Done beats endless tweaking.' },
+          { id: 13, title: 'Red Seal Minimal', category: 'Minimal', tone: 'crimson', center: 'Less noise. Clearer signal.', left: 'Side-glance filter engaged.', right: 'Stay present right here.' },
+          { id: 14, title: 'Code Review Calm', category: 'Work', tone: 'matcha', center: 'Read the diff with patience.', left: 'Internal repo — private view.', right: 'Test edge cases twice.' },
+          { id: 15, title: 'Walk Without Hurry', category: 'Wellness', tone: 'paper-matcha', center: 'Pace matches the day.', left: 'Just checking the time.', right: 'Look up at the trees.' },
+          { id: 16, title: 'Lecture Hall Focus', category: 'Study', tone: 'seal-dark', center: 'Listen for the core idea.', left: 'Class notes — eyes on front.', right: 'Review highlights tonight.' },
+          { id: 17, title: 'Coffee Queue Pause', category: 'Commute', tone: 'paper-matcha', center: 'Wait without reaching for feeds.', left: 'Order ready soon — no peeking.', right: 'Stand tall, breathe out.' },
+          { id: 18, title: 'Tea Ceremony Quiet', category: 'Wellness', tone: 'matcha', center: 'Warm cup, clear desk.', left: 'Private calm — step softly.', right: 'Notice the small details.' },
+          { id: 19, title: 'Client Call Prep', category: 'Work', tone: 'crimson', center: 'Listen twice, speak once.', left: 'Meeting agenda — confidential.', right: 'Write the next action clearly.' },
+          { id: 20, title: 'Sunday Reset', category: 'Minimal', tone: 'paper-matcha', center: 'Clear space for the week.', left: 'Offline hours in progress.', right: 'Prep tomorrow tonight.' },
+          { id: 21, title: 'Sketchbook Margin', category: 'Creative', tone: 'matcha', center: 'Make the rough version first.', left: 'Work in progress — keep walking.', right: 'Imperfect lines still count.' },
+          { id: 22, title: 'Subway Privacy Guard', category: 'Privacy', tone: 'seal-dark', center: 'Home soon.', left: 'Crowded train — screen shielded.', right: 'Podcast queued, shoulders down.' },
+          { id: 23, title: 'Budget & Ledger', category: 'Privacy', tone: 'crimson', center: 'Steward every resource well.', left: 'Personal numbers — private.', right: 'Save first, spend deliberately.' },
+          { id: 24, title: 'Matcha Garden', category: 'Wellness', tone: 'matcha', center: 'Growth looks slow up close.', left: 'Quiet garden — do not rush.', right: 'Water the roots daily.' },
+          { id: 25, title: 'Journal Lock', category: 'Personal', tone: 'seal-dark', center: 'Honest words stay safe here.', left: 'Personal journal — private view.', right: 'Three things worth keeping.' },
+          { id: 26, title: 'Design Critique', category: 'Creative', tone: 'paper-matcha', center: 'Contrast, spacing, clarity.', left: 'Prototype in review — no spoilers.', right: 'Remove one extra element.' },
+          { id: 27, title: 'Evening Wind-Down', category: 'Night', tone: 'seal-dark', center: 'Lower the brightness, lower the pace.', left: 'Night glare guard active.', right: 'Put the phone down soon.' },
+          { id: 28, title: 'Exam Countdown', category: 'Study', tone: 'crimson', center: 'Steady practice wins.', left: 'Flashcards only — stay locked in.', right: 'Trust the hours you put in.' },
+          { id: 29, title: 'Founder Focus', category: 'Focus', tone: 'crimson', center: 'Solve the real bottleneck.', left: 'Private roadmap — eyes ahead.', right: 'Talk to one user today.' },
+          { id: 30, title: 'Rainy Window', category: 'Minimal', tone: 'matcha', center: 'Let the rush pass outside.', left: 'Quiet corner — reserved.', right: 'Warm drink, slow afternoon.' },
+          { id: 31, title: 'Password Vault Guard', category: 'Privacy', tone: 'seal-dark', center: 'Verify before you tap.', left: 'Security check — shield your view.', right: 'Lock screen when stepping away.' },
+          { id: 32, title: 'Gentle Reminder', category: 'Personal', tone: 'paper-matcha', center: 'You do not owe instant replies.', left: 'Taking a mindful pause.', right: 'Answer when grounded.' },
+          { id: 33, title: 'HandleVault Signature', category: 'Focus', tone: 'crimson', center: 'Three angles. One quiet screen.', left: 'Left glance: guarded & calm.', right: 'Right glance: clear & intentional.' }
+        ];
+
+        /* 33 Simple Inline SVG Images (#01-#33) */
+        var SIMPLE_SVGS = [
+          {
+            id: 1,
+            name: 'Matcha Leaf',
+            body: '<path d="M60 190 C60 110 110 45 185 45 C185 120 135 175 60 190 Z" fill="none" stroke="var(--svg-matcha)" stroke-width="6" stroke-linejoin="round"/><path d="M52 198 L158 72" stroke="var(--svg-ink)" stroke-width="4" stroke-linecap="round"/><circle cx="152" cy="84" r="10" fill="var(--svg-red)"/>'
+          },
+          {
+            id: 2,
+            name: 'Crimson Seal',
+            body: '<rect x="52" y="52" width="136" height="136" rx="18" fill="none" stroke="var(--svg-red)" stroke-width="7"/><line x1="120" y1="74" x2="120" y2="166" stroke="var(--svg-ink)" stroke-width="5" stroke-linecap="round"/><line x1="74" y1="120" x2="166" y2="120" stroke="var(--svg-matcha)" stroke-width="5" stroke-linecap="round"/><circle cx="152" cy="88" r="8" fill="var(--svg-red)"/>'
+          },
+          {
+            id: 3,
+            name: 'Rising Sun',
+            body: '<circle cx="120" cy="108" r="44" fill="var(--svg-red)" opacity="0.88"/><line x1="36" y1="154" x2="204" y2="154" stroke="var(--svg-ink)" stroke-width="5" stroke-linecap="round"/><line x1="58" y1="174" x2="182" y2="174" stroke="var(--svg-matcha)" stroke-width="5" stroke-linecap="round"/>'
+          },
+          {
+            id: 4,
+            name: 'Crescent Moon',
+            body: '<path d="M148 56 A64 64 0 1 0 184 158 A50 50 0 1 1 148 56 Z" fill="none" stroke="var(--svg-ink)" stroke-width="6" stroke-linejoin="round"/><circle cx="164" cy="78" r="8" fill="var(--svg-red)"/><line x1="56" y1="186" x2="172" y2="186" stroke="var(--svg-matcha)" stroke-width="4" stroke-linecap="round"/>'
+          },
+          {
+            id: 5,
+            name: 'Bamboo Stalks',
+            body: '<line x1="84" y1="42" x2="84" y2="196" stroke="var(--svg-matcha)" stroke-width="6" stroke-linecap="round"/><line x1="120" y1="54" x2="120" y2="196" stroke="var(--svg-ink)" stroke-width="6" stroke-linecap="round"/><line x1="156" y1="72" x2="156" y2="196" stroke="var(--svg-matcha)" stroke-width="6" stroke-linecap="round"/><line x1="74" y1="96" x2="94" y2="96" stroke="var(--svg-red)" stroke-width="4" stroke-linecap="round"/><line x1="110" y1="136" x2="130" y2="136" stroke="var(--svg-red)" stroke-width="4" stroke-linecap="round"/><path d="M156 106 C178 96 190 84 196 72 C176 76 164 88 156 106 Z" fill="var(--svg-matcha)"/>'
+          },
+          {
+            id: 6,
+            name: 'Mountain Ridge',
+            body: '<polyline points="32,174 96,78 144,142 174,104 210,174" fill="none" stroke="var(--svg-ink)" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><polyline points="64,174 114,116 156,174" fill="none" stroke="var(--svg-matcha)" stroke-width="4" stroke-linejoin="round"/><circle cx="168" cy="64" r="14" fill="var(--svg-red)"/>'
+          },
+          {
+            id: 7,
+            name: 'Concentric Ripples',
+            body: '<circle cx="120" cy="120" r="76" fill="none" stroke="var(--svg-matcha)" stroke-width="3" opacity="0.65"/><circle cx="120" cy="120" r="52" fill="none" stroke="var(--svg-ink)" stroke-width="4"/><circle cx="120" cy="120" r="28" fill="none" stroke="var(--svg-matcha)" stroke-width="5"/><circle cx="120" cy="120" r="9" fill="var(--svg-red)"/>'
+          },
+          {
+            id: 8,
+            name: 'Paper Lantern',
+            body: '<rect x="94" y="42" width="52" height="14" rx="4" fill="var(--svg-ink)"/><ellipse cx="120" cy="120" rx="50" ry="62" fill="none" stroke="var(--svg-red)" stroke-width="6"/><line x1="76" y1="100" x2="164" y2="100" stroke="var(--svg-matcha)" stroke-width="3"/><line x1="72" y1="120" x2="168" y2="120" stroke="var(--svg-matcha)" stroke-width="3"/><line x1="76" y1="140" x2="164" y2="140" stroke="var(--svg-matcha)" stroke-width="3"/><rect x="96" y="182" width="48" height="12" rx="4" fill="var(--svg-ink)"/>'
+          },
+          {
+            id: 9,
+            name: 'Torii Arch',
+            body: '<path d="M40 68 Q120 84 200 68" fill="none" stroke="var(--svg-red)" stroke-width="8" stroke-linecap="round"/><line x1="56" y1="96" x2="184" y2="96" stroke="var(--svg-ink)" stroke-width="6" stroke-linecap="round"/><line x1="78" y1="74" x2="72" y2="194" stroke="var(--svg-ink)" stroke-width="7" stroke-linecap="round"/><line x1="162" y1="74" x2="168" y2="194" stroke="var(--svg-ink)" stroke-width="7" stroke-linecap="round"/><line x1="120" y1="76" x2="120" y2="96" stroke="var(--svg-matcha)" stroke-width="6"/>'
+          },
+          {
+            id: 10,
+            name: 'Tea Bowl',
+            body: '<path d="M52 110 H188 C188 158 158 182 120 182 C82 182 52 158 52 110 Z" fill="none" stroke="var(--svg-ink)" stroke-width="6" stroke-linejoin="round"/><line x1="88" y1="192" x2="152" y2="192" stroke="var(--svg-matcha)" stroke-width="5" stroke-linecap="round"/><path d="M98 88 C92 74 106 66 100 52" fill="none" stroke="var(--svg-matcha)" stroke-width="4" stroke-linecap="round"/><path d="M126 84 C120 70 134 60 128 46" fill="none" stroke="var(--svg-red)" stroke-width="4" stroke-linecap="round"/><path d="M150 90 C144 76 156 68 152 56" fill="none" stroke="var(--svg-matcha)" stroke-width="4" stroke-linecap="round"/>'
+          },
+          {
+            id: 11,
+            name: 'Compass Star',
+            body: '<circle cx="120" cy="120" r="70" fill="none" stroke="var(--svg-matcha)" stroke-width="4"/><polygon points="120,46 134,106 194,120 134,134 120,194 106,134 46,120 106,106" fill="none" stroke="var(--svg-ink)" stroke-width="5" stroke-linejoin="round"/><polygon points="120,56 128,112 112,112" fill="var(--svg-red)"/>'
+          },
+          {
+            id: 12,
+            name: 'Privacy Shield',
+            body: '<path d="M120 44 L182 68 V122 C182 162 154 186 120 198 C86 186 58 162 58 122 V68 Z" fill="none" stroke="var(--svg-ink)" stroke-width="6" stroke-linejoin="round"/><line x1="84" y1="154" x2="156" y2="82" stroke="var(--svg-red)" stroke-width="6" stroke-linecap="round"/><circle cx="120" cy="118" r="14" fill="none" stroke="var(--svg-matcha)" stroke-width="4"/>'
+          },
+          {
+            id: 13,
+            name: 'Horizon Wave',
+            body: '<path d="M36 128 Q78 98 120 128 T204 128" fill="none" stroke="var(--svg-ink)" stroke-width="6" stroke-linecap="round"/><path d="M36 154 Q78 126 120 154 T204 154" fill="none" stroke="var(--svg-matcha)" stroke-width="5" stroke-linecap="round"/><path d="M54 180 Q88 162 120 180 T186 180" fill="none" stroke="var(--svg-matcha)" stroke-width="4" stroke-linecap="round" opacity="0.7"/><circle cx="120" cy="76" r="14" fill="var(--svg-red)"/>'
+          },
+          {
+            id: 14,
+            name: 'Hourglass',
+            body: '<line x1="68" y1="52" x2="172" y2="52" stroke="var(--svg-ink)" stroke-width="6" stroke-linecap="round"/><line x1="68" y1="188" x2="172" y2="188" stroke="var(--svg-ink)" stroke-width="6" stroke-linecap="round"/><path d="M78 56 L120 120 L162 56 M78 184 L120 120 L162 184" fill="none" stroke="var(--svg-matcha)" stroke-width="5" stroke-linejoin="round"/><polygon points="94,178 146,178 120,148" fill="var(--svg-red)"/>'
+          },
+          {
+            id: 15,
+            name: 'Origami Crane',
+            body: '<polygon points="44,126 120,96 196,126 120,152" fill="none" stroke="var(--svg-ink)" stroke-width="5" stroke-linejoin="round"/><polyline points="120,96 102,48 148,108" fill="none" stroke="var(--svg-matcha)" stroke-width="5" stroke-linejoin="round"/><polyline points="196,126 212,102 182,116" fill="none" stroke="var(--svg-red)" stroke-width="5" stroke-linejoin="round"/>'
+          },
+          {
+            id: 16,
+            name: 'Minimal Grid',
+            body: '<rect x="54" y="54" width="36" height="36" rx="6" fill="none" stroke="var(--svg-ink)" stroke-width="4"/><rect x="102" y="54" width="36" height="36" rx="6" fill="none" stroke="var(--svg-matcha)" stroke-width="4"/><rect x="150" y="54" width="36" height="36" rx="6" fill="none" stroke="var(--svg-ink)" stroke-width="4"/><rect x="54" y="102" width="36" height="36" rx="6" fill="none" stroke="var(--svg-matcha)" stroke-width="4"/><rect x="102" y="102" width="36" height="36" rx="6" fill="var(--svg-red)"/><rect x="150" y="102" width="36" height="36" rx="6" fill="none" stroke="var(--svg-matcha)" stroke-width="4"/><rect x="54" y="150" width="36" height="36" rx="6" fill="none" stroke="var(--svg-ink)" stroke-width="4"/><rect x="102" y="150" width="36" height="36" rx="6" fill="none" stroke="var(--svg-matcha)" stroke-width="4"/><rect x="150" y="150" width="36" height="36" rx="6" fill="none" stroke="var(--svg-ink)" stroke-width="4"/>'
+          },
+          {
+            id: 17,
+            name: 'Rain Drops',
+            body: '<path d="M80 68 C80 68 62 96 62 110 A18 18 0 0 0 98 110 C98 96 80 68 80 68 Z" fill="none" stroke="var(--svg-matcha)" stroke-width="5"/><path d="M124 48 C124 48 104 82 104 98 A20 20 0 0 0 144 98 C144 82 124 48 124 48 Z" fill="var(--svg-red)"/><path d="M162 102 C162 102 144 130 144 144 A18 18 0 0 0 180 144 C180 130 162 102 162 102 Z" fill="none" stroke="var(--svg-ink)" stroke-width="5"/><line x1="56" y1="184" x2="184" y2="184" stroke="var(--svg-matcha)" stroke-width="4" stroke-linecap="round"/>'
+          },
+          {
+            id: 18,
+            name: 'Ginkgo Fan',
+            body: '<path d="M120 156 L60 96 C66 64 98 54 116 74 L120 90 L124 74 C142 54 174 64 180 96 Z" fill="none" stroke="var(--svg-matcha)" stroke-width="6" stroke-linejoin="round"/><line x1="120" y1="156" x2="120" y2="196" stroke="var(--svg-ink)" stroke-width="5" stroke-linecap="round"/><circle cx="120" cy="116" r="7" fill="var(--svg-red)"/>'
+          },
+          {
+            id: 19,
+            name: 'Window Frame',
+            body: '<path d="M64 190 V106 A56 56 0 0 1 176 106 V190 Z" fill="none" stroke="var(--svg-ink)" stroke-width="6" stroke-linejoin="round"/><line x1="120" y1="50" x2="120" y2="190" stroke="var(--svg-matcha)" stroke-width="4"/><line x1="64" y1="126" x2="176" y2="126" stroke="var(--svg-matcha)" stroke-width="4"/><circle cx="148" cy="92" r="10" fill="var(--svg-red)"/>'
+          },
+          {
+            id: 20,
+            name: 'Stepping Stones',
+            body: '<ellipse cx="120" cy="172" rx="56" ry="16" fill="none" stroke="var(--svg-ink)" stroke-width="5"/><ellipse cx="120" cy="138" rx="42" ry="14" fill="none" stroke="var(--svg-matcha)" stroke-width="5"/><ellipse cx="120" cy="106" rx="28" ry="12" fill="none" stroke="var(--svg-ink)" stroke-width="5"/><circle cx="120" cy="76" r="11" fill="var(--svg-red)"/>'
+          },
+          {
+            id: 21,
+            name: 'Prism Beam',
+            body: '<polygon points="120,56 62,168 178,168" fill="none" stroke="var(--svg-ink)" stroke-width="6" stroke-linejoin="round"/><line x1="34" y1="126" x2="88" y2="118" stroke="var(--svg-matcha)" stroke-width="5" stroke-linecap="round"/><line x1="152" y1="118" x2="206" y2="98" stroke="var(--svg-red)" stroke-width="5" stroke-linecap="round"/><line x1="156" y1="128" x2="208" y2="146" stroke="var(--svg-matcha)" stroke-width="4" stroke-linecap="round"/>'
+          },
+          {
+            id: 22,
+            name: 'Bonsai Canopy',
+            body: '<path d="M112 186 C112 152 134 142 126 112 C122 96 102 92 94 78" fill="none" stroke="var(--svg-ink)" stroke-width="6" stroke-linecap="round"/><rect x="74" y="184" width="92" height="14" rx="5" fill="none" stroke="var(--svg-red)" stroke-width="4"/><ellipse cx="86" cy="74" rx="34" ry="15" fill="none" stroke="var(--svg-matcha)" stroke-width="5"/><ellipse cx="152" cy="96" rx="32" ry="14" fill="none" stroke="var(--svg-matcha)" stroke-width="5"/>'
+          },
+          {
+            id: 23,
+            name: 'Temple Bell',
+            body: '<path d="M74 156 C74 96 86 64 120 64 C154 64 166 96 166 156 Z" fill="none" stroke="var(--svg-ink)" stroke-width="6" stroke-linejoin="round"/><circle cx="120" cy="52" r="9" fill="none" stroke="var(--svg-matcha)" stroke-width="4"/><line x1="60" y1="156" x2="180" y2="156" stroke="var(--svg-ink)" stroke-width="6" stroke-linecap="round"/><circle cx="120" cy="172" r="10" fill="var(--svg-red)"/>'
+          },
+          {
+            id: 24,
+            name: 'Open Book',
+            body: '<path d="M44 74 C76 74 104 82 120 96 C136 82 164 74 196 74 V168 C164 168 136 176 120 188 C104 176 76 168 44 168 Z" fill="none" stroke="var(--svg-ink)" stroke-width="6" stroke-linejoin="round"/><line x1="120" y1="96" x2="120" y2="188" stroke="var(--svg-matcha)" stroke-width="4"/><path d="M148 78 V136 L158 126 L168 136 V78 Z" fill="var(--svg-red)"/>'
+          },
+          {
+            id: 25,
+            name: 'Keyhole Guard',
+            body: '<circle cx="120" cy="120" r="68" fill="none" stroke="var(--svg-matcha)" stroke-width="5"/><circle cx="120" cy="104" r="18" fill="none" stroke="var(--svg-ink)" stroke-width="6"/><path d="M110 120 L104 160 H136 L130 120" fill="none" stroke="var(--svg-ink)" stroke-width="6" stroke-linejoin="round"/><circle cx="120" cy="104" r="6" fill="var(--svg-red)"/>'
+          },
+          {
+            id: 26,
+            name: 'Spiral Shell',
+            body: '<path d="M120 120 C120 106 136 106 136 120 C136 142 104 142 104 116 C104 84 152 84 152 122 C152 166 86 166 86 114 C86 62 174 62 174 126 C174 184 68 184 68 110" fill="none" stroke="var(--svg-ink)" stroke-width="5" stroke-linecap="round"/><circle cx="120" cy="120" r="7" fill="var(--svg-red)"/>'
+          },
+          {
+            id: 27,
+            name: 'Lotus Petal',
+            body: '<path d="M120 50 C142 84 142 132 120 162 C98 132 98 84 120 50 Z" fill="none" stroke="var(--svg-ink)" stroke-width="5"/><path d="M120 162 C82 146 66 112 72 80 C98 96 112 128 120 162 Z" fill="none" stroke="var(--svg-matcha)" stroke-width="5"/><path d="M120 162 C158 146 174 112 168 80 C142 96 128 128 120 162 Z" fill="none" stroke="var(--svg-matcha)" stroke-width="5"/><line x1="66" y1="180" x2="174" y2="180" stroke="var(--svg-red)" stroke-width="5" stroke-linecap="round"/>'
+          },
+          {
+            id: 28,
+            name: 'Bridge Arc',
+            body: '<path d="M40 142 Q120 74 200 142" fill="none" stroke="var(--svg-red)" stroke-width="6" stroke-linecap="round"/><path d="M52 154 Q120 96 188 154" fill="none" stroke="var(--svg-ink)" stroke-width="5" stroke-linecap="round"/><line x1="36" y1="172" x2="204" y2="172" stroke="var(--svg-matcha)" stroke-width="4" stroke-linecap="round"/>'
+          },
+          {
+            id: 29,
+            name: 'Candle Flame',
+            body: '<path d="M120 46 C138 72 140 94 120 108 C100 94 102 72 120 46 Z" fill="var(--svg-red)"/><rect x="96" y="118" width="48" height="72" rx="8" fill="none" stroke="var(--svg-ink)" stroke-width="6"/><line x1="120" y1="108" x2="120" y2="118" stroke="var(--svg-matcha)" stroke-width="4"/>'
+          },
+          {
+            id: 30,
+            name: 'Cloud Drift',
+            body: '<path d="M64 152 H174 A22 22 0 0 0 170 108 A32 32 0 0 0 108 98 A24 24 0 0 0 64 152 Z" fill="none" stroke="var(--svg-ink)" stroke-width="6" stroke-linejoin="round"/><line x1="50" y1="174" x2="152" y2="174" stroke="var(--svg-matcha)" stroke-width="4" stroke-linecap="round"/><circle cx="164" cy="76" r="12" fill="var(--svg-red)"/>'
+          },
+          {
+            id: 31,
+            name: 'Pine Branch',
+            body: '<line x1="48" y1="170" x2="188" y2="76" stroke="var(--svg-ink)" stroke-width="6" stroke-linecap="round"/><polyline points="86,102 108,130 132,96" fill="none" stroke="var(--svg-matcha)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><polyline points="128,74 148,104 176,70" fill="none" stroke="var(--svg-matcha)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="168" cy="148" r="11" fill="var(--svg-red)"/>'
+          },
+          {
+            id: 32,
+            name: 'Eclipse Ring',
+            body: '<circle cx="114" cy="120" r="54" fill="none" stroke="var(--svg-red)" stroke-width="7"/><circle cx="132" cy="120" r="46" fill="none" stroke="var(--svg-ink)" stroke-width="5"/><circle cx="120" cy="120" r="76" fill="none" stroke="var(--svg-matcha)" stroke-width="3" stroke-dasharray="10 10"/>'
+          },
+          {
+            id: 33,
+            name: 'Tri-Angle Emblem',
+            body: '<polygon points="120,46 56,166 184,166" fill="none" stroke="var(--svg-ink)" stroke-width="6" stroke-linejoin="round"/><line x1="120" y1="46" x2="120" y2="166" stroke="var(--svg-matcha)" stroke-width="4"/><circle cx="120" cy="124" r="14" fill="var(--svg-red)"/><line x1="48" y1="186" x2="192" y2="186" stroke="var(--svg-matcha)" stroke-width="4" stroke-linecap="round"/>'
+          }
+        ];
+
+        function buildSvgMarkup(imgObj) {
+          return (
+            '<svg viewBox="0 0 240 240" role="img" aria-label="' +
+            imgObj.name +
+            '">' +
+            imgObj.body +
+            '</svg>'
+          );
+        }
+
+        var state = {
+          textId: 1,
+          imageId: 1,
+          syncTextImage: true,
+          angle: 'center',
+          tilt: 0,
+          theme: 'light',
+          calm: false,
+          showClock: true,
+          pointerTilt: true,
+          cleanView: false,
+          libraryTab: 'texts',
+          categoryFilter: 'All',
+          customText: {}
+        };
+
+        var pointerHovering = false;
+        var reducedMotionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+        var copyTimer = null;
+
+        /* DOM refs */
+        var htmlEl = document.documentElement;
+        var bodyEl = document.body;
+        var phonePerspective = document.getElementById('phone-perspective');
+        var phoneFrame = document.getElementById('phone-frame');
+        var wallpaperScreen = document.getElementById('wallpaper-screen');
+        var louverOverlay = document.getElementById('louver-overlay');
+        var screenClock = document.getElementById('screen-clock');
+        var clockDate = document.getElementById('clock-date');
+        var clockTime = document.getElementById('clock-time');
+        var svgStage = document.getElementById('svg-stage');
+
+        var layerLeft = document.getElementById('layer-left');
+        var layerCenter = document.getElementById('layer-center');
+        var layerRight = document.getElementById('layer-right');
+        var previewLeftText = document.getElementById('preview-left-text');
+        var previewCenterText = document.getElementById('preview-center-text');
+        var previewRightText = document.getElementById('preview-right-text');
+        var previewCenterKicker = document.getElementById('preview-center-kicker');
+        var screenPresetCode = document.getElementById('screen-preset-code');
+        var screenAngleTag = document.getElementById('screen-angle-tag');
+        var previewReadout = document.getElementById('preview-readout');
+
+        var activePairHeading = document.getElementById('active-pair-heading');
+        var activePairMeta = document.getElementById('active-pair-meta');
+        var syncToggleBtn = document.getElementById('sync-toggle-btn');
+
+        var textSelect = document.getElementById('text-select');
+        var textMetaLabel = document.getElementById('text-meta-label');
+        var textPrevBtn = document.getElementById('text-prev-btn');
+        var textNextBtn = document.getElementById('text-next-btn');
+        var textRandomBtn = document.getElementById('text-random-btn');
+
+        var imageSelect = document.getElementById('image-select');
+        var imageMetaLabel = document.getElementById('image-meta-label');
+        var miniSvgThumb = document.getElementById('mini-svg-thumb');
+        var imgPrevBtn = document.getElementById('img-prev-btn');
+        var imgNextBtn = document.getElementById('img-next-btn');
+        var imgRandomBtn = document.getElementById('img-random-btn');
+
+        var tiltSlider = document.getElementById('tilt-slider');
+        var tiltValue = document.getElementById('tilt-value');
+        var resetTiltBtn = document.getElementById('reset-tilt-btn');
+
+        var inputCenter = document.getElementById('input-center');
+        var inputLeft = document.getElementById('input-left');
+        var inputRight = document.getElementById('input-right');
+        var blockCenter = document.getElementById('block-center');
+        var blockLeft = document.getElementById('block-left');
+        var blockRight = document.getElementById('block-right');
+        var statusCenter = document.getElementById('status-center');
+        var statusLeft = document.getElementById('status-left');
+        var statusRight = document.getElementById('status-right');
+        var saveNote = document.getElementById('save-note');
+
+        var resetPresetBtn = document.getElementById('reset-preset-btn');
+        var resetAllBtn = document.getElementById('reset-all-btn');
+
+        var calmToggle = document.getElementById('calm-toggle');
+        var calmState = document.getElementById('calm-state');
+        var themeToggle = document.getElementById('theme-toggle');
+        var themeState = document.getElementById('theme-state');
+        var clockToggle = document.getElementById('clock-toggle');
+        var clockState = document.getElementById('clock-state');
+        var pointerToggle = document.getElementById('pointer-toggle');
+        var pointerState = document.getElementById('pointer-state');
+
+        var cleanViewBtn = document.getElementById('clean-view-btn');
+        var exitCleanBtn = document.getElementById('exit-clean-btn');
+        var copyNoteBtn = document.getElementById('copy-note-btn');
+        var copyFeedback = document.getElementById('copy-feedback');
+
+        var tabTexts = document.getElementById('tab-texts');
+        var tabImages = document.getElementById('tab-images');
+        var filterBar = document.getElementById('filter-bar');
+        var presetGrid = document.getElementById('preset-grid');
+        var svgGrid = document.getElementById('svg-grid');
+
+        var angleButtons = document.querySelectorAll('[data-angle]');
+        var cleanAngleButtons = document.querySelectorAll('[data-clean-angle]');
+
+        function pad2(n) {
+          return n < 10 ? '0' + n : String(n);
+        }
+
+        function clamp(val, min, max) {
+          return Math.max(min, Math.min(max, val));
+        }
+
+        function loadState() {
+          try {
+            var raw = localStorage.getItem(STORAGE_KEY);
+            if (!raw) return;
+            var parsed = JSON.parse(raw);
+            if (!parsed || typeof parsed !== 'object') return;
+            if (typeof parsed.textId === 'number' && parsed.textId >= 1 && parsed.textId <= 33) {
+              state.textId = parsed.textId;
+            }
+            if (typeof parsed.imageId === 'number' && parsed.imageId >= 1 && parsed.imageId <= 33) {
+              state.imageId = parsed.imageId;
+            }
+            if (typeof parsed.syncTextImage === 'boolean') {
+              state.syncTextImage = parsed.syncTextImage;
+            }
+            if (parsed.angle === 'left' || parsed.angle === 'center' || parsed.angle === 'right') {
+              state.angle = parsed.angle;
+            }
+            if (typeof parsed.tilt === 'number') {
+              state.tilt = clamp(parsed.tilt, -6, 6);
+            }
+            if (parsed.theme === 'light' || parsed.theme === 'dark') {
+              state.theme = parsed.theme;
+            }
+            if (typeof parsed.calm === 'boolean') {
+              state.calm = parsed.calm;
+            }
+            if (typeof parsed.showClock === 'boolean') {
+              state.showClock = parsed.showClock;
+            }
+            if (typeof parsed.pointerTilt === 'boolean') {
+              state.pointerTilt = parsed.pointerTilt;
+            }
+            if (parsed.customText && typeof parsed.customText === 'object') {
+              state.customText = parsed.customText;
+            }
+          } catch (e) {
+            /* Safe fallback */
+          }
+        }
+
+        function saveState() {
+          try {
+            localStorage.setItem(
+              STORAGE_KEY,
+              JSON.stringify({
+                textId: state.textId,
+                imageId: state.imageId,
+                syncTextImage: state.syncTextImage,
+                angle: state.angle,
+                tilt: state.tilt,
+                theme: state.theme,
+                calm: state.calm,
+                showClock: state.showClock,
+                pointerTilt: state.pointerTilt,
+                customText: state.customText
+              })
+            );
+          } catch (e) {
+            /* Ignore storage restrictions */
+          }
+        }
+
+        function getTextBase(id) {
+          return DEFAULT_TEXTS[id - 1] || DEFAULT_TEXTS[0];
+        }
+
+        function getSvgItem(id) {
+          return SIMPLE_SVGS[id - 1] || SIMPLE_SVGS[0];
+        }
+
+        function getPresetTexts(id) {
+          var base = getTextBase(id);
+          var custom = state.customText[String(id)] || {};
+          return {
+            center: typeof custom.center === 'string' ? custom.center : base.center,
+            left: typeof custom.left === 'string' ? custom.left : base.left,
+            right: typeof custom.right === 'string' ? custom.right : base.right
+          };
+        }
+
+        function isPresetEdited(id) {
+          var base = getTextBase(id);
+          var texts = getPresetTexts(id);
+          return (
+            texts.center !== base.center ||
+            texts.left !== base.left ||
+            texts.right !== base.right
+          );
+        }
+
+        function selectTextId(id) {
+          state.textId = id;
+          if (state.syncTextImage) {
+            state.imageId = id;
+          }
+          saveState();
+          renderUI();
+        }
+
+        function selectImageId(id) {
+          state.imageId = id;
+          if (state.syncTextImage) {
+            state.textId = id;
+          }
+          saveState();
+          renderUI();
+        }
+
+        function updateLiveClock() {
+          var now = new Date();
+          var days = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+          var months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+          clockDate.textContent = days[now.getDay()] + ', ' + months[now.getMonth()] + ' ' + now.getDate();
+          clockTime.textContent = pad2(now.getHours()) + ':' + pad2(now.getMinutes());
+        }
+
+        function applyAngleVisuals(effectiveTilt, tiltYOffset) {
+          var t = clamp(effectiveTilt, -6, 6);
+          var leftStrength = clamp((-t - 1.2) / 4.2, 0, 1);
+          var rightStrength = clamp((t - 1.2) / 4.2, 0, 1);
+          var centerStrength = clamp(1 - Math.abs(t) / 4.4, 0, 1);
+
+          if (!pointerHovering) {
+            if (state.angle === 'left' && t <= -4.5) {
+              leftStrength = 1;
+              centerStrength = 0.05;
+              rightStrength = 0.02;
+            } else if (state.angle === 'right' && t >= 4.5) {
+              rightStrength = 1;
+              centerStrength = 0.05;
+              leftStrength = 0.02;
+            } else if (state.angle === 'center' && Math.abs(t) <= 0.5) {
+              centerStrength = 1;
+              leftStrength = 0.04;
+              rightStrength = 0.04;
+            }
+          }
+
+          var blurCenter = ((1 - centerStrength) * 2.8).toFixed(2);
+          var blurLeft = ((1 - leftStrength) * 3.2).toFixed(2);
+          var blurRight = ((1 - rightStrength) * 3.2).toFixed(2);
+
+          layerCenter.style.opacity = String(0.04 + centerStrength * 0.96);
+          layerCenter.style.transform =
+            'translateX(' + (-t * 4.5).toFixed(1) + 'px) scaleX(' + (0.84 + centerStrength * 0.16).toFixed(3) + ')';
+          layerCenter.style.filter = 'blur(' + blurCenter + 'px)';
+
+          layerLeft.style.opacity = String(0.02 + leftStrength * 0.98);
+          layerLeft.style.transform =
+            'translateX(' + ((1 - leftStrength) * -18).toFixed(1) + 'px) scaleX(' + (0.86 + leftStrength * 0.14).toFixed(3) + ')';
+          layerLeft.style.filter = 'blur(' + blurLeft + 'px)';
+
+          layerRight.style.opacity = String(0.02 + rightStrength * 0.98);
+          layerRight.style.transform =
+            'translateX(' + ((1 - rightStrength) * 18).toFixed(1) + 'px) scaleX(' + (0.86 + rightStrength * 0.14).toFixed(3) + ')';
+          layerRight.style.filter = 'blur(' + blurRight + 'px)';
+
+          /* Shift simple SVG framing subtly across left / center / right angles */
+          if (reducedMotionQuery.matches) {
+            svgStage.style.transform = 'none';
+            svgStage.style.opacity = t <= -2.2 || t >= 2.2 ? '0.68' : '0.96';
+            phoneFrame.style.transform = 'none';
+          } else {
+            var svgShiftX = (-t * 2.8).toFixed(1);
+            var svgScale = (1 - Math.abs(t) * 0.015).toFixed(3);
+            var svgOpacity = (0.96 - Math.abs(t) * 0.045).toFixed(2);
+            svgStage.style.transform = 'translateX(' + svgShiftX + 'px) scale(' + svgScale + ')';
+            svgStage.style.opacity = svgOpacity;
+
+            var rx = clamp(tiltYOffset || 0, -2.5, 2.5);
+            phoneFrame.style.transform = 'rotateY(' + t.toFixed(2) + 'deg) rotateX(' + rx.toFixed(2) + 'deg)';
+          }
+
+          var louverOpacity = (0.14 + (Math.abs(t) / 6) * 0.34).toFixed(2);
+          louverOverlay.style.setProperty('--louver-opacity', louverOpacity);
+          louverOverlay.style.setProperty('--louver-shift', (t * 0.7).toFixed(1) + 'px');
+
+          var angleLabel =
+            t <= -2.2 ? 'Left Angle' : t >= 2.2 ? 'Right Angle' : 'Center Angle';
+          screenAngleTag.textContent = angleLabel;
+          var formattedTilt = (t > 0 ? '+' : '') + t.toFixed(1) + '°';
+          previewReadout.textContent =
+            'Text #' + pad2(state.textId) + ' · Image #' + pad2(state.imageId) + ' · ' + angleLabel + ' (' + formattedTilt + ')';
+        }
+
+        function setAngle(angle) {
+          state.angle = angle;
+          state.tilt = angle === 'left' ? -6 : angle === 'right' ? 6 : 0;
+          saveState();
+          renderUI();
+        }
+
+        function populateSelects() {
+          textSelect.innerHTML = '';
+          DEFAULT_TEXTS.forEach(function (p) {
+            var opt = document.createElement('option');
+            opt.value = String(p.id);
+            opt.textContent = 'Text #' + pad2(p.id) + ' — ' + p.title + ' (' + p.category + ')';
+            textSelect.appendChild(opt);
+          });
+
+          imageSelect.innerHTML = '';
+          SIMPLE_SVGS.forEach(function (img) {
+            var opt = document.createElement('option');
+            opt.value = String(img.id);
+            opt.textContent = 'Image #' + pad2(img.id) + ' — ' + img.name;
+            imageSelect.appendChild(opt);
+          });
+        }
+
+        function renderFilterBar() {
+          var categories = ['All'];
+          DEFAULT_TEXTS.forEach(function (p) {
+            if (categories.indexOf(p.category) === -1) {
+              categories.push(p.category);
+            }
+          });
+          filterBar.innerHTML = '';
+          categories.forEach(function (cat) {
+            var btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'filter-tab';
+            var count =
+              cat === 'All'
+                ? DEFAULT_TEXTS.length
+                : DEFAULT_TEXTS.filter(function (p) {
+                    return p.category === cat;
+                  }).length;
+            btn.textContent = cat + ' (' + count + ')';
+            btn.setAttribute('aria-pressed', String(state.categoryFilter === cat));
+            btn.addEventListener('click', function () {
+              state.categoryFilter = cat;
+              renderFilterBar();
+              renderLibrary();
+            });
+            filterBar.appendChild(btn);
+          });
+        }
+
+        function renderLibrary() {
+          var isTexts = state.libraryTab === 'texts';
+          tabTexts.setAttribute('aria-pressed', String(isTexts));
+          tabTexts.setAttribute('aria-selected', String(isTexts));
+          tabImages.setAttribute('aria-pressed', String(!isTexts));
+          tabImages.setAttribute('aria-selected', String(!isTexts));
+
+          filterBar.hidden = !isTexts;
+          presetGrid.hidden = !isTexts;
+          svgGrid.hidden = isTexts;
+
+          if (isTexts) {
+            presetGrid.innerHTML = '';
+            var filtered = DEFAULT_TEXTS.filter(function (p) {
+              return state.categoryFilter === 'All' || p.category === state.categoryFilter;
+            });
+            filtered.forEach(function (p) {
+              var texts = getPresetTexts(p.id);
+              var edited = isPresetEdited(p.id);
+              var card = document.createElement('button');
+              card.type = 'button';
+              card.className = 'preset-card';
+              card.setAttribute('aria-current', p.id === state.textId ? 'true' : 'false');
+
+              var meta = document.createElement('div');
+              meta.className = 'preset-card-meta tabular-nums';
+
+              var num = document.createElement('span');
+              num.className = 'preset-card-num';
+              num.textContent = '#' + pad2(p.id);
+              meta.appendChild(num);
+
+              var sep1 = document.createElement('span');
+              sep1.setAttribute('aria-hidden', 'true');
+              sep1.textContent = '·';
+              meta.appendChild(sep1);
+
+              var cat = document.createElement('span');
+              cat.textContent = p.category;
+              meta.appendChild(cat);
+
+              if (edited) {
+                var sep2 = document.createElement('span');
+                sep2.setAttribute('aria-hidden', 'true');
+                sep2.textContent = '·';
+                meta.appendChild(sep2);
+
+                var ed = document.createElement('span');
+                ed.textContent = 'Customized';
+                meta.appendChild(ed);
+              }
+
+              var name = document.createElement('h3');
+              name.className = 'preset-card-name';
+              name.textContent = p.title;
+
+              var quote = document.createElement('p');
+              quote.className = 'preset-card-quote';
+              quote.textContent = texts.center;
+
+              card.appendChild(meta);
+              card.appendChild(name);
+              card.appendChild(quote);
+
+              card.addEventListener('click', function () {
+                selectTextId(p.id);
+                document.getElementById('studio').scrollIntoView({
+                  behavior: reducedMotionQuery.matches ? 'auto' : 'smooth',
+                  block: 'start'
+                });
+              });
+
+              presetGrid.appendChild(card);
+            });
+          } else {
+            svgGrid.innerHTML = '';
+            SIMPLE_SVGS.forEach(function (img) {
+              var card = document.createElement('button');
+              card.type = 'button';
+              card.className = 'svg-card';
+              card.setAttribute('aria-current', img.id === state.imageId ? 'true' : 'false');
+
+              var art = document.createElement('div');
+              art.className = 'svg-card-art';
+              art.innerHTML = buildSvgMarkup(img);
+
+              var meta = document.createElement('div');
+              meta.className = 'preset-card-meta tabular-nums';
+              meta.innerHTML = '<span class="preset-card-num">#' + pad2(img.id) + '</span>';
+
+              var title = document.createElement('div');
+              title.className = 'svg-card-title';
+              title.textContent = img.name;
+
+              card.appendChild(art);
+              card.appendChild(meta);
+              card.appendChild(title);
+
+              card.addEventListener('click', function () {
+                selectImageId(img.id);
+                document.getElementById('studio').scrollIntoView({
+                  behavior: reducedMotionQuery.matches ? 'auto' : 'smooth',
+                  block: 'start'
+                });
+              });
+
+              svgGrid.appendChild(card);
+            });
+          }
+        }
+
+        function renderUI() {
+          var textBase = getTextBase(state.textId);
+          var imgItem = getSvgItem(state.imageId);
+          var texts = getPresetTexts(state.textId);
+          var textCode = '#' + pad2(textBase.id);
+          var imgCode = '#' + pad2(imgItem.id);
+
+          htmlEl.setAttribute('data-theme', state.theme);
+          htmlEl.setAttribute('data-calm', String(state.calm));
+          bodyEl.classList.toggle('clean-mode', state.cleanView);
+
+          /* Phone screen preview */
+          wallpaperScreen.setAttribute('data-tone', textBase.tone);
+          screenClock.classList.toggle('is-hidden', !state.showClock);
+          svgStage.innerHTML = buildSvgMarkup(imgItem);
+          miniSvgThumb.innerHTML = buildSvgMarkup(imgItem);
+
+          previewCenterKicker.textContent = 'Text ' + textCode + ' · Image ' + imgCode;
+          previewCenterText.textContent = texts.center || '—';
+          previewLeftText.textContent = texts.left || '—';
+          previewRightText.textContent = texts.right || '—';
+          screenPresetCode.textContent = 'Text ' + textCode + ' · Img ' + imgCode;
+
+          /* Pair Header & Controls */
+          activePairHeading.textContent = 'Text ' + textCode + ' + Image ' + imgCode;
+          activePairMeta.textContent = textBase.title + ' · ' + imgItem.name;
+
+          syncToggleBtn.setAttribute('aria-pressed', String(state.syncTextImage));
+          syncToggleBtn.textContent = state.syncTextImage ? 'Synced (# = #)' : 'Independent';
+          syncToggleBtn.classList.toggle('btn-matcha', state.syncTextImage);
+
+          textSelect.value = String(textBase.id);
+          textMetaLabel.textContent = pad2(textBase.id) + ' of 33 · ' + textBase.category;
+
+          imageSelect.value = String(imgItem.id);
+          imageMetaLabel.textContent = pad2(imgItem.id) + ' of 33 · ' + imgItem.name;
+
+          tiltSlider.value = String(state.tilt);
+          tiltValue.textContent = (state.tilt > 0 ? '+' : '') + state.tilt.toFixed(1) + '°';
+
+          angleButtons.forEach(function (btn) {
+            btn.setAttribute('aria-pressed', String(btn.getAttribute('data-angle') === state.angle));
+          });
+          cleanAngleButtons.forEach(function (btn) {
+            btn.setAttribute('aria-pressed', String(btn.getAttribute('data-clean-angle') === state.angle));
+          });
+
+          if (document.activeElement !== inputCenter) inputCenter.value = texts.center;
+          if (document.activeElement !== inputLeft) inputLeft.value = texts.left;
+          if (document.activeElement !== inputRight) inputRight.value = texts.right;
+
+          blockCenter.classList.toggle('is-active', state.angle === 'center');
+          blockLeft.classList.toggle('is-active', state.angle === 'left');
+          blockRight.classList.toggle('is-active', state.angle === 'right');
+
+          statusCenter.textContent = state.angle === 'center' ? 'Active Angle' : 'Center';
+          statusLeft.textContent = state.angle === 'left' ? 'Active Angle' : 'Left';
+          statusRight.textContent = state.angle === 'right' ? 'Active Angle' : 'Right';
+
+          saveNote.textContent = isPresetEdited(textBase.id)
+            ? 'Custom text for ' + textCode + ' saved locally'
+            : 'Built-in text preset active';
+
+          calmToggle.setAttribute('aria-pressed', String(state.calm));
+          calmState.textContent = state.calm ? 'On' : 'Off';
+
+          themeToggle.setAttribute('aria-pressed', String(state.theme === 'dark'));
+          themeState.textContent = state.theme === 'dark' ? 'Dark' : 'Light';
+
+          clockToggle.setAttribute('aria-pressed', String(state.showClock));
+          clockState.textContent = state.showClock ? 'Shown' : 'Hidden';
+
+          pointerToggle.setAttribute('aria-pressed', String(state.pointerTilt));
+          pointerState.textContent = state.pointerTilt ? 'On' : 'Off';
+
+          cleanViewBtn.setAttribute('aria-pressed', String(state.cleanView));
+          cleanViewBtn.textContent = state.cleanView ? 'Exit Clean View' : 'Clean Wallpaper View';
+
+          copyNoteBtn.textContent = 'Copy Wallpaper Note (Text ' + textCode + ' · Image ' + imgCode + ')';
+
+          applyAngleVisuals(state.tilt, 0);
+          renderLibrary();
+        }
+
+        function handleTextEdit(side, value) {
+          var key = String(state.textId);
+          var base = getTextBase(state.textId);
+          if (!state.customText[key]) {
+            state.customText[key] = {
+              center: base.center,
+              left: base.left,
+              right: base.right
+            };
+          }
+          state.customText[key][side] = value;
+
+          if (
+            state.customText[key].center === base.center &&
+            state.customText[key].left === base.left &&
+            state.customText[key].right === base.right
+          ) {
+            delete state.customText[key];
+          }
+
+          saveState();
+          renderUI();
+        }
+
+        function copyTextToClipboard(text) {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            return navigator.clipboard.writeText(text).catch(function () {
+              return fallbackCopy(text);
+            });
+          }
+          return fallbackCopy(text);
+        }
+
+        function fallbackCopy(text) {
+          return new Promise(function (resolve) {
+            var ta = document.createElement('textarea');
+            ta.value = text;
+            ta.setAttribute('readonly', '');
+            ta.style.position = 'fixed';
+            ta.style.opacity = '0';
+            document.body.appendChild(ta);
+            ta.select();
+            try {
+              document.execCommand('copy');
+            } catch (e) {
+              /* Ignore copy failure */
+            }
+            document.body.removeChild(ta);
+            resolve();
+          });
+        }
+
+        /* Event Listeners */
+        syncToggleBtn.addEventListener('click', function () {
+          state.syncTextImage = !state.syncTextImage;
+          if (state.syncTextImage) {
+            state.imageId = state.textId;
+          }
+          saveState();
+          renderUI();
+        });
+
+        textSelect.addEventListener('change', function () {
+          selectTextId(Number(textSelect.value) || 1);
+        });
+
+        textPrevBtn.addEventListener('click', function () {
+          selectTextId(state.textId <= 1 ? 33 : state.textId - 1);
+        });
+
+        textNextBtn.addEventListener('click', function () {
+          selectTextId(state.textId >= 33 ? 1 : state.textId + 1);
+        });
+
+        textRandomBtn.addEventListener('click', function () {
+          var nextId = state.textId;
+          while (nextId === state.textId) {
+            nextId = Math.floor(Math.random() * 33) + 1;
+          }
+          selectTextId(nextId);
+        });
+
+        imageSelect.addEventListener('change', function () {
+          selectImageId(Number(imageSelect.value) || 1);
+        });
+
+        imgPrevBtn.addEventListener('click', function () {
+          selectImageId(state.imageId <= 1 ? 33 : state.imageId - 1);
+        });
+
+        imgNextBtn.addEventListener('click', function () {
+          selectImageId(state.imageId >= 33 ? 1 : state.imageId + 1);
+        });
+
+        imgRandomBtn.addEventListener('click', function () {
+          var nextImg = state.imageId;
+          while (nextImg === state.imageId) {
+            nextImg = Math.floor(Math.random() * 33) + 1;
+          }
+          selectImageId(nextImg);
+        });
+
+        angleButtons.forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            setAngle(btn.getAttribute('data-angle'));
+          });
+        });
+
+        cleanAngleButtons.forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            setAngle(btn.getAttribute('data-clean-angle'));
+          });
+        });
+
+        tiltSlider.addEventListener('input', function () {
+          var val = clamp(parseFloat(tiltSlider.value) || 0, -6, 6);
+          state.tilt = val;
+          if (val <= -2.2) state.angle = 'left';
+          else if (val >= 2.2) state.angle = 'right';
+          else state.angle = 'center';
+          saveState();
+          renderUI();
+        });
+
+        resetTiltBtn.addEventListener('click', function () {
+          setAngle('center');
+        });
+
+        phonePerspective.addEventListener('pointermove', function (e) {
+          if (!state.pointerTilt || reducedMotionQuery.matches || e.pointerType === 'touch') {
+            return;
+          }
+          pointerHovering = true;
+          var rect = phonePerspective.getBoundingClientRect();
+          var nx = ((e.clientX - rect.left) / rect.width) * 2 - 1;
+          var ny = ((e.clientY - rect.top) / rect.height) * 2 - 1;
+          var tiltX = clamp(nx * 6, -6, 6);
+          var tiltY = clamp(-ny * 2.5, -2.5, 2.5);
+          applyAngleVisuals(tiltX, tiltY);
+        });
+
+        phonePerspective.addEventListener('pointerleave', function () {
+          pointerHovering = false;
+          applyAngleVisuals(state.tilt, 0);
+        });
+
+        wallpaperScreen.addEventListener('click', function () {
+          if (!state.cleanView) return;
+          var order = ['left', 'center', 'right'];
+          var idx = order.indexOf(state.angle);
+          setAngle(order[(idx + 1) % order.length]);
+        });
+
+        inputCenter.addEventListener('focus', function () {
+          if (state.angle !== 'center') setAngle('center');
+        });
+        inputLeft.addEventListener('focus', function () {
+          if (state.angle !== 'left') setAngle('left');
+        });
+        inputRight.addEventListener('focus', function () {
+          if (state.angle !== 'right') setAngle('right');
+        });
+
+        inputCenter.addEventListener('input', function () {
+          handleTextEdit('center', inputCenter.value);
+        });
+        inputLeft.addEventListener('input', function () {
+          handleTextEdit('left', inputLeft.value);
+        });
+        inputRight.addEventListener('input', function () {
+          handleTextEdit('right', inputRight.value);
+        });
+
+        resetPresetBtn.addEventListener('click', function () {
+          delete state.customText[String(state.textId)];
+          saveState();
+          renderUI();
+        });
+
+        resetAllBtn.addEventListener('click', function () {
+          state.customText = {};
+          saveState();
+          renderUI();
+        });
+
+        calmToggle.addEventListener('click', function () {
+          state.calm = !state.calm;
+          saveState();
+          renderUI();
+        });
+
+        themeToggle.addEventListener('click', function () {
+          state.theme = state.theme === 'light' ? 'dark' : 'light';
+          saveState();
+          renderUI();
+        });
+
+        clockToggle.addEventListener('click', function () {
+          state.showClock = !state.showClock;
+          saveState();
+          renderUI();
+        });
+
+        pointerToggle.addEventListener('click', function () {
+          state.pointerTilt = !state.pointerTilt;
+          saveState();
+          renderUI();
+        });
+
+        cleanViewBtn.addEventListener('click', function () {
+          state.cleanView = !state.cleanView;
+          renderUI();
+        });
+
+        exitCleanBtn.addEventListener('click', function () {
+          state.cleanView = false;
+          renderUI();
+        });
+
+        tabTexts.addEventListener('click', function () {
+          state.libraryTab = 'texts';
+          renderLibrary();
+        });
+
+        tabImages.addEventListener('click', function () {
+          state.libraryTab = 'images';
+          renderLibrary();
+        });
+
+        document.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape' && state.cleanView) {
+            state.cleanView = false;
+            renderUI();
+          }
+        });
+
+        copyNoteBtn.addEventListener('click', function () {
+          var textBase = getTextBase(state.textId);
+          var imgItem = getSvgItem(state.imageId);
+          var texts = getPresetTexts(state.textId);
+          var textCode = '#' + pad2(textBase.id);
+          var imgCode = '#' + pad2(imgItem.id);
+          var angleName =
+            state.angle === 'left'
+              ? 'Left Angle'
+              : state.angle === 'right'
+                ? 'Right Angle'
+                : 'Center Angle';
+          var note = [
+            'HandleVault 33+33 Angle Wallpaper — Text ' + textCode + ' (' + textBase.title + ') + Simple Image ' + imgCode + ' (' + imgItem.name + ')',
+            'Active Viewing Angle: ' + angleName,
+            'Center (Front) Text: ' + texts.center,
+            'Left-Side Text: ' + texts.left,
+            'Right-Side Text: ' + texts.right,
+            '',
+            'Free forever — optional $1 Ko-fi Tip Jar: https://ko-fi.com/handlevaultofficial'
+          ].join('\n');
+
+          copyTextToClipboard(note).then(function () {
+            copyFeedback.textContent = 'Copied Wallpaper Note (Text ' + textCode + ' · Image ' + imgCode + ' · ' + angleName + ')';
+            if (copyTimer) clearTimeout(copyTimer);
+            copyTimer = setTimeout(function () {
+              copyFeedback.textContent = '';
+            }, 3200);
+          });
+        });
+
+        /* Init */
+        loadState();
+        populateSelects();
+        renderFilterBar();
+        updateLiveClock();
+        setInterval(updateLiveClock, 30000);
+        renderUI();
+      })();
+    </script>
+  </body>
+</html>

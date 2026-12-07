@@ -1,0 +1,6 @@
+{
+  "name": "HandleVault 33-Angle Text Wallpaper",
+  "description": "100% static single-file web app featuring 33 text-angled wallpaper presets (#01-#33), left/center/right angle switching, eye-comfort low-glare controls, Red & Matcha light/dark modes, and optional $1 Ko-fi tip jar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
