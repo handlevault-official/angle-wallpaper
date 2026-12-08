@@ -3,16 +3,16 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>Full Sea Emoji Wallpaper · 1080×2400</title>
+  <title>Shimmer Tide · Verse & Emoji Wallpaper</title>
   <style>
     :root {
-      --bg: #eef7f9;
+      --bg: #e7f6f9;
       --card: #ffffff;
-      --ink: #16232a;
-      --muted: #5d6e78;
-      --edge: #d8e5ec;
-      --accent: #0d9488;
-      --accent-soft: #ccfbf1;
+      --ink: #122630;
+      --muted: #52707d;
+      --edge: #cfe4ec;
+      --accent: #0891b2;
+      --accent-soft: #cffafe;
     }
     * { box-sizing: border-box; }
     body {
@@ -48,9 +48,9 @@
       aspect-ratio: 9 / 20;
       border-radius: 28px;
       overflow: hidden;
-      border: 3px solid #27272a;
-      box-shadow: 0 14px 34px rgba(15, 23, 42, 0.18);
-      background: #0c1922;
+      border: 3px solid #1e293b;
+      box-shadow: 0 14px 34px rgba(15, 23, 42, 0.2);
+      background: #081826;
     }
     .phone-frame svg {
       width: 100%;
@@ -72,6 +72,11 @@
       gap: 8px;
       align-items: center;
     }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
     label.lbl {
       font-size: 0.74rem;
       font-weight: 700;
@@ -89,15 +94,17 @@
       background: #fff;
       padding: 8px 11px;
       font-size: 0.88rem;
+      width: 100%;
     }
     button {
+      width: auto;
       cursor: pointer;
       font-weight: 600;
     }
     button.active {
       background: var(--accent-soft);
       border-color: var(--accent);
-      color: #115e59;
+      color: #0e7490;
     }
     button.primary {
       background: var(--accent);
@@ -114,8 +121,8 @@
 <body>
   <div class="app">
     <header>
-      <h1>Full Sea Emoji Wallpaper</h1>
-      <p class="sub">Pure emoji sea composition · No image generator · 1080×2400 PNG</p>
+      <h1>Shimmer Tide Studio</h1>
+      <p class="sub">Glowing sea shimmer + short verse &amp; emoji strip · 1080×2400 PNG</p>
     </header>
 
     <div class="preview-wrap">
@@ -124,132 +131,281 @@
 
     <section class="card">
       <div>
-        <label class="lbl" for="emojiPool">Sea Emojis (Type or Edit Any Emoji)</label>
-        <input id="emojiPool" type="text" value="🫧🪼🪸🐚🐙🐡🐠🌊🦀" />
+        <label class="lbl" for="presetSelect">Quick Presets</label>
+        <select id="presetSelect"></select>
+      </div>
+
+      <div class="grid-2">
+        <div>
+          <label class="lbl" for="bookInput">Book / Tag</label>
+          <input id="bookInput" type="text" maxlength="20" value="John" />
+        </div>
+        <div>
+          <label class="lbl" for="verseNumInput">Chapter : Verse</label>
+          <input id="verseNumInput" type="text" maxlength="16" value="14:27" />
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div>
+          <label class="lbl" for="emojiLeft">Left Emoji</label>
+          <input id="emojiLeft" type="text" maxlength="4" value="🫧" />
+        </div>
+        <div>
+          <label class="lbl" for="emojiRight">Right Emoji</label>
+          <input id="emojiRight" type="text" maxlength="4" value="🪼" />
+        </div>
       </div>
 
       <div>
-        <label class="lbl" for="patternSelect">Arrangement Style</label>
-        <select id="patternSelect">
-          <option value="angle">Diagonal Angle Drift</option>
-          <option value="grid">Clean Grid Tiles</option>
-          <option value="wave">Layered Sea Depth</option>
-        </select>
+        <label class="lbl" for="line1">Short Line 1</label>
+        <input id="line1" type="text" maxlength="42" value="Peace I leave with you;" />
+      </div>
+      <div>
+        <label class="lbl" for="line2">Short Line 2</label>
+        <input id="line2" type="text" maxlength="42" value="my peace I give you." />
       </div>
 
       <div class="row">
-        <button type="button" id="bgBtn" class="active">Bg: Soft Sea Tint</button>
+        <button type="button" id="waterBtn" class="active">Sea: Sunlit Aqua</button>
+        <button type="button" id="shimmerBtn" class="active">Shimmer: Soft Glow</button>
         <button type="button" id="safeBtn">Clock &amp; Dock Guide</button>
       </div>
 
       <div class="row">
         <button type="button" id="exportBtn" class="primary">Download 1080×2400 PNG</button>
       </div>
-      <p class="hint">Pure SVG + Canvas code using system emojis—zero external images or image generator.</p>
+      <p class="hint">SVG gradients, light rays, and shimmer sparkles exported cleanly as static 1080×2400 PNG.</p>
     </section>
   </div>
 
   <script>
     const W = 1080, H = 2400;
-    const BGS = [
-      { name: "Soft Sea Tint", fill: "#e8f4f6", band: "#d4ebef", guide: "#0f766e" },
-      { name: "Deep Ocean", fill: "#0b1720", band: "#112433", guide: "#38bdf8" },
-      { name: "Warm Sand", fill: "#f8f3ea", band: "#efe6d6", guide: "#c2593f" }
+
+    const PRESETS = [
+      {
+        label: "John 14:27 · Peace on the Water",
+        book: "John",
+        ref: "14:27",
+        emL: "🫧",
+        emR: "🪼",
+        l1: "Peace I leave with you;",
+        l2: "my peace I give you."
+      },
+      {
+        label: "John 8:12 · Shimmering Light",
+        book: "John",
+        ref: "8:12",
+        emL: "🪸",
+        emR: "🫧",
+        l1: "I am the light of the world.",
+        l2: "Bright & clear on the tide."
+      },
+      {
+        label: "John 15:5 · Steady Current",
+        book: "John",
+        ref: "15:5",
+        emL: "🪼",
+        emR: "🪸",
+        l1: "Abide in me and keep",
+        l2: "a calm, glowing pace."
+      }
     ];
 
-    let bgIdx = 0;
+    const WATERS = [
+      {
+        name: "Sunlit Aqua",
+        top: "#7dd3fc",
+        mid: "#0284c7",
+        deep: "#0c4a6e",
+        shimmer: "#ffffff",
+        sparkle: "#e0f2fe",
+        panel: "#ffffff",
+        ink: "#0f293a",
+        a1: "#0891b2",
+        a2: "#e06d53",
+        b1: "#f0f9ff",
+        b2: "#fff7ed"
+      },
+      {
+        name: "Midnight Biolume",
+        top: "#0f2942",
+        mid: "#091a2c",
+        deep: "#040d18",
+        shimmer: "#67e8f9",
+        sparkle: "#a5f3fc",
+        panel: "#11283e",
+        ink: "#f0f9ff",
+        a1: "#22d3ee",
+        a2: "#f472b6",
+        b1: "#14314c",
+        b2: "#241b35"
+      },
+      {
+        name: "Golden Cove",
+        top: "#bae6fd",
+        mid: "#14b8a6",
+        deep: "#115e59",
+        shimmer: "#fef08a",
+        sparkle: "#ffffff",
+        panel: "#fffdf9",
+        ink: "#132a2e",
+        a1: "#0d9488",
+        a2: "#ea580c",
+        b1: "#f0fdfa",
+        b2: "#fff7ed"
+      }
+    ];
+
+    const SHIMMERS = ["Soft Glow", "Bright Ripples", "Off"];
+
+    let waterIdx = 0;
+    let shimmerIdx = 0;
     let showSafe = false;
 
     const stage = document.getElementById("stage");
-    const emojiPool = document.getElementById("emojiPool");
-    const patternSelect = document.getElementById("patternSelect");
-    const bgBtn = document.getElementById("bgBtn");
+    const presetSelect = document.getElementById("presetSelect");
+    const bookInput = document.getElementById("bookInput");
+    const verseNumInput = document.getElementById("verseNumInput");
+    const emojiLeft = document.getElementById("emojiLeft");
+    const emojiRight = document.getElementById("emojiRight");
+    const line1 = document.getElementById("line1");
+    const line2 = document.getElementById("line2");
+    const waterBtn = document.getElementById("waterBtn");
+    const shimmerBtn = document.getElementById("shimmerBtn");
     const safeBtn = document.getElementById("safeBtn");
     const exportBtn = document.getElementById("exportBtn");
 
-    function splitEmojis(raw) {
-      if (typeof Intl !== "undefined" && Intl.Segmenter) {
-        const seg = new Intl.Segmenter(undefined, { granularity: "grapheme" });
-        const list = [...seg.segment(raw || "")].map(s => s.segment.trim()).filter(Boolean);
-        if (list.length) return list;
-      }
-      const arr = [...(raw || "").replace(/\s+/g, "")];
-      return arr.length ? arr : ["🫧", "🪼", "🪸", "🐚", "🐙"];
+    PRESETS.forEach((p, i) => {
+      const opt = document.createElement("option");
+      opt.value = i;
+      opt.textContent = p.label;
+      presetSelect.appendChild(opt);
+    });
+
+    function loadPreset(i) {
+      const p = PRESETS[i];
+      if (!p) return;
+      bookInput.value = p.book;
+      verseNumInput.value = p.ref;
+      emojiLeft.value = p.emL;
+      emojiRight.value = p.emR;
+      line1.value = p.l1;
+      line2.value = p.l2;
+      render();
     }
 
     function seeded(n) {
-      const x = Math.sin(n * 12.9898 + 78.233) * 43758.5453;
+      const x = Math.sin(n * 91.3458 + 17.13) * 47453.5453;
       return x - Math.floor(x);
     }
 
     function esc(s) {
-      return String(s).replace(/[&<>"']/g, c => ({
+      return String(s || "").replace(/[&<>"']/g, c => ({
         "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
       }[c]));
     }
 
-    function buildSVG() {
-      const bg = BGS[bgIdx];
-      const emojis = splitEmojis(emojiPool.value);
-      const mode = patternSelect.value;
-      let items = "";
+    function buildShimmerLayer(w) {
+      const mode = SHIMMERS[shimmerIdx];
+      if (mode === "Off") return "";
+      const bright = mode === "Bright Ripples";
+      const rayOp = bright ? "0.24" : "0.14";
+      const arcOp = bright ? "0.28" : "0.16";
 
-      if (mode === "grid") {
-        const cols = 5, rows = 10;
-        const stepX = W / cols, stepY = H / rows;
-        let idx = 0;
-        for (let r = 0; r < rows; r++) {
-          for (let c = 0; c < cols; c++) {
-            const em = emojis[idx % emojis.length];
-            const x = c * stepX + stepX / 2 + (r % 2 ? 18 : -18);
-            const y = r * stepY + stepY / 2 + 16;
-            const size = 68 + (idx % 3) * 12;
-            const rot = ((idx % 5) - 2) * 8;
-            items += `<text x="${x.toFixed(0)}" y="${y.toFixed(0)}" text-anchor="middle" font-size="${size}" transform="rotate(${rot} ${x.toFixed(0)} ${y.toFixed(0)})" opacity="0.92">${esc(em)}</text>`;
-            idx++;
-          }
-        }
-      } else if (mode === "wave") {
-        const count = 42;
-        for (let i = 0; i < count; i++) {
-          const r1 = seeded(i + 1), r2 = seeded(i + 101), r3 = seeded(i + 202);
-          const em = emojis[i % emojis.length];
-          const x = 90 + r1 * (W - 180);
-          const y = 140 + (i / (count - 1)) * (H - 280);
-          const size = 56 + Math.floor(r2 * 56);
-          const rot = Math.round((r3 - 0.5) * 34);
-          const op = (0.55 + r2 * 0.42).toFixed(2);
-          items += `<text x="${x.toFixed(0)}" y="${y.toFixed(0)}" text-anchor="middle" font-size="${size}" transform="rotate(${rot} ${x.toFixed(0)} ${y.toFixed(0)})" opacity="${op}">${esc(em)}</text>`;
-        }
-      } else {
-        const count = 48;
-        for (let i = 0; i < count; i++) {
-          const r1 = seeded(i * 3 + 5), r2 = seeded(i * 7 + 11);
-          const em = emojis[i % emojis.length];
-          const progress = i / (count - 1);
-          const y = 120 + progress * (H - 240);
-          const angleShift = (progress - 0.5) * 420;
-          const x = 140 + ((r1 * (W - 280) + angleShift + W) % (W - 280));
-          const size = 54 + Math.floor(r2 * 54);
-          const rot = -14 + Math.round((r1 - 0.5) * 24);
-          const op = (0.58 + r2 * 0.38).toFixed(2);
-          items += `<text x="${x.toFixed(0)}" y="${y.toFixed(0)}" text-anchor="middle" font-size="${size}" transform="rotate(${rot} ${x.toFixed(0)} ${y.toFixed(0)})" opacity="${op}">${esc(em)}</text>`;
+      const rays = `
+        <polygon points="140,0 360,0 640,2400 320,2400" fill="${w.shimmer}" opacity="${rayOp}" />
+        <polygon points="540,0 780,0 1020,2400 740,2400" fill="${w.shimmer}" opacity="${rayOp}" />
+        <polygon points="840,0 1010,0 1080,1200 920,1200" fill="${w.shimmer}" opacity="${(Number(rayOp) * 0.75).toFixed(2)}" />
+      `;
+
+      let ripples = "";
+      for (let i = 0; i < 16; i++) {
+        const y = 150 + i * 145;
+        const cx = 180 + seeded(i + 10) * 720;
+        const rx = 150 + seeded(i + 30) * 240;
+        const ry = 12 + seeded(i + 50) * 14;
+        const rot = -8 + (seeded(i + 70) - 0.5) * 16;
+        ripples += `<ellipse cx="${cx.toFixed(0)}" cy="${y.toFixed(0)}" rx="${rx.toFixed(0)}" ry="${ry.toFixed(0)}" fill="none" stroke="${w.shimmer}" stroke-width="${bright ? 3.5 : 2.5}" stroke-dasharray="48 26 18 32" opacity="${arcOp}" transform="rotate(${rot.toFixed(1)} ${cx.toFixed(0)} ${y.toFixed(0)})" />`;
+      }
+
+      let sparkles = "";
+      const count = bright ? 58 : 36;
+      for (let i = 0; i < count; i++) {
+        const x = 60 + seeded(i * 5 + 3) * (W - 120);
+        const y = 70 + seeded(i * 9 + 7) * (H - 140);
+        const r = 3 + seeded(i * 13 + 1) * (bright ? 8 : 6);
+        const op = (bright ? 0.35 : 0.22) + seeded(i * 17 + 9) * (bright ? 0.55 : 0.42);
+        sparkles += `<circle cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="${r.toFixed(1)}" fill="${w.sparkle}" opacity="${op.toFixed(2)}" />`;
+        if (i % 4 === 0) {
+          const s = r * 2.6;
+          sparkles += `<path d="M ${x.toFixed(0)} ${(y - s).toFixed(0)} L ${(x + s * 0.28).toFixed(0)} ${(y - s * 0.28).toFixed(0)} L ${(x + s).toFixed(0)} ${y.toFixed(0)} L ${(x + s * 0.28).toFixed(0)} ${(y + s * 0.28).toFixed(0)} L ${x.toFixed(0)} ${(y + s).toFixed(0)} L ${(x - s * 0.28).toFixed(0)} ${(y + s * 0.28).toFixed(0)} L ${(x - s).toFixed(0)} ${y.toFixed(0)} L ${(x - s * 0.28).toFixed(0)} ${(y - s * 0.28).toFixed(0)} Z" fill="${w.shimmer}" opacity="${Math.min(0.95, op + 0.15).toFixed(2)}" />`;
         }
       }
 
+      return `<g>${rays}${ripples}${sparkles}</g>`;
+    }
+
+    function buildSVG() {
+      const w = WATERS[waterIdx];
+      const book = (bookInput.value || "John").trim();
+      const ref = (verseNumInput.value || "").trim();
+      const tag = ref ? `${book} ${ref}` : book;
+      const emL = (emojiLeft.value || "🫧").trim();
+      const emR = (emojiRight.value || "🪼").trim();
+      const l1 = (line1.value || "").trim();
+      const l2 = (line2.value || "").trim();
+
       const safeOverlay = showSafe ? `
-        <g fill="none" stroke="${bg.guide}" stroke-width="5" stroke-dasharray="20 14" opacity="0.85">
+        <g fill="none" stroke="#fef08a" stroke-width="5" stroke-dasharray="20 14" opacity="0.9">
           <rect x="36" y="56" width="1008" height="630" rx="36" />
           <rect x="36" y="2135" width="1008" height="215" rx="36" />
         </g>
-        <text x="540" y="380" text-anchor="middle" font-size="36" font-weight="700" fill="${bg.guide}">LOCK SCREEN CLOCK AREA</text>
-        <text x="540" y="2252" text-anchor="middle" font-size="34" font-weight="700" fill="${bg.guide}">DOCK / SHORTCUTS AREA</text>
+        <text x="540" y="380" text-anchor="middle" font-size="36" font-weight="700" fill="#fef08a">LOCK SCREEN CLOCK AREA</text>
+        <text x="540" y="2252" text-anchor="middle" font-size="34" font-weight="700" fill="#fef08a">DOCK / SHORTCUTS AREA</text>
       ` : "";
 
       return `<svg id="wallpaperSvg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}">
-        <rect width="${W}" height="${H}" fill="${bg.fill}" />
-        <polygon points="0,780 ${W},480 ${W},1680 0,1980" fill="${bg.band}" opacity="0.7" />
-        ${items}
+        <defs>
+          <linearGradient id="seaGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="${w.top}" />
+            <stop offset="52%" stop-color="${w.mid}" />
+            <stop offset="100%" stop-color="${w.deep}" />
+          </linearGradient>
+          <radialGradient id="sunGlow" cx="50%" cy="18%" r="55%">
+            <stop offset="0%" stop-color="${w.shimmer}" stop-opacity="0.45" />
+            <stop offset="100%" stop-color="${w.shimmer}" stop-opacity="0" />
+          </radialGradient>
+        </defs>
+
+        <rect width="${W}" height="${H}" fill="url(#seaGrad)" />
+        <rect width="${W}" height="${H}" fill="url(#sunGlow)" />
+        ${buildShimmerLayer(w)}
+
+        <polygon points="0,840 ${W},640 ${W},1780 0,1980" fill="${w.panel}" opacity="0.86" />
+
+        <rect x="340" y="880" width="400" height="72" rx="36" fill="${w.b1}" stroke="${w.a1}" stroke-width="3.5" />
+        <text x="540" y="927" text-anchor="middle" font-size="34" font-weight="800" fill="${w.ink}">${esc(tag)}</text>
+
+        <rect x="96" y="1010" width="760" height="148" rx="34" fill="${w.b1}" stroke="${w.a1}" stroke-width="3.5" />
+        <text x="136" y="1062" font-size="28">${esc(emL)}</text>
+        <text x="178" y="1060" font-size="24" font-weight="700" fill="${w.ink}" opacity="0.72">${esc(tag)}</text>
+        <text x="136" y="1118" font-size="34" font-weight="600" fill="${w.ink}">${esc(l1)}</text>
+
+        <rect x="224" y="1202" width="760" height="148" rx="34" fill="${w.b2}" stroke="${w.a2}" stroke-width="3.5" />
+        <text x="264" y="1254" font-size="28">${esc(emR)}</text>
+        <text x="306" y="1252" font-size="24" font-weight="700" fill="${w.ink}" opacity="0.72">${esc(tag)}</text>
+        <text x="264" y="1310" font-size="34" font-weight="600" fill="${w.ink}">${esc(l2)}</text>
+
+        <g transform="translate(260, 1860)">
+          <circle cx="0" cy="0" r="82" fill="${w.panel}" stroke="${w.a1}" stroke-width="4" />
+          <text x="0" y="24" text-anchor="middle" font-size="88">${esc(emL)}</text>
+        </g>
+        <g transform="translate(820, 1860)">
+          <circle cx="0" cy="0" r="82" fill="${w.panel}" stroke="${w.a2}" stroke-width="4" />
+          <text x="0" y="24" text-anchor="middle" font-size="88">${esc(emR)}</text>
+        </g>
+
         ${safeOverlay}
       </svg>`;
     }
@@ -258,12 +414,21 @@
       stage.innerHTML = buildSVG();
     }
 
-    [emojiPool, patternSelect].forEach(el => el.addEventListener("input", render));
-    patternSelect.addEventListener("change", render);
+    presetSelect.addEventListener("change", e => loadPreset(Number(e.target.value)));
+    [bookInput, verseNumInput, emojiLeft, emojiRight, line1, line2].forEach(el => {
+      el.addEventListener("input", render);
+    });
 
-    bgBtn.addEventListener("click", () => {
-      bgIdx = (bgIdx + 1) % BGS.length;
-      bgBtn.textContent = `Bg: ${BGS[bgIdx].name}`;
+    waterBtn.addEventListener("click", () => {
+      waterIdx = (waterIdx + 1) % WATERS.length;
+      waterBtn.textContent = `Sea: ${WATERS[waterIdx].name}`;
+      render();
+    });
+
+    shimmerBtn.addEventListener("click", () => {
+      shimmerIdx = (shimmerIdx + 1) % SHIMMERS.length;
+      shimmerBtn.textContent = `Shimmer: ${SHIMMERS[shimmerIdx]}`;
+      shimmerBtn.classList.toggle("active", SHIMMERS[shimmerIdx] !== "Off");
       render();
     });
 
@@ -293,7 +458,7 @@
           if (!pngBlob) return;
           const a = document.createElement("a");
           a.href = URL.createObjectURL(pngBlob);
-          a.download = "sea-emoji-wallpaper.png";
+          a.download = "shimmer-tide-wallpaper.png";
           a.click();
           setTimeout(() => URL.revokeObjectURL(a.href), 3000);
         }, "image/png");
@@ -303,7 +468,7 @@
       img.src = url;
     });
 
-    render();
+    loadPreset(0);
   </script>
 </body>
 </html>
